@@ -30,6 +30,43 @@ note: if you are not already registered, need to create a free account to downlo
 If not otherwise necessary the latest version is recommended, missing software will be mentioned the latest while trying to install CY8CKIT-042-BLE-Kit. This concludes the installation of the mentioned IDE.
 
 ### Setting up given workspace in PSoC Creator and program it on the microcontroller 
+The workspace which we will use to program the microcontroller is part of this repository, as you can find it under the following directory **able/capsenseled** . The complete repository can be cloned, using the following command:  
+git clone https://github.com/Echtzeitsysteme/able.git  
+while beeing in the directory where you want to store the content,  
+or copied as a folder from github, as you enter the main page.  
+
+If the mentioned workspace is stored locally, you can start PSoC Creator.
+To include it to the IDE navigate to **File**  
+select **Open**
+chose **Project/Workspace**
+A menu will appear where you can should select the directory where you stored the workspace.  For example **.../myDirectory/capsenseled**  
+The file you should select is named **capsenseled.cywrk** .  
+This steps will open the prepared workspace. For further information you should consider this [tutorial](http://www.cypress.com/products/psoc-4-ble-bluetooth-smart) .
+
+While the workspace starts for the first time you can plug in the microcontroller via usb to your computer.
+If everything is installed you should click on **program** button which is available on the top menu as an icon, or as an alternative use the hotkey **Ctrl + F5** .  
+The logs from the IDE will end with:  
+**Device 'Devicename' was successfully programmed at "date" "time"** .
+
+The behavior from the microcontroller should have changed to a blinking blue led, which represents the advertising mode. This concludes the setup of the microcontroller, further on we will install an environment to install the framework and work through given examples to get used to this.   
 
 
+
+## Android Studio setup and importing the framework 
+First step is to install java se jdk from the official oracle [webpage.](http://www.oracle.com/technetwork/java/javase/overview/index.html)  
+Choose your operating system, supported are windows, linux and macOS.  
+After installing Java download and install [Android Studio](https://developer.android.com/studio/index.html#downloads) .  
+For a specific step by step explanation consider [this](https://developer.android.com/studio/install.html) .  
+
+After a successful installation we will import the framework we will work from here on.
+To get the content follow the steps mentioned earlier considering receiving this repository.
+### Import existing project to android studio  
+Start Android Studio and select ** Open an existing Android Studio project**,  
+you will be prompted to navigate to the directory.  
+Referring to the earlier example this could be **.../myAndroidStudioWorkspace/able/**  
+Follow the instructions receiving from the IDE considering setup,  consider the initialization might take time:    
+**Setup Frameworks->OK
+
+
+ 
 
