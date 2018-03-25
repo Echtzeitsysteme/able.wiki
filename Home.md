@@ -63,10 +63,13 @@ To get the content follow the steps mentioned earlier considering receiving this
 ### Import existing project to android studio  
 Start Android Studio and select ** Open an existing Android Studio project**,  
 you will be prompted to navigate to the directory.  
-Referring to the earlier example this could be **.../myAndroidStudioWorkspace/able/**  
-Follow the instructions receiving from the IDE considering setup,  consider the initialization might take time:    
-**Setup Frameworks->OK
-
-
+Referring to the earlier example this could be **.../myAndroidStudioWorkspace/able/android**  
+Follow the instructions receiving from the IDE considering setup,  consider the initialization might take time:  
+**Configuration of mobile device:** To be able to install software to your device from the IDE you need to active the developer mode,  
+refer to [this](https://developer.android.com/studio/debug/dev-options.html) .    
+**Error:** Failed to find Build Tools revision 26.0.1 -> Install Build Tools ... and sync project  
+**Android Gradle Plugin Update Recommended**:...-> Don't remind me again for this project.
+**Installation on device** As long as the installation was successful so far you can deploy that imported project to your device via **Run** -> **Debug Application** and choosing your device which should be connected and set up to developer mode, mentioned earlier. If the device is not listed please refer to the reference. 
+This concludes the initial setup for Android Studio. Next step will be an explanation how to switch from a generic sight of view to a specific and vice versa.    
  
 
