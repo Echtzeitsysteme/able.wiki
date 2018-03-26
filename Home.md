@@ -87,7 +87,8 @@ If you wish to enter the generic activity for a given device it is important tha
 Try this by commenting the statement and therefore entering the generic activity(**DeviceControlActivity**),   
 vice versa to get back to the specific activity(**CapLedActivity**).  
 The aim is to understand what was necessary to create this and how this can be modified.
-  
+Keep in mind if you have got your activity set up, you need to enable the **if(checkForKnownServices()){...}** statement and edit the method **checkForKnownServices()** with the UUID you want to check for.  
+   
 
 To create such an behavior from scratch one can start by creating an interface where the known UUIDs are getting stored.  
 Please take a look at the **CapLedConstants**-interface which contains the given UUIDs for the microcontroller.  
@@ -127,22 +128,33 @@ This is also for the following methods valid **onPause()** and **onDestroy()**.
 
 **onOptionsItemSelected()** goes with the method mentioned before, but actually establishes or destroys the connection to the Gatt-Server which is running at the hardware. Recommended is to keep it as it is and change it if the concept is understood.
 
-**writeLedCharacteristic()**
+**writeLedCharacteristic()** actually passes a certain value, which is decided during the method, by setting it to the Characteristig(mLedCharacteristic) and lets it write to the connected device through the BLuetoohLeService. Always working with a created Characteristic object.
 
-**readLedCharacteristic()**
+**readLedCharacteristic()** works similar to the method above but the other way around. The BluetoothLeService is used to read a specific value, by passing the requested Characteristic.
 
-**writeCapSenseNotification()**
-
+**writeCapSenseNotification()** if a Descriptor is available you can assign for notifications via the setCharacteristicNotification method. 
 
 
 Finally we get to those methods we need to be implemented because of the **BLEServiceListener-interface**.  
-**gattConnected()**
+**gattConnected()** If a connection to the Gatt-Server is established here a visible object changes for the user.
 
-**gattDisconnected()**
+**gattDisconnected()** If a connection to the Gatt-Server is aborted here visible objects changes for the user.
 
-**gattServicesDiscovered()**
+**gattServicesDiscovered()** This method is very important as it assign the attributes from the class to the correct corresponding attributes from the device. Especially by using  
+**mLedCharacteristic = mService.getCharacteristic(CapLedConstants.CAPLED_LED_CHARACTERISTIC_UUID);  
+  mCapsenseCharacteristic = mService.getCharacteristic(CapLedConstants.CAPLED_CAP_CHARACTERISTIC_UUID);**  
 
-**dataAvailable(Intent intent)**
+Similar with the descriptor. 
+
+**dataAvailable(Intent intent)** As soon as data is available from the Server this method gets called.  
+Considering the origin by casting it to a string it gets differently handled.  
+
+
+You will need to adjust at least those four last methods if you want to use another UUIDs and or other datatypes.  
+
+
+ 
+
 
 
  
