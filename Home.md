@@ -19,7 +19,7 @@ For further information and a better understanding it is recommended visit the [
 website and especially search for [CY8CKIT-042-BLE](http://www.cypress.com/documentation/development-kitsboards/cy8ckit-042-ble-bluetooth-low-energy-42-compliant-pioneer-kit).
 Several documentation is provided, among those you will find [AN-91267](http://www.cypress.com/documentation/application-notes/an91267-getting-started-psoc-4-ble) and [AN-91162](http://www.cypress.com/documentation/application-notes/an91162-creating-ble-custom-profile).  
 To use PSoC Creator and the microcontroller the following packages are needed to be installed:  
-note: if you are not already registered, need to create a free account to download the metioned content.  
+note: if you are not already registered, need to create a free account to download the mentioned content.  
 * [PSoC Creator](http://www.cypress.com/products/psoc-creator-integrated-design-environment-ide)
 * [CySmart](http://www.cypress.com/documentation/software-and-drivers/cysmart-bluetooth-le-test-and-debug-tool?source=search&keywords=cysmart&cat=software_tools)
 * [Peripheral driver library (PDL) 2.1.0](http://www.cypress.com/documentation/software-and-drivers/peripheral-driver-library-pdl)
