@@ -1,5 +1,3 @@
-# Setup instructions
-basic setup for ble  and android device:
 ## Cypress hardware(CY8CKIT-042-BLE-A) and android device setup
 Requirements:  
 CY8CKIT-042-BLE-A  
