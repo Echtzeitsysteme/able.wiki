@@ -13,4 +13,4 @@ Before you start this tutorial make sure, that you have installed the following 
 
 We will skip the part of the configuration of the periphery we are using. For you it is important that you configure your device with specific UUIDs, which we will need later. 
 
-# Which parts of the framework are relevant for me and what do I need to change?
+# The structure of the framework
