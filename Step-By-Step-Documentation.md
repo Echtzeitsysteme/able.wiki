@@ -1,1 +1,1 @@
-# Motivation: I have an IoT device with an LED and a capacitive touch sensor. How can I develop an app using the Able framework
+###  Motivation: Connect your IoT device through ABLE with your smartphone.
