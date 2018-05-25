@@ -1,3 +1,4 @@
+![Able_Scanning](https://raw.githubusercontent.com/Echtzeitsysteme/able/puria-dev/android/screenshots/ABLE1.png)
 Connect and control your IoT device through ABLE with your smartphone.
  
 #  Motivation
