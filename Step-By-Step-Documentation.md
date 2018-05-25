@@ -3,4 +3,4 @@ Connect and control your IoT device through ABLE with your smartphone.
 ABLE, Android Bluetooth-Low-Energy, is a framework that can help you to connect your IoT-device over Bluetooth-Low-Energy with an Android smartphone. The framework will do for you the scanning and pairing process. So you can focus on the main issues you want to evaluate with your device. 
 
 #  Motivation
-This step-by-step is for alle users that want to learn quickly the usage of the able framework. Therefor an example with a IoT-device is used to describe how to add your own device to the framework. 
+This step-by-step is for alle users that want to learn quickly the usage of the able framework. Therefor an example with a IoT-device is used to describe how to add your own device to the framework. We will use for this tutorial a platform of the company Cypress® with a capacitive touch sensor and a RGB-LED. 
