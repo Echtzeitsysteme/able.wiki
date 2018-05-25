@@ -1,4 +1,3 @@
-***
 Connect and control your IoT device through ABLE with your smartphone.
 
 # Why ABLE?
