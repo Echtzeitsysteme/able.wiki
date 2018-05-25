@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Echtzeitsysteme/able/puria-dev/android/screenshots/ABLE1.png" height ="100pt" />
+<img src="https://raw.githubusercontent.com/Echtzeitsysteme/able/puria-dev/android/screenshots/ABLE1.png" height ="500px" />
 Connect and control your IoT device through ABLE with your smartphone.
  
 #  Motivation
