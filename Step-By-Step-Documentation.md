@@ -21,8 +21,8 @@ The service registry is the class that holds UUIDs and Class<?> pairs in a HashM
 
 ```
 public ServiceRegistry(){
- registeredServices = new HashMap<>();
- // Here are all UUIDs and their Acivities are saved in the registeredServices <UUID, Class<?>> HashMap
- registeredServices.put(UUID.fromString("00000000-0000-1000-8000-00805f9b34f0"), CapLEDActivity.class);
+   registeredServices = new HashMap<>();
+   // Here are all UUIDs and their Acivities are saved in the registeredServices <UUID, Class<?>> HashMap
+   registeredServices.put(UUID.fromString("00000000-0000-1000-8000-00805f9b34f0"), CapLEDActivity.class);
 }
 ```
