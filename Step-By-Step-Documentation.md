@@ -8,7 +8,7 @@ This step-by-step is for alle users that want to learn quickly the usage of the 
 # Prerequisites
 Before you start this tutorial make sure, that you have installed the following softwares.
 * JDK: http://www.oracle.com/technetwork/java/javase/overview/index.html
-* Android Studio: https://developer.android.com/studio/#downloads
- * test
+* Android Studio: [Download](https://developer.android.com/studio/#downloads) | [Installation tutorial](https://developer.android.com/studio/install)
+
 
 We will skip the part of the configuration of the periphery we are using. For you it is important that you configure your device with specific UUIDs, which we will need later. 
