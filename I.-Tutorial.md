@@ -1,5 +1,3 @@
-![Able_Logo](https://github.com/Echtzeitsysteme/able/blob/puria-dev/android/Application/src/main/res/drawable-hdpi/able_logo.png)
-
 ***
 
 Connect and control your IoT device through ABLE with your smartphone.
