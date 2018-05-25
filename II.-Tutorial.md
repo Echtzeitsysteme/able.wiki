@@ -1,7 +1,7 @@
 <img src="https://raw.githubusercontent.com/Echtzeitsysteme/able/puria-dev/android/screenshots/ABLE1.png" height ="500px" />
 <img src="https://raw.githubusercontent.com/Echtzeitsysteme/able/puria-dev/android/screenshots/ABLE3.png" height ="500px" />
-Connect and control your IoT device through ABLE with your smartphone.
 <br/>
+Connect and control your IoT device through ABLE with your smartphone.
 #  Motivation
 This step-by-step is for alle users that want to learn quickly the usage of the able framework. Therefor an example with a IoT-device is used to describe how to add your own device to the framework. We will use for this tutorial a platform of the company Cypress® with a capacitive touch sensor and a RGB-LED. 
 
