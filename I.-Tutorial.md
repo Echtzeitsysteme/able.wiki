@@ -24,6 +24,9 @@ After a successful installation we will import the framework we will work from h
 To be able to install software to your device from the IDE you need to active the developer mode,
 refer to [https://developer.android.com/studio/debug/dev-options](this).
 
+### Error: Failed to find Build Tools revision 26.0.1
+To solve this problem install `Build Tools` and sync project.
+
 # Creating an Activity
 
 # GUI
