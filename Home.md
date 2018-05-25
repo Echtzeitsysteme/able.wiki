@@ -18,7 +18,7 @@ ABLE, Android Bluetooth-Low-Energy, is a framework that can help you to connect 
 
 # IoT examples using the ABLE framework
 ### Cypress CapLED 
-In this example ABLE is used to read/write sensor data on a platform of the company Cypress® with a capacitive sensor and a RGB LED.
+In this example ABLE is used to read/write sensor data on the plattform [CY8CKIT-042-BLE](http://www.cypress.com/documentation/development-kitsboards/cy8ckit-042-ble-bluetooth-low-energy-42-compliant-pioneer-kit) of the company [Cypress®](http://www.cypress.com) with a capacitive sensor and a RGB LED.
 
 
 <img src="https://raw.githubusercontent.com/Echtzeitsysteme/able/puria-dev/android/screenshots/ABLE3.png" height ="500px" />
