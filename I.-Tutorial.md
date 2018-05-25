@@ -27,6 +27,9 @@ refer to [https://developer.android.com/studio/debug/dev-options](this).
 ### Error: Failed to find Build Tools revision 26.0.1
 To solve this problem install `Build Tools` and sync project.
 
+### Android Gradle Plugin Update Recommended
+Don't update your gradle plugin and choose `Don't remind me again for this project`.
+
 # Creating an Activity
 
 # GUI
