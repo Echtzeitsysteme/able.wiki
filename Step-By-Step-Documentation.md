@@ -7,7 +7,7 @@ This step-by-step is for alle users that want to learn quickly the usage of the 
 
 # Prerequisites
 Before you start this tutorial make sure, that you have installed the following softwares.
-* JDK: http://www.oracle.com/technetwork/java/javase/overview/index.html
+* JDK: [Download](http://www.oracle.com/technetwork/java/javase/overview/index.html)
 * Android Studio: [Download](https://developer.android.com/studio/#downloads) | [Installation tutorial](https://developer.android.com/studio/install)
 
 
