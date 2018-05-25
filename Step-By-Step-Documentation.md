@@ -9,6 +9,9 @@ This step-by-step is for alle users that want to learn quickly the usage of the 
 Before you start this tutorial make sure, that you have installed the following softwares.
 * JDK: [Download](http://www.oracle.com/technetwork/java/javase/overview/index.html)
 * Android Studio: [Download](https://developer.android.com/studio/#downloads) | [Installation tutorial](https://developer.android.com/studio/install)
+* Android SDK 26
+* Android Build Tools v26.0.1
+* ABLE framework: [Download](https://github.com/Echtzeitsysteme/able/tree/master/android)
 
 
 We will skip the part of the configuration of the periphery we are using. For you it is important that you configure your device with specific UUIDs, which we will need later. 
