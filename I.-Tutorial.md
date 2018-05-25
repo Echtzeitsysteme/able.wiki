@@ -16,6 +16,9 @@ Before you start this tutorial make sure, that you have installed the following 
 
 We will skip the part of the configuration of the periphery we are using. For you it is important that you configure your device with specific UUIDs, which we will need later. 
 
+# Importing the framework
+After a successful installation we will import the framework we will work from here on. Start Android Studio and select `** Open an existing Android Studio project**`
+
 # Creating an Activity
 
 # GUI
