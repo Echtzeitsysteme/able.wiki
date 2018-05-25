@@ -4,3 +4,11 @@ ABLE, Android Bluetooth-Low-Energy, is a framework that can help you to connect 
 
 #  Motivation
 This step-by-step is for alle users that want to learn quickly the usage of the able framework. Therefor an example with a IoT-device is used to describe how to add your own device to the framework. We will use for this tutorial a platform of the company Cypress® with a capacitive touch sensor and a RGB-LED. 
+
+# Prerequisites
+Before you start this tutorial make sure, that you have installed the following softwares.
+* JDK: http://www.oracle.com/technetwork/java/javase/overview/index.html
+* Android Studio: https://developer.android.com/studio/#downloads
+ * test
+
+We will skip the part of the configuration of the periphery we are using. For you it is important that you configure your device with specific UUIDs, which we will need later. 
