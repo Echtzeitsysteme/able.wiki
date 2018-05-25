@@ -18,7 +18,11 @@ Before you start this tutorial make sure, that you have installed the following 
 We will skip the part of the configuration of the periphery we are using. For you it is important that you configure your device with specific UUIDs, which we will need later. 
 
 # Importing the framework
-After a successful installation we will import the framework we will work from here on. Start Android Studio and select `** Open an existing Android Studio project**`
+After a successful installation we will import the framework we will work from here on. Start Android Studio and select `** Open an existing Android Studio project**`, you will be prompted to navigate to the directory. Choose the able folder and follow the instructions receiving from the IDE considering setup, consider the initialization might take time. 
+
+### Configuration of smartphone
+To be able to install software to your device from the IDE you need to active the developer mode,
+refer to [https://developer.android.com/studio/debug/dev-options](this).
 
 # Creating an Activity
 
