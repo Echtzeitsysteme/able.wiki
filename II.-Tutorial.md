@@ -36,9 +36,11 @@ As long as the installation was successful so far you can deploy that imported p
 # Creating an Activity
 ### Why do I need an Activity?
 After the scanning process in the ABLE app you can choose between the devices that are found. To have a specific control page for your device, you have to create your own activity. **Otherwise you can skip this tutorial to the step Service Registry.**
-### Package creation and Manifest
+### Package creation
 Use the navigator on the left side of Android Studio and go to the folder `Application/Java/de.tu.darmstadt.es` and create a new package with the name of your device. In this case we use `capled` for our example. In the package we are going to create the class `CapLEDActivity` and the interface `CapLEDConstants`. 
 
+
+### CapLedConstants
 In `CapLEDConstants` we save the `UUIDs` of our BLE connection as variables. 
 
 ```
@@ -53,6 +55,8 @@ public interface CapLEDConstants {
 * `CAPLED_LED_CHARACTERISTIC_UUID`: 
 * `CAPLED_CAP_CHARACTERISTIC_UUID`:
 * `CccdUUID`:
+
+### CapLEDActivity
 
 `CapLEDActivity` has to implement the `BLEServiceListener` interface, this ensures that every case, which considers bluetooth connection, is handled by this activity. In addition `CapLEDActivity` has to extend the Android Activity class. 
 
@@ -92,6 +96,8 @@ public class CapLEDActivity extends Activity implements BLEServiceListener {
     }
 }
 ```
+
+### Manifest
 
 # GUI
 
