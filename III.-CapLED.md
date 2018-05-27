@@ -37,12 +37,12 @@ If not otherwise necessary the latest version is recommended, missing software w
 
 ### Setting up given workspace in PSoC Creator and program it on the microcontroller 
 The workspace which we will use to program the microcontroller is part of this repository, as you can find it under the following directory **able/capsenseled** . The complete repository can be cloned, using the following command:  
-git clone https://github.com/Echtzeitsysteme/able.git  
+`git clone https://github.com/Echtzeitsysteme/able.git`  
 while beeing in the directory where you want to store the content,  
 or copied as a folder from github, as you enter the main page.  
 
 If the mentioned workspace is stored locally, you can start PSoC Creator.
-To include it to the IDE navigate to **File**  
+To include it to the IDE navigate to **`File`**  
 select **Open**
 chose **Project/Workspace**
 A menu will appear where you can should select the directory where you stored the workspace.  For example **.../myDirectory/capsenseled**  
