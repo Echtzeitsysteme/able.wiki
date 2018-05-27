@@ -18,7 +18,7 @@ Set-up the PSoC software for the pioneer-kit hardware matching the CapLEDActivit
 Hardware and Software got no previous setup and is about to get it by this documentation from scratch.  
  
 
-Step 1:  
+### PSoC Creator 
 To install any kind of software to the given CY8CKIT-042-BLE-A, from now on referred to as microcontroller, a IDE(Integrated development environment) is needed. Here we are going to use PSoC Creater.
 
 For further information and a better understanding it is recommended visit the [Cypress](https://www.cypress.com) 
