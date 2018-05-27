@@ -58,7 +58,38 @@ public interface CapLEDConstants {
 
 ```
 public class CapLEDActivity extends Activity implements BLEServiceListener {
-   ...
+    @Override
+    public void onCreate(Bundle savedInstanceState)
+    {
+        super.onCreate(savedInstanceState);
+    }
+
+    @Override
+    protected void onResume()
+    {
+        super.onResume();
+
+    }
+
+    @Override
+    public void gattConnected() {
+
+    }
+
+    @Override
+    public void gattDisconnected() {
+
+    }
+
+    @Override
+    public void gattServicesDiscovered() {
+
+    }
+
+    @Override
+    public void dataAvailable(Intent intent) {
+
+    }
 }
 ```
 
