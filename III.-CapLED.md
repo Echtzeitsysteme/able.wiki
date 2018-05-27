@@ -69,7 +69,7 @@ To get the content follow the steps mentioned earlier considering receiving this
 ### Import existing project to android studio  
 Start Android Studio and select ** Open an existing Android Studio project**,  
 you will be prompted to navigate to the directory.  
-Referring to the earlier example this could be **.../myAndroidStudioWorkspace/able/android**  
+Referring to the earlier example this could be **`.../myAndroidStudioWorkspace/able/android`**  
 Follow the instructions receiving from the IDE considering setup,  consider the initialization might take time:  
 **Configuration of mobile device:** To be able to install software to your device from the IDE you need to active the developer mode,  
 refer to [this](https://developer.android.com/studio/debug/dev-options.html) .    
