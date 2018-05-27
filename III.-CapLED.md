@@ -44,13 +44,14 @@ or copied as a folder from github, as you enter the main page.
 
  
 If the mentioned workspace is stored locally, you can start PSoC Creator.
-To include it to the IDE navigate to **`File`**  select **`Open`** chose **`Project/Workspace`**.
-A menu will appear where you can should select the directory where you stored the workspace.  For example **`.../myDirectory/capsenseled`**. The file you should select is named **`capsenseled.cywrk`**.  
+To include it to the IDE navigate to `File`  select `Open` chose `Project/Workspace`.
+A menu will appear where you can should select the directory where you stored the workspace.  For example `.../myDirectory/capsenseled`. The file you should select is named `capsenseled.cywrk`.  
 This steps will open the prepared workspace. For further information you should consider [this tutorial](http://www.cypress.com/products/psoc-4-ble-bluetooth-smart) .
 
 While the workspace starts for the first time you can plug in the microcontroller via usb to your computer.
-If everything is installed you should click on **program** button which is available on the top menu as an icon, or as an alternative use the hotkey **`Ctrl + F5`** . The logs from the IDE will end with:  
-**`Device 'Devicename' was successfully programmed at "date" "time"`** .
+If everything is installed you should click on `program button`, which is available on the top menu as an icon, or as an alternative use the hotkey `Ctrl + F5` . The logs from the IDE will end with:  
+
+`Device 'Devicename' was successfully programmed at "date" "time"`
 
 The behavior from the microcontroller should have changed to a blinking blue led, which represents the advertising mode. This concludes the setup of the microcontroller, further on we will install an environment to install the framework and work through given examples to get used to this.   
 
