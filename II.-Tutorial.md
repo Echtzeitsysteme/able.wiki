@@ -56,6 +56,7 @@ public interface CapLEDConstants {
 * `CAPLED_CAP_CHARACTERISTIC_UUID`:
 * `CccdUUID`:
 
+
 ### CapLEDActivity
 
 `CapLEDActivity` has to implement the `BLEServiceListener` interface, this ensures that every case, which considers bluetooth connection, is handled by this activity. In addition `CapLEDActivity` has to extend the Android Activity class. 
