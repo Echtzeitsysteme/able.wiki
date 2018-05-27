@@ -6,10 +6,10 @@ If you are using the [CY8CKIT-042-BLE-A](http://www.cypress.com/documentation/de
 
 ## Importing PSoC code for the Cypress® CY8CKIT-042-BLE-A 
 
-Requirements:  
+### Requirements  
 * CY8CKIT-042-BLE-A  
-* Android device which runs version 6.0 or higher  
-* Device which runs windows 7 or higher  
+* Android device which runs version **Android 6.0** or higher  
+* Device which runs **Windows 7** or higher  
 
 Assumption:  
 Hardware and Software got no previous setup and is about to get it by this documentation from scratch.  
