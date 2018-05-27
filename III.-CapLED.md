@@ -5,10 +5,11 @@
 If you are using the [CY8CKIT-042-BLE-A](http://www.cypress.com/documentation/development-kitsboards/cy8ckit-042-ble-bluetooth-low-energy-42-compliant-pioneer-kit) you can use this tutorial to setup your pioneer kit to use the CapLED Activity shown in [this tutorial](). After a successful installation you can control the red LED on the platform and read your finger position on the capacitive sensor.  
 
 ## Importing PSoC code for the Cypress® CY8CKIT-042-BLE-A 
+
 Requirements:  
-CY8CKIT-042-BLE-A  
-Android device which runs version 6.0 or higher  
-Device which runs windows 7 or higher  
+* CY8CKIT-042-BLE-A  
+* Android device which runs version 6.0 or higher  
+* Device which runs windows 7 or higher  
 
 Assumption:  
 Hardware and Software got no previous setup and is about to get it by this documentation from scratch.  
