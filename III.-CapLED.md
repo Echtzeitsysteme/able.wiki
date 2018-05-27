@@ -7,7 +7,7 @@ If you are using the [CY8CKIT-042-BLE-A](http://www.cypress.com/documentation/de
 ## Importing PSoC code for the Cypress® CY8CKIT-042-BLE-A 
 
 ### Goal  
-Set-up the counterpart for the pioneer-kit hardware for the CapLEDActivity, which is shown in [this tutorial]().  
+Set-up the PSoC software for the pioneer-kit hardware matching the CapLEDActivity, which is shown in [this tutorial]().  
 
 ### Requirements  
 * CY8CKIT-042-BLE-A  
