@@ -49,6 +49,10 @@ public interface CapLEDConstants {
     UUID CccdUUID = UUID.fromString("00002902-0000-1000-8000-00805f9b34fb");
 }
 ```
+* `CAPLED_SERVICE_UUID`: 
+* `CAPLED_LED_CHARACTERISTIC_UUID`: 
+* `CAPLED_CAP_CHARACTERISTIC_UUID`:
+* `CccdUUID`:
 
 
 
