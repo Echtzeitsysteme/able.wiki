@@ -6,16 +6,17 @@ If you are using the [CY8CKIT-042-BLE-A](http://www.cypress.com/documentation/de
 
 ## Importing PSoC code for the Cypress® CY8CKIT-042-BLE-A 
 
+### Goal  
+Set-up the counterpart for the pioneer-kit hardware for the CapLEDActivity, which is shown in [this tutorial]().  
+
 ### Requirements  
 * CY8CKIT-042-BLE-A  
 * Android device which runs version **Android 6.0** or higher  
 * Device which runs **Windows 7** or higher  
 
-Assumption:  
+### Assumption 
 Hardware and Software got no previous setup and is about to get it by this documentation from scratch.  
-
-Goal:  
-Set-up an environment for the programmer, which is fundamental and from which he can build further on.  
+ 
 
 Step 1:  
 To install any kind of software to the given CY8CKIT-042-BLE-A, from now on referred to as microcontroller, a IDE(Integrated development environment) is needed. Here we are going to use PSoC Creater.
@@ -167,6 +168,5 @@ You will need to adjust at least those four last methods if you want to use anot
 
 
   
-
 
 
