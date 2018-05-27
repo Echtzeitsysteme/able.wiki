@@ -98,7 +98,7 @@ Every new Activity should be registered in the `AndroidManifest.xml` of the ABLE
 
 `<activity android:name="de.tudarmstadt.es.capled.CapLEDActivity" />`
 
-
+Further details about the `AndroidManifest.xml` you can find [here](https://developer.android.com/guide/topics/manifest/manifest-intro).
 
 # GUI
 
