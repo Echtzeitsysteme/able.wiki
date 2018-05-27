@@ -68,3 +68,7 @@ public ServiceRegistry(){
    registeredServices.put(UUID.fromString("00000000-0000-1000-8000-00805f9b34f0"), CapLEDActivity.class);
 }
 ```
+
+# CY8CKIT-042-BLE-A
+
+If you have the [CY8CKIT-042-BLE-A](http://www.cypress.com/documentation/development-kitsboards/cy8ckit-042-ble-bluetooth-low-energy-42-compliant-pioneer-kit) and want to test the CapLEDActivity control page, then you can continue with [this tutorial](https://github.com/Echtzeitsysteme/able/wiki/III.-CapLED) to install [our PSoC code](https://github.com/Echtzeitsysteme/able/tree/master/capsenseled) on your kit. 
