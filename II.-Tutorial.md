@@ -34,6 +34,9 @@ Don't update your gradle plugin and choose `Don't remind me again for this proje
 As long as the installation was successful so far you can deploy that imported project to your device via `Run -> Debug Application` and choosing your device which should be connected and set up to developer mode, mentioned earlier. If the device is not listed please refer to the reference. This concludes the initial setup for Android Studio. Next step will be an explanation how to switch from a generic sight of view to a specific and vice versa.
 
 # Creating an Activity
+### Why do I need an Activity?
+After the scanning process in the ABLE app you can choose between the devices that are found. To have a specific control page for your device, you have to create your own activity.
+Use the navigator on the left side of Android Studio and go to the folder `Application/Java/de.tu.darmstadt.es` and create a new package with the name of your 
 
 # GUI
 
