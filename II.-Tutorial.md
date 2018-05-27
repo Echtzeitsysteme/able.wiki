@@ -49,7 +49,7 @@ public interface CapLEDConstants {
     UUID CccdUUID = UUID.fromString("00002902-0000-1000-8000-00805f9b34fb");
 }
 ```
-* `CAPLED_SERVICE_UUID`: 
+* `CAPLED_SERVICE_UUID`: We need a unique `UUID` which helps us to separate our CapLED service from other service found in the BLE scan of ABLE. Furthermore you add this `UUID` later in this tutorial to the `ServiceRegistry`.
 * `CAPLED_LED_CHARACTERISTIC_UUID`: 
 * `CAPLED_CAP_CHARACTERISTIC_UUID`:
 * `CccdUUID`:
