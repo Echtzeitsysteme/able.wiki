@@ -94,6 +94,11 @@ public class CapLEDActivity extends Activity implements BLEServiceListener {
 ```
 
 ### Manifest
+Every new Activity should be registered in the `AndroidManifest.xml` of the ABLE app. Therefor add your ActivityClass to the `<application> ... </applciation>` part of the `AndroidManifest.xml`. For the CapLED example we add:
+
+`<activity android:name="de.tudarmstadt.es.capled.CapLEDActivity" />`
+
+
 
 # GUI
 
