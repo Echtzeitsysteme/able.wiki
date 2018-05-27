@@ -73,27 +73,22 @@ public class CapLEDActivity extends Activity implements BLEServiceListener {
     protected void onResume()
     {
         super.onResume();
-
     }
 
     @Override
     public void gattConnected() {
-
     }
 
     @Override
     public void gattDisconnected() {
-
     }
 
     @Override
     public void gattServicesDiscovered() {
-
     }
 
     @Override
     public void dataAvailable(Intent intent) {
-
     }
 }
 ```
