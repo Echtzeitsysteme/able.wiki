@@ -186,7 +186,7 @@ public void readLedCharacteristic() {
 }
 ```
 
-If we want for example to write a value of a characteristic to turn on a led we can call this functions:
+If we want for example to write a value of a characteristic to turn on a LED we can call this functions:
 
 ```
 mLedCharacteristic.setValue(byteVal);
