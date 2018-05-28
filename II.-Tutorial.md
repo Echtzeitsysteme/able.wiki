@@ -145,13 +145,11 @@ But for the beginning you can use these simple implementations of the most impor
   @Override
     public void gattConnected() {
         mConnected = true;
-        updateConnectionState(R.string.connected);
   }
 
     @Override
     public void gattDisconnected() {
         mConnected = false;
-        updateConnectionState(R.string.disconnected);
     }
 
     @Override
