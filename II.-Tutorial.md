@@ -106,6 +106,30 @@ Every new Activity should be registered in the `AndroidManifest.xml` of the ABLE
 
 Further details about the `AndroidManifest.xml` you can find [here](https://developer.android.com/guide/topics/manifest/manifest-intro).
 
+### Gatt Server
+
+Now that we can access the given `UUIDs` through the interface we created, we can create an activity class.
+
+**Important:** The newly created activity class has to implement the `BLEServiceListener` interface, this ensures that every case, which considers bluetooth connection, is handled by this activity.  
+ 
+By looking at the `BLEServiceListener` interface one can see that it contains four method stubs.  
+* `gattConnected()`
+* `gattDisconnected()`
+* `gattServiceDiscovered()`
+* `dataAvailable(Intent intent)`
+
+
+To understand what they are for and when they got called you should take a look at the `BLEBroadcastReceiver.class`. This class is responsible to listen and call if any kind of event happened. At the bottom of the class you can find the current state, it listens for the following events:  
+
+* `ACTION_GATT_CONNECTED` 
+* `ACTION_GATT_DISCONNECTED` 
+* `ACTION_GATT_SERVICE_DISCOVERED`  
+* `ACTION_DATA_AVAILABLE`
+
+If you want to add further elements please see this [reference].(https://developer.android.com/reference/android/content/IntentFilter.html)    
+Basically you need to look up which event triggers which keyword and add those to the existing list.  
+Additionally one needs to edit the **onReceive(Context context, Intent intent)** method gets called if one of those event happen. 
+
 # GUI
 
 # Service Registry
