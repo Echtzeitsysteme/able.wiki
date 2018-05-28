@@ -132,6 +132,16 @@ Basically you need to look up which event triggers which keyword and add those t
 But for the beginning you can use these simple implementations of the most important methods.
 
 ```
+    private boolean mConnected = false;
+
+    public static BluetoothGattCharacteristic mLedCharacteristic;
+    private static BluetoothGattCharacteristic mCapsenseCharacteristic;
+    private static BluetoothGattDescriptor mCapSenseCccd;
+
+    private static String mCapSenseValue = "-1"; // a string to save the CapSense value
+```
+
+```
   @Override
     public void gattConnected() {
         mConnected = true;
