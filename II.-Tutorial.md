@@ -132,60 +132,66 @@ Basically you need to look up which event triggers which keyword and add those t
 But for the beginning you can use these simple implementations of the most important methods.
 
 ```
-    private boolean mConnected = false;
+private boolean mConnected = false;
 
-    public static BluetoothGattCharacteristic mLedCharacteristic;
-    private static BluetoothGattCharacteristic mCapsenseCharacteristic;
-    private static BluetoothGattDescriptor mCapSenseCccd;
+public static BluetoothGattCharacteristic mLedCharacteristic;
+private static BluetoothGattCharacteristic mCapsenseCharacteristic;
+private static BluetoothGattDescriptor mCapSenseCccd;
 
-    private static String mCapSenseValue = "-1"; // a string to save the CapSense value
+private static String mCapSenseValue = "-1"; // a string to save the CapSense value
 ```
 
 ```
-  @Override
-    public void gattConnected() {
-        mConnected = true;
-  }
+@Override
+public void gattConnected() {
+    mConnected = true;
+}
 
-    @Override
-    public void gattDisconnected() {
-        mConnected = false;
+@Override
+public void gattDisconnected() {
+    mConnected = false;
+}
+
+@Override
+public void gattServicesDiscovered() {
+    BluetoothGattService mService = BluetoothLeService.mBluetoothGatt.getService(CapLEDConstants.CAPLED_SERVICE_UUID);
+
+    mLedCharacteristic = mService.getCharacteristic(CapLEDConstants.CAPLED_LED_CHARACTERISTIC_UUID);
+    mCapsenseCharacteristic = mService.getCharacteristic(CapLEDConstants.CAPLED_CAP_CHARACTERISTIC_UUID);
+    mCapSenseCccd = mCapsenseCharacteristic.getDescriptor(CapLEDConstants.CccdUUID);
+
+    // You can read here informations, we use for example readLedCharacteristic() to check if the LED is on or off
+    readLedCharacteristic();
+}
+
+@Override
+public void dataAvailable(Intent intent) {
+    String uuid = BluetoothLeService.getmCharacteristicToPass().getUuid().toString();
+    if(uuid.equals(CapLEDConstants.CAPLED_CAP_CHARACTERISTIC_UUID.toString()))
+    {
+        mCapSenseValue = BluetoothLeService.getmCharacteristicToPass().getIntValue(BluetoothGattCharacteristic.FORMAT_SINT16,0).toString();
     }
-
-    @Override
-    public void gattServicesDiscovered() {
-        BluetoothGattService mService = BluetoothLeService.mBluetoothGatt.getService(CapLEDConstants.CAPLED_SERVICE_UUID);
-
-        mLedCharacteristic = mService.getCharacteristic(CapLEDConstants.CAPLED_LED_CHARACTERISTIC_UUID);
-        mCapsenseCharacteristic = mService.getCharacteristic(CapLEDConstants.CAPLED_CAP_CHARACTERISTIC_UUID);
-        mCapSenseCccd = mCapsenseCharacteristic.getDescriptor(CapLEDConstants.CccdUUID);
-
-        // You can read here informations, we use for example readLedCharacteristic() to check if the LED is on or off
-        readLedCharacteristic();
-    }
-
-   @Override
-    public void dataAvailable(Intent intent) {
-        String uuid = BluetoothLeService.getmCharacteristicToPass().getUuid().toString();
-        if(uuid.equals(CapLEDConstants.CAPLED_CAP_CHARACTERISTIC_UUID.toString()))
-        {
-            mCapSenseValue = BluetoothLeService.getmCharacteristicToPass().getIntValue(BluetoothGattCharacteristic.FORMAT_SINT16,0).toString();
-        }
-    }
+}
 ```
 
-A simple read of a characteristic can look like this:
+A simple read command can look like this:
 
 ```
-    public void readLedCharacteristic() {
-        if (BluetoothLeService.existBluetoothAdapter() == false ||
-                BluetoothLeService.existBluetoothGatt() == false) {
-            Log.w(TAG, "BluetoothAdapter not initialized");
-            return;
-        }
-        BluetoothLeService.genericReadCharacteristic(mLedCharacteristic);
+public void readLedCharacteristic() {
+    if (BluetoothLeService.existBluetoothAdapter() == false || BluetoothLeService.existBluetoothGatt() == false) {
+        Log.w(TAG, "BluetoothAdapter not initialized");
+        return;
     }
+    BluetoothLeService.genericReadCharacteristic(mLedCharacteristic);
+}
 ```
+
+If we want for example to write a value of a characteristic to turn on a led we can call this functions:
+
+```
+mLedCharacteristic.setValue(byteVal);
+BluetoothLeService.genericWriteCharacteristic(mLedCharacteristic);
+``` 
 
 # Service Registry
 The service registry is the class that holds UUIDs and Class<?> pairs in a HashMap. To register your device in the ABLE framework you have to add your UUID and Class<?> pair to the registry. In our example we have the UUID `00000000-0000-1000-8000-00805f9b34f0` and the Class `CapLEDActivity `. You only have to edit the constructor of the Service Registry like this.
