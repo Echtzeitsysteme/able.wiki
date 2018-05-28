@@ -126,7 +126,7 @@ To understand what they are for and when they got called you should take a look 
 * `ACTION_GATT_SERVICE_DISCOVERED`  
 * `ACTION_DATA_AVAILABLE`
 
-If you want to add further elements please see this [reference].(https://developer.android.com/reference/android/content/IntentFilter.html)    
+If you want to add further elements please see this [reference](https://developer.android.com/reference/android/content/IntentFilter.html).    
 Basically you need to look up which event triggers which keyword and add those to the existing list.  
 Additionally one needs to edit the **onReceive(Context context, Intent intent)** method gets called if one of those event happen. 
 
