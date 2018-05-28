@@ -174,6 +174,19 @@ But for the beginning you can use these simple implementations of the most impor
     }
 ```
 
+A simple read of a characteristic can look like this:
+
+```
+    public void readLedCharacteristic() {
+        if (BluetoothLeService.existBluetoothAdapter() == false ||
+                BluetoothLeService.existBluetoothGatt() == false) {
+            Log.w(TAG, "BluetoothAdapter not initialized");
+            return;
+        }
+        BluetoothLeService.genericReadCharacteristic(mLedCharacteristic);
+    }
+```
+
 # Service Registry
 The service registry is the class that holds UUIDs and Class<?> pairs in a HashMap. To register your device in the ABLE framework you have to add your UUID and Class<?> pair to the registry. In our example we have the UUID `00000000-0000-1000-8000-00805f9b34f0` and the Class `CapLEDActivity `. You only have to edit the constructor of the Service Registry like this.
 
