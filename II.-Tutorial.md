@@ -127,8 +127,44 @@ To understand what they are for and when they got called you should take a look 
 * `ACTION_DATA_AVAILABLE`
 
 If you want to add further elements please see this [reference](https://developer.android.com/reference/android/content/IntentFilter.html).    
-Basically you need to look up which event triggers which keyword and add those to the existing list.  
-Additionally one needs to edit the **onReceive(Context context, Intent intent)** method gets called if one of those event happen. 
+Basically you need to look up which event triggers which keyword and add those to the existing list. Additionally one needs to edit the `onReceive(Context context, Intent intent)` method gets called if one of those event happen. 
+
+But for the beginning you can use these simple implementations of the most important methods.
+
+```
+  @Override
+    public void gattConnected() {
+        mConnected = true;
+        updateConnectionState(R.string.connected);
+  }
+
+    @Override
+    public void gattDisconnected() {
+        mConnected = false;
+        updateConnectionState(R.string.disconnected);
+    }
+
+    @Override
+    public void gattServicesDiscovered() {
+        BluetoothGattService mService = BluetoothLeService.mBluetoothGatt.getService(CapLEDConstants.CAPLED_SERVICE_UUID);
+
+        mLedCharacteristic = mService.getCharacteristic(CapLEDConstants.CAPLED_LED_CHARACTERISTIC_UUID);
+        mCapsenseCharacteristic = mService.getCharacteristic(CapLEDConstants.CAPLED_CAP_CHARACTERISTIC_UUID);
+        mCapSenseCccd = mCapsenseCharacteristic.getDescriptor(CapLEDConstants.CccdUUID);
+
+        // You can read here informations, we use for example readLedCharacteristic() to check if the LED is on or off
+        readLedCharacteristic();
+    }
+
+   @Override
+    public void dataAvailable(Intent intent) {
+        String uuid = BluetoothLeService.getmCharacteristicToPass().getUuid().toString();
+        if(uuid.equals(CapLEDConstants.CAPLED_CAP_CHARACTERISTIC_UUID.toString()))
+        {
+            mCapSenseValue = BluetoothLeService.getmCharacteristicToPass().getIntValue(BluetoothGattCharacteristic.FORMAT_SINT16,0).toString();
+        }
+    }
+```
 
 # GUI
 
