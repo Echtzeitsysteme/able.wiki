@@ -1,4 +1,4 @@
-<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/android/Application/src/main/res/drawable-hdpi/capled.png?raw=true" />
+<img src="https://github.com/Echtzeitsysteme/able/blob/master/android/Application/src/main/res/drawable-hdpi/capled.png?raw=true" />
 
 ***
 
