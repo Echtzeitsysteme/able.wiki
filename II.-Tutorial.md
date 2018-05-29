@@ -58,9 +58,9 @@ public interface CapLEDConstants {
 }
 ```
 * `CAPLED_SERVICE_UUID`: We need a unique `UUID` which helps us to separate our CapLED service from other service found in the BLE scan of ABLE. Furthermore you add this `UUID` later in this tutorial to the `ServiceRegistry`.
-* `CAPLED_LED_CHARACTERISTIC_UUID`: 
-* `CAPLED_CAP_CHARACTERISTIC_UUID`:
-* `CccdUUID`:
+* `CAPLED_LED_CHARACTERISTIC_UUID`: `UUID` of the LED characteristic of the CapLED service
+* `CAPLED_CAP_CHARACTERISTIC_UUID`: `UUID` of the CapSense characteristic of the CapLED service
+* `CccdUUID`: `UUID` of the CapSense description to enable/disable notifications 
 
 
 ### CapLEDActivity
