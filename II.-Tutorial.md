@@ -119,10 +119,10 @@ Now that we can access the given `UUIDs` through the interface we created, we ca
 **Important:** The newly created activity class has to implement the `BLEServiceListener` interface, this ensures that every case, which considers bluetooth connection, is handled by this activity.  
  
 By looking at the `BLEServiceListener` interface one can see that it contains four method stubs.  
-* `gattConnected()`
-* `gattDisconnected()`
-* `gattServiceDiscovered()`
-* `dataAvailable(Intent intent)`
+* `gattConnected()`: Set connection variable to true and update UI items.
+* `gattDisconnected()`: Set connection variable to false and update UI items.
+* `gattServiceDiscovered()`: This method is very important as it assign the attributes from the class to the correct corresponding attributes from the device.
+* `dataAvailable(Intent intent)`: As soon as data is available from the BLE Server this method gets called.
 
 
 To understand what they are for and when they got called you should take a look at the `BLEBroadcastReceiver.class`. This class is responsible to listen and call if any kind of event happened. At the bottom of the class you can find the current state, it listens for the following events:  
