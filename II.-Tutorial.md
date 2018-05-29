@@ -193,6 +193,13 @@ mLedCharacteristic.setValue(byteVal);
 BluetoothLeService.genericWriteCharacteristic(mLedCharacteristic);
 ``` 
 
+Similar to that descriptions of a characteristic can be changed:
+
+```
+mCapSenseCccd.setValue(byteVal);
+BluetoothLeService.mBluetoothGatt.writeDescriptor(mCapSenseCccd);
+```
+
 More details about Bluetooth® GATT layer you can find [here](http://dev.ti.com/tirex/content/simplelink_cc2640r2_sdk_1_35_00_33/docs/ble5stack/ble_user_guide/html/ble-stack/gatt.html). 
 
 # Service Registry
