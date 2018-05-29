@@ -221,4 +221,4 @@ public ServiceRegistry(){
 
 # CY8CKIT-042-BLE-A
 
-If you have the [CY8CKIT-042-BLE-A](http://www.cypress.com/documentation/development-kitsboards/cy8ckit-042-ble-bluetooth-low-energy-42-compliant-pioneer-kit) and want to test the CapLEDActivity control page, then you can continue with [this tutorial](https://github.com/Echtzeitsysteme/able/wiki/III.-CapLED) to install [our PSoC code](https://github.com/Echtzeitsysteme/able/tree/master/capsenseled) on your kit. 
+If you have the [CY8CKIT-042-BLE-A](http://www.cypress.com/documentation/development-kitsboards/cy8ckit-042-ble-bluetooth-low-energy-42-compliant-pioneer-kit) and want to test the CapLEDActivity control page, then you can continue with [this tutorial](https://github.com/Echtzeitsysteme/able/wiki/III.-Cypress®-CY8CKIT-042-BLE-A) to install [our PSoC code](https://github.com/Echtzeitsysteme/able/tree/master/capsenseled) on your kit. 
