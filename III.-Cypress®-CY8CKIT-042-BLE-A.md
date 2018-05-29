@@ -80,7 +80,7 @@ This concludes the initial setup for Android Studio. Next step will be an explan
 
 # ServiceRegistry
 
-For the CapLED example please add the following `UUID` to the `ServiceRegistry` constructor.
+For the CapLED example please add the following `UUID` to the `ServiceRegistry` constructor inside the ABLE framework.
 
 ```
 registeredServices.put(UUID.fromString("00000000-0000-1000-8000-00805f9b34f0"), CapLEDActivity.class);
