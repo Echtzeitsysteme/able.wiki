@@ -56,28 +56,6 @@ If everything is installed you should click on `program button`, which is availa
 
 The behavior from the microcontroller should have changed to a blinking blue led, which represents the advertising mode. This concludes the setup of the microcontroller, further on we will install an environment to install the framework and work through given examples to get used to this.   
 
-
-
-## Android Studio setup and importing the framework 
-First step is to install java se jdk from the official oracle [webpage.](http://www.oracle.com/technetwork/java/javase/overview/index.html)  
-Choose your operating system, supported are windows, linux and macOS.  
-After installing Java download and install [Android Studio](https://developer.android.com/studio/index.html#downloads) .  
-For a specific step by step explanation consider [this](https://developer.android.com/studio/install.html) .  
-
-After a successful installation we will import the framework we will work from here on.
-To get the content follow the steps mentioned earlier considering receiving this repository.
-### Import existing project to android studio  
-Start Android Studio and select `Open an existing Android Studio project`,  
-you will be prompted to navigate to the directory.  
-Referring to the earlier example this could be `.../myAndroidStudioWorkspace/able/android`
-Follow the instructions receiving from the IDE considering setup,  consider the initialization might take time:  
-**Configuration of mobile device:** To be able to install software to your device from the IDE you need to active the developer mode,  
-refer to [this](https://developer.android.com/studio/debug/dev-options.html) .    
-**Error:** Failed to find Build Tools revision 26.0.1 -> Install Build Tools ... and sync project  
-**Android Gradle Plugin Update Recommended**:...-> Don't remind me again for this project.
-**Installation on device** As long as the installation was successful so far you can deploy that imported project to your device via `Run -> Debug Application` and choosing your device which should be connected and set up to developer mode, mentioned earlier. If the device is not listed please refer to the reference. 
-This concludes the initial setup for Android Studio. Next step will be an explanation how to switch from a generic sight of view to a specific and vice versa.   
-
 # ServiceRegistry
 
 For the CapLED example please add the following `UUID` to the `ServiceRegistry` constructor inside the ABLE framework.
