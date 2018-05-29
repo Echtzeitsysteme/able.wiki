@@ -193,6 +193,8 @@ mLedCharacteristic.setValue(byteVal);
 BluetoothLeService.genericWriteCharacteristic(mLedCharacteristic);
 ``` 
 
+More details about Bluetooth® GATT layer you can find [here](http://dev.ti.com/tirex/content/simplelink_cc2640r2_sdk_1_35_00_33/docs/ble5stack/ble_user_guide/html/ble-stack/gatt.html). 
+
 # Service Registry
 The service registry is the class that holds UUIDs and Class<?> pairs in a HashMap. To register your device in the ABLE framework you have to add your UUID and Class<?> pair to the registry. In our example we have the UUID `00000000-0000-1000-8000-00805f9b34f0` and the Class `CapLEDActivity `. You only have to edit the constructor of the Service Registry like this.
 
