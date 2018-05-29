@@ -4,10 +4,10 @@ This step-by-step is for alle users that want to learn quickly the usage of the 
 <table border="0">
 <tr>
 <td>
-<img src="https://raw.githubusercontent.com/Echtzeitsysteme/able/puria-dev/android/screenshots/ABLE1.png" height ="500px" />
+<img src="https://raw.githubusercontent.com/Echtzeitsysteme/able/master/android/screenshots/ABLE1.png" height ="500px" />
 </td>
 <td>
-<img src="https://raw.githubusercontent.com/Echtzeitsysteme/able/puria-dev/android/screenshots/ABLE3.png" height ="500px" />
+<img src="https://raw.githubusercontent.com/Echtzeitsysteme/able/master/android/screenshots/ABLE3.png" height ="500px" />
 </td>
 </tr>
 </table>
