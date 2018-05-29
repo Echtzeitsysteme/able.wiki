@@ -1,6 +1,6 @@
 <table border="0">
 <tr align="center">
-	<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/android/Application/src/main/res/drawable-hdpi/able_github.jpg" style="max-width:100%;" />
+	<img src="https://github.com/Echtzeitsysteme/able/master/android/Application/src/main/res/drawable-hdpi/able_github.jpg" style="max-width:100%;" />
 </tr>
 </table>
 
@@ -20,13 +20,13 @@ It shows you a list of available Bluetooth LE devices and provides an interface 
 ### [III. Cypress® CY8CKIT 042 BLE A](https://github.com/Echtzeitsysteme/able/wiki/III.-Cypress®-CY8CKIT-042-BLE-A)
 
 # Screenshots of the app
-<img src="https://raw.githubusercontent.com/Echtzeitsysteme/able/puria-dev/android/screenshots/ABLE1.png" height ="500px" />
-<img src="https://raw.githubusercontent.com/Echtzeitsysteme/able/puria-dev/android/screenshots/ABLE2.png" height ="500px" />
+<img src="https://raw.githubusercontent.com/Echtzeitsysteme/able/master/android/screenshots/ABLE1.png" height ="500px" />
+<img src="https://raw.githubusercontent.com/Echtzeitsysteme/able/master/android/screenshots/ABLE2.png" height ="500px" />
 
 # IoT examples using the ABLE framework
 ### Cypress CapLED 
 In this example, ABLE is used to read/write sensor data on the platform [CY8CKIT-042-BLE](http://www.cypress.com/documentation/development-kitsboards/cy8ckit-042-ble-bluetooth-low-energy-42-compliant-pioneer-kit) of the company [Cypress®](http://www.cypress.com) with a capacitive sensor and an RGB LED.
 
 
-<img src="https://raw.githubusercontent.com/Echtzeitsysteme/able/puria-dev/android/screenshots/ABLE3.png" height ="500px" />
-<img src="https://raw.githubusercontent.com/Echtzeitsysteme/able/puria-dev/android/screenshots/ABLE4.png" height ="500px" />
+<img src="https://raw.githubusercontent.com/Echtzeitsysteme/able/master/android/screenshots/ABLE3.png" height ="500px" />
+<img src="https://raw.githubusercontent.com/Echtzeitsysteme/able/master/android/screenshots/ABLE4.png" height ="500px" />
