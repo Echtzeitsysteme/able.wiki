@@ -99,14 +99,20 @@ public class CapLEDActivity extends Activity implements BLEServiceListener {
 }
 ```
 
-### Manifest
+Because of the concept which android uses for activities you can look [here](https://developer.android.com/guide/components/activities/activity-lifecycle.html) to see when and why methods like `onCreate(), onPause()...` get called. Taking the `CapLedActivity.class` as reference you can see that in the beginning most of the attributes consider visible elements like buttons, switches or labels. In the method `onCreate()` those visible elements are set or their initial attributes used for example initial values(name, adress) which got passed during the activity call.
+
+The method `onResume()` is important as it registers a [intent filter](https://developer.android.com/reference/android/content/IntentFilter.html) which was mentioned before. Without (un-)registration the class will not receive any kind of information from the events and their calls.
+For your first activity you can copy paste this method as it is to every new activity without modification.
+This is also for the following methods valid `onPause()` and `onDestroy()`.
+
+# Manifest
 Every new Activity should be registered in the `AndroidManifest.xml` of the ABLE app. Therefor add your ActivityClass to the `<application> ... </applciation>` part of the `AndroidManifest.xml`. For the CapLED example we add:
 
 `<activity android:name="de.tudarmstadt.es.capled.CapLEDActivity" />`
 
 Further details about the `AndroidManifest.xml` you can find [here](https://developer.android.com/guide/topics/manifest/manifest-intro).
 
-### Gatt Server
+# Gatt Server
 
 Now that we can access the given `UUIDs` through the interface we created, we can create an activity class.
 
