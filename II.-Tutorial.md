@@ -112,7 +112,7 @@ Every new Activity should be registered in the `AndroidManifest.xml` of the ABLE
 
 Further details about the `AndroidManifest.xml` you can find [here](https://developer.android.com/guide/topics/manifest/manifest-intro).
 
-# Gatt Server
+# GATT Server
 
 Now that we can access the given `UUIDs` through the interface we created, we can create an activity class.
 
