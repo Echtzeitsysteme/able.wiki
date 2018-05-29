@@ -76,7 +76,15 @@ refer to [this](https://developer.android.com/studio/debug/dev-options.html) .
 **Error:** Failed to find Build Tools revision 26.0.1 -> Install Build Tools ... and sync project  
 **Android Gradle Plugin Update Recommended**:...-> Don't remind me again for this project.
 **Installation on device** As long as the installation was successful so far you can deploy that imported project to your device via `Run -> Debug Application` and choosing your device which should be connected and set up to developer mode, mentioned earlier. If the device is not listed please refer to the reference. 
-This concludes the initial setup for Android Studio. Next step will be an explanation how to switch from a generic sight of view to a specific and vice versa.    
+This concludes the initial setup for Android Studio. Next step will be an explanation how to switch from a generic sight of view to a specific and vice versa.   
+
+# ServiceRegistry
+
+For the CapLED example please add the following `UUID` to the `ServiceRegistry` constructor.
+
+```
+registeredServices.put(UUID.fromString("00000000-0000-1000-8000-00805f9b34f0"), CapLEDActivity.class);
+```
 
 # How do I import the ABLE Android Framework?
 If you started with this tutorial please [read here](https://github.com/Echtzeitsysteme/able/wiki/II.-Tutorial) our detailed instruction about the import of the android code to Android Studio. 
