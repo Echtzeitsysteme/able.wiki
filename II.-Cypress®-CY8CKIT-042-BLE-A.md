@@ -57,12 +57,7 @@ If everything is installed you should click on `program button`, which is availa
 The behavior from the microcontroller should have changed to a blinking blue led, which represents the advertising mode. This concludes the setup of the microcontroller, further on we will install an environment to install the framework and work through given examples to get used to this.   
 
 # ServiceRegistry
-
-For the CapLED example please add the following `UUID` to the `ServiceRegistry` constructor inside the ABLE framework.
-
-```
-registeredServices.put(UUID.fromString("00000000-0000-1000-8000-00805f9b34f0"), CapLEDActivity.class);
-```
+To set the ServiceRegistry with your `UUID` please read [this tutorial](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#service-registry). 
 
 # How do I import the ABLE Android Framework?
 If you started with this tutorial please [read here](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial) our detailed instruction about the import of the android code to Android Studio. 
