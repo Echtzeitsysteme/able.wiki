@@ -39,8 +39,8 @@ To solve this problem install `Build Tools` and sync project.
 Don't update your gradle plugin and choose `Don't remind me again for this project`.
 
 <table border="0">
-<tr align="center" >
-<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/DontRemindMe.png" style="max-width:75%;"/>
+<tr align="center" style="max-width:50%;">
+<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/DontRemindMe.png"/>
 </tr>
 </table>
 
