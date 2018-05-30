@@ -40,7 +40,7 @@ Don't update your gradle plugin and choose `Don't remind me again for this proje
 <table border="0">
 <tr>
 <td>
-<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/DontRemindMe.png" />
+<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/DontRemindMe.png" width="50%"/>
 </td>
 </tr>
 </table>
