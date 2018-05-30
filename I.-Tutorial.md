@@ -38,9 +38,9 @@ To solve this problem install `Build Tools` and sync project.
 ### Android Gradle Plugin Update Recommended
 Don't update your gradle plugin and choose `Don't remind me again for this project`.
 <table border="0">
-<tr>
+<tr align="center" width="75%">
 <td>
-<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/DontRemindMe.png" width="75%" align="center"/>
+<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/DontRemindMe.png"/>
 </td>
 </tr>
 </table>
