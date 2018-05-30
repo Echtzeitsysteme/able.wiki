@@ -37,7 +37,13 @@ To solve this problem install `Build Tools` and sync project.
 
 ### Android Gradle Plugin Update Recommended
 Don't update your gradle plugin and choose `Don't remind me again for this project`.
-
+<table border="0">
+<tr>
+<td>
+<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/DontRemindMe.png" height ="500px" />
+</td>
+</tr>
+</table>
 ### Installation on device
 As long as the installation was successful so far you can deploy that imported project to your device via `Run -> Debug Application` and choosing your device which should be connected and set up to developer mode, mentioned earlier. If the device is not listed please refer to the reference. This concludes the initial setup for Android Studio. Next step will be an explanation how to switch from a generic sight of view to a specific and vice versa.
 
