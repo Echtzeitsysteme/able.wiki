@@ -1,5 +1,7 @@
 #  Motivation
-This step-by-step is for alle users that want to learn quickly the usage of the able framework. Therefor an example with a IoT-device is used to describe how to add your own device to the framework. We will use for this tutorial a platform of the company Cypress® with a capacitive touch sensor and a RGB-LED. 
+This step-by-step is for users that want to learn quickly the usage of the ABLE framework.
+Therefor an example with an IoT device is used to describe how to add your own device to the framework.
+We will use a platform of the company Cypress® with a capacitive touch sensor and a RGB-LED for this tutorial. 
 
 <table border="0">
 <tr>
