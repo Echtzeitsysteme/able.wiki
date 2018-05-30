@@ -16,8 +16,8 @@ The framework takes care of the scanning and pairing process for you.
 It shows you a list of available Bluetooth LE devices and provides an interface to connect, display data and display GATT services and characteristics supported by the devices.
 
 # Table of Contents
-### [II. Tutorial](https://github.com/Echtzeitsysteme/able/wiki/II.-Tutorial)
-### [III. Cypress® CY8CKIT 042 BLE A](https://github.com/Echtzeitsysteme/able/wiki/III.-Cypress®-CY8CKIT-042-BLE-A)
+### [I. Tutorial](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial)
+### [II. Cypress® CY8CKIT 042 BLE A](https://github.com/Echtzeitsysteme/able/wiki/II.-Cypress®-CY8CKIT-042-BLE-A)
 
 # Screenshots of the app
 <img src="https://raw.githubusercontent.com/Echtzeitsysteme/able/master/android/screenshots/ABLE1.png" height ="500px" />
