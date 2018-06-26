@@ -22,9 +22,6 @@ Before you start this tutorial make sure, that you have installed the following 
   * Android Build Tools v26.0.1
 * ABLE framework: [Download](https://github.com/Echtzeitsysteme/able/archive/master.zip)
 
-
-We will skip the part of the configuration of the periphery we are using. For you it is important that you configure your device with specific UUIDs, which we will need later. 
-
 # Importing the framework
 After a successful installation we will import the framework we will work from here on. Start Android Studio and select `Open an existing Android Studio project`, you will be prompted to navigate to the directory. Choose the able folder and follow the instructions receiving from the IDE considering setup, consider the initialization might take time. 
 
