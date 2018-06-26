@@ -19,7 +19,7 @@ Before you start this tutorial make sure, that you have installed the following 
 * JDK 8: [Download](http://www.oracle.com/technetwork/java/javase/overview/index.html)
 * Android Studio: [Download](https://developer.android.com/studio/#downloads) | [Installation tutorial](https://developer.android.com/studio/install)
 * Android SDK 26
-* * Android Build Tools v26.0.1
+  * Android Build Tools v26.0.1
 * ABLE framework: [Download](https://github.com/Echtzeitsysteme/able)
 
 
