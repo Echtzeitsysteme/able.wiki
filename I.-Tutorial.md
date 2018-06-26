@@ -16,10 +16,10 @@ We will use a platform of the company Cypress® with a capacitive touch sensor a
 
 # Prerequisites
 Before you start this tutorial make sure, that you have installed the following softwares.
-* JDK: [Download](http://www.oracle.com/technetwork/java/javase/overview/index.html)
+* JDK 8: [Download](http://www.oracle.com/technetwork/java/javase/overview/index.html)
 * Android Studio: [Download](https://developer.android.com/studio/#downloads) | [Installation tutorial](https://developer.android.com/studio/install)
-* Android SDK 26
-* Android Build Tools v26.0.1
+** Android SDK 26
+** Android Build Tools v26.0.1
 * ABLE framework: [Download](https://github.com/Echtzeitsysteme/able)
 
 
