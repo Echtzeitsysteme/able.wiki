@@ -14,6 +14,10 @@ We will use a platform of the company Cypress® with a capacitive touch sensor a
 </tr>
 </table>
 
+The ABLE app starts with a start screen, where you can scan BLE devices in your radius. You can connect to BLE devices and read their services and characteristics by default. For this view you need no additional coding.
+If you want to build up your own custom control page, then you can register your service `UUID` in ABLE. 
+By clicking your own device, which you will have registered in ABLE, you will be redirected to your control page.
+In this example you will develop a custom page, where you can toggle a RGB led and read sensor data from a capacitive sensor.
 ![](https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/big_picture.png)
 
 # Prerequisites
