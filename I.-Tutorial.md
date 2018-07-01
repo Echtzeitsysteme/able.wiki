@@ -14,6 +14,8 @@ We will use a platform of the company Cypress® with a capacitive touch sensor a
 </tr>
 </table>
 
+![](https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/big_picture.png)
+
 # Prerequisites
 Before you start this tutorial make sure, that you have installed the following softwares.
 * JDK 8: [Download](http://www.oracle.com/technetwork/java/javase/overview/index.html)
