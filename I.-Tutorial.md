@@ -66,6 +66,15 @@ To separate the frontend and backend you will use the concept of [fragments](htt
 In `VIEW` you will implement a toggle for the LED and a progress bar to display the status of the capacitive sensor.
 In `SETTINGS` you will implement a toggle that will activate notifications for new capacitive sensor values and button to disconnect the connection.
 The result should look like this:
+<table>
+<tr>
+<td>
+<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/capled_view.png" height="500px" />
+</td>
+<td>
+<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/capled_settings.png" width="500px" />
+</td>
+<tr/>
 
 
 
