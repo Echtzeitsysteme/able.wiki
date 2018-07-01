@@ -72,7 +72,7 @@ The result should look like this:
 <img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/capled_view.png" height="500px" />
 </td>
 <td>
-<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/capled_settings.png" width="500px" />
+<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/capled_settings.png" height="500px" />
 </td>
 <tr/>
 
