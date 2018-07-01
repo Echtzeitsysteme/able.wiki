@@ -21,7 +21,7 @@ In this example you will develop a custom page, where you can toggle a RGB led a
 <table border="0">
 <tr>
 <td>
-<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/big_picture.png" height ="500px" />
+<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/big_picture.png" width ="500px" />
 </td>
 </tr>
 </table>
