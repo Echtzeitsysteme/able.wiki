@@ -18,7 +18,13 @@ The ABLE app starts with a start screen, where you can scan BLE devices in your 
 If you want to build up your own custom control page, then you can register your service `UUID` in ABLE. 
 By clicking your own device, which you will have registered in ABLE, you will be redirected to your control page.
 In this example you will develop a custom page, where you can toggle a RGB led and read sensor data from a capacitive sensor.
-![](https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/big_picture.png)
+<table border="0">
+<tr>
+<td>
+<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/big_picture.png" height ="500px" />
+</td>
+</tr>
+</table>
 
 # Prerequisites
 Before you start this tutorial make sure, that you have installed the following softwares.
