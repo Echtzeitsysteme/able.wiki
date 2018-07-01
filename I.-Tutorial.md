@@ -9,7 +9,7 @@ We will use a platform of the company Cypress® with a capacitive touch sensor a
 <img src="https://raw.githubusercontent.com/Echtzeitsysteme/able/master/android/screenshots/ABLE1.png" height ="500px" />
 </td>
 <td>
-<img src="https://raw.githubusercontent.com/Echtzeitsysteme/able/master/android/screenshots/ABLE3.png" height ="500px" />
+<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/able_scan.png" height ="500px" />
 </td>
 </tr>
 </table>
