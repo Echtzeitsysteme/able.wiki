@@ -60,6 +60,14 @@ After the scanning process in the ABLE app you can choose between the devices th
 ### Package creation
 Use the navigator on the left side of Android Studio and go to the folder `Application/Java/de.tu.darmstadt.es` and create a new package with the name of your device. In this case we use `capled` for our example. In the package we are going to create the class `CapLEDActivity` and the interface `CapLEDConstants`. 
 
+### Creating UI elements
+
+To separate the frontend and backend you will use the concept of [fragments](https://developer.android.com/guide/components/fragments) in Android. In combination with [PageViewer](https://developer.android.com/training/animation/screen-slide) you will build a UI, that will have a `VIEW` section and a `SETTINGS` section.
+In `VIEW` you will implement a toggle for the LED and a progress bar to display the status of the capacitive sensor.
+In `SETTINGS` you will implement a toggle that will activate notifications for new capacitive sensor values and button to disconnect the connection.
+The result should look like this:
+
+
 
 ### CapLedConstants
 In `CapLEDConstants` we save the `UUIDs` of our BLE connection as variables. 
