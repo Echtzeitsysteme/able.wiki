@@ -22,7 +22,7 @@ Before you start this tutorial make sure, that you have installed the following 
 * ABLE framework: [Download](https://github.com/Echtzeitsysteme/able/archive/master.zip)
 
 # Importing the framework
-As a first step import the framework from the folder 'android' inside the Able archive and start Android Studio. select `Open an existing Android Studio project`, you will be prompted to navigate to the directory. Choose the able folder and follow the instructions receiving from the IDE considering setup, consider the initialization might take time. 
+As a first step import the framework from the folder `android` inside the Able archive and start Android Studio. select `Open an existing Android Studio project`, you will be prompted to navigate to the directory. Choose the able folder and follow the instructions receiving from the IDE considering setup, consider the initialization might take time. 
 
 ### Configuration of smartphone
 To be able to install software to your device from the IDE you need to active the developer mode,
