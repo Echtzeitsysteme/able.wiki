@@ -1,4 +1,4 @@
-<img src="http://www.cypress.com/sites/default/files/CY8CKIT-042-BLE_Kit_Contents_V2.jpg" />
+<img src="http://www.cypress.com/sites/default/files/CY8CKIT-042-BLE_Kit_Contents_V2.jpg" /> [1]
 
 ***
 
@@ -61,3 +61,6 @@ To set the ServiceRegistry with your `UUID` please read [this tutorial](https://
 
 # How do I import the ABLE Android Framework?
 If you started with this tutorial please [read here](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial) our detailed instruction about the import of the android code to Android Studio. 
+
+# Credits
+[1] http://www.cypress.com/documentation/development-kitsboards/cy8ckit-042-ble-bluetooth-low-energy-ble-pioneer-kit
