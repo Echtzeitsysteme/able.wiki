@@ -1,4 +1,4 @@
-<img src="https://github.com/Echtzeitsysteme/able/blob/master/android/Application/src/main/res/drawable-hdpi/capled.png?raw=true" />
+<img src="http://www.cypress.com/sites/default/files/CY8CKIT-042-BLE_Kit_Contents_V2.jpg" />
 
 ***
 
