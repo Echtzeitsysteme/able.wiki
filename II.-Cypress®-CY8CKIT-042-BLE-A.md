@@ -1,4 +1,4 @@
-<img src="http://www.cypress.com/sites/default/files/CY8CKIT-042-BLE_Kit_Contents_V2.jpg" /> [1]
+<img src="http://www.cypress.com/sites/default/files/CY8CKIT-042-BLE_Kit_Contents_V2.jpg" /> Copyright: Cypress® Semiconductor Corp.
 
 ***
 
