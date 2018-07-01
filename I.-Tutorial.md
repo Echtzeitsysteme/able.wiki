@@ -24,9 +24,8 @@ Before you start this tutorial make sure, that you have installed the following 
 # Importing the framework
 As a first step import the framework from the folder `able-master/android` inside the Able archive and start Android Studio. Select in Android Studio `Open an existing Android Studio project` you will be prompted to navigate to the project directory. Choose `able-master/android` if you downloaded the archive. Follow the instructions receiving from the IDE considering setup, the initialization might take time. 
 
-### Configuration of smartphone
-To be able to install individual software to your android device you need to active the developer mode,
-refer to [https://developer.android.com/studio/debug/dev-options](this).
+### Developer mode on smartphone
+Activate the developer mode on your phone to install Able on your device.  [https://developer.android.com/studio/debug/dev-options](Here) is shown how you can activate the developer mode in android.
 
 ### Error: Failed to find Build Tools revision 26.0.1
 To solve this problem install `Build Tools` and sync project.
