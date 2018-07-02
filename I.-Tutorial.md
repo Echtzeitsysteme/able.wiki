@@ -77,6 +77,19 @@ The result should look like this:
 <tr/>
 </table>
 
+Next you are going to create 3 XML files for the CapLED UI. In `Android Studio` go to `File > New > XML > Layout XML File`.
+Create the following files: `capled_activity.xml`, `capled_tab_settings.xml` and `capled_tab_view.xml`.
+Open `capled_activity.xml` and insert the following code inside `capled_activity.xml`.
+
+```
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.v4.view.ViewPager xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/CapLEDTab"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="de.tudarmstadt.es.capled.CapLEDActivity" />
+```
 
 
 ### CapLedConstants
