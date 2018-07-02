@@ -95,12 +95,30 @@ This is a basic android definition of a ViewPage element, which you will need to
 Now you are going to define the elements of the `VIEW` tab and the `SETTINGS` tab. 
 Android layouts are described as XML files and build up from basic elements. For the CapLED example the following layout elements will be interesting for you:
 * `TextView` is used to print `String` objects on the UI.
-* `LinearLayout` is used to group UI elements vertically.
+* `ImageView` is used to include images to the UI.
+* `LinearLayout` is used to group UI elements horizontally or vertically.
 * `Switch` is a switch button which you can toggle to set a boolean.
 * `Button` is a clickable button, whose behaviour you can program. 
 * `ProgressBar` is a UI elements, which you can use to display the capacitive sensor touch position. 
 
-Your `capled_tab_view.xml` should look like this:
+XML is a hierarchical language, you can define children elements by adding children elements inside the borders of a element. The beginning of a XML element is defined by `<elementName>` and the end by `</elementName>`. 
+
+`capled_tab_view.xml` has the following simplified structure:
+```
+<LinearLayout> <!-- group element for all vertical elements  -->
+    <ImageView> <!-- CapLED welcome image -->
+    </ImageView>
+    <TextView> <!-- CapLED welcome text -->
+    </TextView>
+    <Switch> <!-- Red LED switch -->
+    </Switch>
+    <TextView>
+    </TextVie>
+</LinearLayout> 
+```
+
+
+Your final `capled_tab_view.xml` should look like this:
 
 ```
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
