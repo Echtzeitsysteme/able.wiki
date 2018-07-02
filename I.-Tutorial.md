@@ -91,6 +91,13 @@ Open `capled_activity.xml` and insert the following code inside `capled_activity
     tools:context="de.tudarmstadt.es.capled.CapLEDActivity" />
 ```
 
+This is a basic android definition of a ViewPage element, which you will need to create applications with tabs. 
+Now you are going to define the elements of the `VIEW` tab and the `SETTINGS` tab. 
+Android layouts are described as XML files and build up from basic elements. For the CapLED example the following layout elements will be interesting for you:
+* `TextView` is used to print `String` objects on the UI.
+* `LinearLayout` is used to group UI elements vertically.
+* `Switch` is a switch button which you can toggle to set a boolean.
+* `Button` is a clickable button, whose behaviour you can program. 
 
 ### CapLedConstants
 In `CapLEDConstants` we save the `UUIDs` of our BLE connection as variables. 
