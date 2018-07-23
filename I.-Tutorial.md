@@ -36,20 +36,17 @@ Before you start this tutorial make sure, that you have installed the following 
 # Importing the framework
 As a first step import the framework from the folder `able-master/android` inside the Able archive and start Android Studio. Select in Android Studio `Open an existing Android Studio project` you will be prompted to navigate to the project directory. Choose `able-master/android` if you downloaded the archive. Follow the instructions receiving from the IDE considering setup, the initialization might take time. 
 
-### Developer mode on smartphone
-Activate the developer mode on your phone to install Able on your device.  [Here](https://developer.android.com/studio/debug/dev-options) is shown how you can activate the developer mode in Android.
-
-### Error: Failed to find Build Tools revision 26.0.1
-To solve this problem install `Build Tools` and sync project.
-
 ### Android Gradle Plugin Update Recommended
-Don't update your gradle plugin and choose `Don't remind me again for this project`.
+Android Studio will ask you to update Grade, but don't update your gradle plugin and choose `Don't remind me again for this project`.
 
 <table border="0">
 <tr align="center" style="max-width:50%;">
 <img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/DontRemindMe.png"/>
 </tr>
 </table>
+
+### Developer mode on smartphone
+Activate the developer mode on your phone to install Able on your device.  [Here](https://developer.android.com/studio/debug/dev-options) is shown how you can activate the developer mode in Android.
 
 ### Installation on device
 As long as the installation was successful so far you can deploy that imported project to your device via `Run -> Debug Application` and choosing your device which should be connected and set up to developer mode, mentioned earlier. If the device is not listed please refer to the reference. This concludes the initial setup for Android Studio. Next step will be an explanation how to switch from a generic sight of view to a specific and vice versa.
