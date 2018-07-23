@@ -275,7 +275,7 @@ The method `onResume()` is important as it registers a [intent filter](https://d
 For your first activity you can copy paste this method as it is to every new activity without modification.
 This is also for the following methods valid `onPause()` and `onDestroy()`.
 
-# Manifest
+### Manifest
 Every new Activity should be registered in the `AndroidManifest.xml` of the ABLE app. Therefor add your ActivityClass to the `<application> ... </applciation>` part of the `AndroidManifest.xml`. For the CapLED example we add:
 
 `<activity android:name="de.tudarmstadt.es.capled.CapLEDActivity" />`
