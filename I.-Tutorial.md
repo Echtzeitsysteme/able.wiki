@@ -46,7 +46,7 @@ As a first step import the framework from the folder `able-master/android` insid
 Android Studio will ask you to update Grade, but don't update your gradle plugin and choose `Don't remind me again for this project`.
 
 <table border="0">
-<tr align="center" style="max-width:50%;">
+<tr align="center" style="height: 100px;">
 <img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/DontRemindMe.png"/>
 </tr>
 </table>
