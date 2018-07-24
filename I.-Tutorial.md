@@ -61,9 +61,9 @@ Next step will introduce how you can build your own activity to observe and cont
 </tr>
 </table>
 
-After the scanning process in the ABLE app you can choose between the devices that are found. To have a specific control page for your device, you have to create your own activity. **Otherwise you can skip this tutorial to the step Service Registry.**
+After the scanning process in the ABLE app you can choose between the devices that are found. To have a specific control page for your device, you have to create your own activity. 
 ### Package creation
-Use the navigator on the left side of Android Studio and go to the folder `Application/Java/de.tu.darmstadt.es` and create a new package with the name of your device. In this case we use `capled` for our example. In the package we are going to create the class `CapLEDActivity` and the interface `CapLEDConstants`. 
+Use the navigator on the left side of Android Studio and go to the folder `Application/Java/de.tu.darmstadt.es` and Right-click `new package` with actually a name of your choice. In this case we use `capled` for our example. In the package create the classes `CapLEDActivity`,`CapLEDViewTab`, `CapLEDSettingsTab`, `CapLEDServiceRegistryUpdater` and the interface `CapLEDConstants`. 
 
 <table border="0">
 <tr align="center" style="height: 100px;">
