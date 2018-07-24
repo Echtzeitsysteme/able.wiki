@@ -110,9 +110,7 @@ Android layouts are described as XML files and build up from basic elements. For
 * `Button` is a clickable button, whose behaviour you can program. 
 * `ProgressBar` is a UI elements, which you can use to display the capacitive sensor touch position. 
 
-XML is a hierarchical language, you can define children elements by adding children elements inside the borders of a element. The beginning of a XML element is defined by `<elementName>` and the end by `</elementName>`. 
-
-`capled_tab_view.xml` has the following simplified structure:
+XML is a hierarchical language, you can define children elements by adding children elements inside the borders of a element. The beginning of a XML element is defined by `<elementName>` and the end by `</elementName>`. Open `capled_tab_view.xml` and rebuild the following simplified structure: 
 ```
 <LinearLayout> <!-- group element for all vertical elements  -->
     <ImageView> <!-- CapLED welcome image -->
@@ -125,7 +123,15 @@ XML is a hierarchical language, you can define children elements by adding child
     </TextVie>
 </LinearLayout> 
 ```
+Use the GUI tools of Android Studio and create the UI of the view tab. In the following picture the important tools of Android Studio are marked in green and orange. The palette (green) offers you the UI elements, which you insert into the component tree (orange).
 
+<table>
+<tr>
+<td>
+<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/tab_view.png" height="500px" />
+</td>
+<tr/>
+</table>
 
 Your final `capled_tab_view.xml` should look like this:
 
