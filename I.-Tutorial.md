@@ -384,7 +384,6 @@ In `CapLEDConstants` we save the `UUIDs` of our BLE connection as variables.
     UUID CAPLED_LED_CHARACTERISTIC_UUID = UUID.fromString("00000000-0000-1000-8000-00805f9b34f1");
     UUID CAPLED_CAP_CHARACTERISTIC_UUID = UUID.fromString("00000000-0000-1000-8000-00805f9b34f2");
     UUID CAPLED_CAP_NOTIFICATION = UUID.fromString("00002902-0000-1000-8000-00805f9b34fb");
-}
 ```
 * `CAPLED_SERVICE_UUID`: We need a unique `UUID` which helps us to separate our CapLED service from other service found in the BLE scan of ABLE. Furthermore you add this `UUID` later in this tutorial to the `ServiceRegistry`.
 * `CAPLED_LED_CHARACTERISTIC_UUID`: `UUID` of the LED characteristic of the CapLED service
