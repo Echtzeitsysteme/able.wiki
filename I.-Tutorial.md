@@ -1,4 +1,3 @@
-# Table of contents
 1. [Prerequisites](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#prerequisites)
 1. [Create a user-defined activity](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#creating-an-activity)
 1. [Register at Service Registry](#)
