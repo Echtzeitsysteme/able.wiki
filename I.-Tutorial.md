@@ -128,7 +128,7 @@ Use the GUI tools of Android Studio and create the UI of the view tab. In the fo
 <table>
 <tr>
 <td>
-<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/tab_view.png" height="500px" />
+<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/tab_view.png" width="500px" />
 </td>
 <tr/>
 </table>
