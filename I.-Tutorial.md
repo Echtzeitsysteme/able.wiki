@@ -1,3 +1,9 @@
+# Table of contents
+[1. Prerequisites](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#prerequisites)
+[2. Create a user-defined activity](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#creating-an-activity)
+[3. Register at Service Registry](#)
+[4. Connect to BLE](#)
+
 #  Motivation
 This step-by-step is for users that want to learn quickly the usage of the ABLE framework.
 Therefore, an example with an IoT device is used to describe how to add your own device to the framework.
