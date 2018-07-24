@@ -239,7 +239,7 @@ Open `capled_tab_settings.xml` and create a component tree like on the next imag
 <table>
 <tr>
 <td>
-<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/tab_settings.png" height="300px" />
+<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/tab_settings.png" width="100%" />
 </td>
 <tr/>
 </table>
