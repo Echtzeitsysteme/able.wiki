@@ -8,14 +8,6 @@ This step-by-step is for users that want to learn quickly the usage of the ABLE 
 Therefore, an example with an IoT device is used to describe how to add your own device to the framework.
 We will use a platform of the company Cypress® with a capacitive touch sensor and a RGB LED for this tutorial. 
 
-<table border="0">
-<tr>
-<td>
-<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/big_picture.png" width ="100%" />
-</td>
-</tr>
-</table>
-
 The ABLE app starts with a start screen, where you can scan BLE devices in your radius. You can connect to BLE devices and read their services and characteristics by default. For this view you need no additional coding.
 If you want to build up your own custom control page, then you can register your service `UUID` in ABLE. 
 By clicking your own device, which you will have registered in ABLE, you will be redirected to your control page.
@@ -59,6 +51,15 @@ As long as the installation was successful so far you can deploy that imported p
 
 # Creating an Activity
 ### Why do I need an Activity?
+
+<table border="0">
+<tr>
+<td>
+<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/big_picture.png" width ="100%" />
+</td>
+</tr>
+</table>
+
 After the scanning process in the ABLE app you can choose between the devices that are found. To have a specific control page for your device, you have to create your own activity. **Otherwise you can skip this tutorial to the step Service Registry.**
 ### Package creation
 Use the navigator on the left side of Android Studio and go to the folder `Application/Java/de.tu.darmstadt.es` and create a new package with the name of your device. In this case we use `capled` for our example. In the package we are going to create the class `CapLEDActivity` and the interface `CapLEDConstants`. 
