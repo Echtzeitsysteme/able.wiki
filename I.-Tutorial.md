@@ -47,7 +47,7 @@ Android Studio will ask you to update Grade, but don't update your gradle plugin
 
 <table border="0">
 <tr align="center" style="height: 100px;">
-<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/DontRemindMe.png" height="100px"/>
+<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/DontRemindMe.png" height="100%"/>
 </tr>
 </table>
 
