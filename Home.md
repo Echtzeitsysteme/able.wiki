@@ -20,8 +20,8 @@ It shows you a list of available Bluetooth LE devices and provides an interface 
 ### [II. Cypress® CY8CKIT 042 BLE A](https://github.com/Echtzeitsysteme/able/wiki/II.-Cypress®-CY8CKIT-042-BLE-A)
 
 # Screenshots of the app
-<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/BLE-Services.jpg" height ="500px" />
-<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/CapLED-GATT.jpg" height ="500px" />
+<img src="https://raw.githubusercontent.com/Echtzeitsysteme/able/master/android/screenshots/ABLE1.png" height ="500px" />
+<img src="https://raw.githubusercontent.com/Echtzeitsysteme/able/master/android/screenshots/ABLE2.png" height ="500px" />
 
 # IoT examples using the ABLE framework
 ### Cypress CapLED 
