@@ -433,6 +433,24 @@ The method `onResume()` is important as it registers a [intent filter](https://d
 For your first activity you can copy paste this method as it is to every new activity without modification.
 This is also for the following methods valid `onPause()` and `onDestroy()`.
 
+Now you're going to connect the UI elements to the activity. Create the following global variables for the UI elements.
+
+```
+    private static Switch led_switch;
+    private static boolean mLedSwitchState = false;
+    private static String mCapSenseValue = "-1"; // This is the No Touch value (0xFFFF)
+    private static ProgressBar capSenseProgressBar;
+    private static TextView capSenseDataView;
+```
+
+In the method `onCreateView()` you're going to initializes these variables. First connect the layout file `capled_tab_view.xml` to the `CapLEDViewTab` activity. Copy this code to the beginning of `onCreateView()`.
+
+```
+    View rootView = inflater.inflate(R.layout.capled_tab_view, container, false);
+```
+
+
+
 ### Manifest
 Every new Activity should be registered in the `AndroidManifest.xml` of the ABLE app. Therefor add your ActivityClass to the `<application> ... </applciation>` part of the `AndroidManifest.xml`. For the CapLED example we add:
 
