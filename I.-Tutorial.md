@@ -47,7 +47,8 @@ Android Studio will ask you to update Grade, but don't update your gradle plugin
 Activate the developer mode on your phone to install Able on your device.  [Here](https://developer.android.com/studio/debug/dev-options) is shown how you can activate the developer mode in Android.
 
 ### Installation on device
-Connect your device to your computer and ensure that your android device is in developer mode. You can deploy that imported project to your device via `Run -> Debug Application` and choosing your device. On the home screen of the ABLE app activate location permissions and bluetooth. Then you can test the BLE scan and connect to a BLE device to read its services and characteristics. This concludes the initial setup for Android Studio. Next step will be an explanation how to switch from a generic sight of view to a specific and vice versa.
+Connect your device to your computer and ensure that your android device is in developer mode. You can deploy that imported project to your device via `Run -> Debug Application` and choosing your device. On the home screen of the ABLE app activate location permissions and bluetooth. Then you can test the BLE scan and connect to a BLE device to read its services and characteristics. This concludes the initial setup for Android Studio. 
+Next step will introduce how you can build your own activity to observe and control your BLE hardware.
 
 # Creating an Activity
 ### Why do I need an Activity?
