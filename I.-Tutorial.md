@@ -288,7 +288,7 @@ Every new Activity should be registered in the `AndroidManifest.xml` of the ABLE
 
 Further details about the `AndroidManifest.xml` you can find [here](https://developer.android.com/guide/topics/manifest/manifest-intro).
 
-# GATT Server
+# Connect to BLE
 
 Now that we can access the given `UUIDs` through the interface we created, we can create an activity class.
 
@@ -384,7 +384,7 @@ BluetoothLeService.mBluetoothGatt.writeDescriptor(mCapSenseCccd);
 
 More details about Bluetooth® GATT layer you can find [here](http://dev.ti.com/tirex/content/simplelink_cc2640r2_sdk_1_35_00_33/docs/ble5stack/ble_user_guide/html/ble-stack/gatt.html). 
 
-# Service Registry
+# Register at Service Registry
 The service registry is the class that holds UUIDs and Class<?> pairs in a HashMap. To register your device in the ABLE framework you have to add your UUID and Class<?> pair to the registry. In our example we have the UUID `00000000-0000-1000-8000-00805f9b34f0` and the Class `CapLEDActivity `. So create a class `CapLEDServiceRegistryUpdatingBroadcastReceiver` that extends `ServiceRegistryUpdatingBroadcastReceiver` and implements the two methods shown below. 
 
 ```
