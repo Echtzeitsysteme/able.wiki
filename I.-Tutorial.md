@@ -1,7 +1,7 @@
 1. [Prerequisites](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#prerequisites)
 1. [Create a user-defined activity](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#creating-an-activity)
-1. [Register at Service Registry](#)
-1. [Connect to BLE](#)
+1. [Register at Service Registry](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#register-at-service-registry)
+1. [Connect to BLE](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#connect-to-ble)
 
 #  Motivation
 This step-by-step is for users that want to learn quickly the usage of the ABLE framework.
@@ -288,6 +288,26 @@ Every new Activity should be registered in the `AndroidManifest.xml` of the ABLE
 
 Further details about the `AndroidManifest.xml` you can find [here](https://developer.android.com/guide/topics/manifest/manifest-intro).
 
+# Register at Service Registry
+The service registry is the class that holds UUIDs and Class<?> pairs in a HashMap. To register your device in the ABLE framework you have to add your UUID and Class<?> pair to the registry. In our example we have the UUID `00000000-0000-1000-8000-00805f9b34f0` and the Class `CapLEDActivity `. So create a class `CapLEDServiceRegistryUpdatingBroadcastReceiver` that extends `ServiceRegistryUpdatingBroadcastReceiver` and implements the two methods shown below. 
+
+```
+public class CapledServiceRegistryUpdater extends ServiceRegistryUpdatingBroadcastReceiver {
+
+    @Override
+    protected Class<? extends Activity> getActivityClass() {
+        return CapLEDActivity.class;
+    }
+
+    @Override
+    protected UUID getUuid() {
+        return CapLEDConstants.CAPLED_SERVICE_UUID;
+    }
+}
+```
+
+If you have problems with creating your own Activity you can also use the `DeviceControlActivity.class`. This Activity connects to your BLE Server and shows you a list off all your characteristics.
+
 # Connect to BLE
 
 Now that we can access the given `UUIDs` through the interface we created, we can create an activity class.
@@ -383,26 +403,6 @@ BluetoothLeService.mBluetoothGatt.writeDescriptor(mCapSenseCccd);
 ```
 
 More details about Bluetooth® GATT layer you can find [here](http://dev.ti.com/tirex/content/simplelink_cc2640r2_sdk_1_35_00_33/docs/ble5stack/ble_user_guide/html/ble-stack/gatt.html). 
-
-# Register at Service Registry
-The service registry is the class that holds UUIDs and Class<?> pairs in a HashMap. To register your device in the ABLE framework you have to add your UUID and Class<?> pair to the registry. In our example we have the UUID `00000000-0000-1000-8000-00805f9b34f0` and the Class `CapLEDActivity `. So create a class `CapLEDServiceRegistryUpdatingBroadcastReceiver` that extends `ServiceRegistryUpdatingBroadcastReceiver` and implements the two methods shown below. 
-
-```
-public class CapledServiceRegistryUpdater extends ServiceRegistryUpdatingBroadcastReceiver {
-
-    @Override
-    protected Class<? extends Activity> getActivityClass() {
-        return CapLEDActivity.class;
-    }
-
-    @Override
-    protected UUID getUuid() {
-        return CapLEDConstants.CAPLED_SERVICE_UUID;
-    }
-}
-```
-
-If you have problems with creating your own Activity you can also use the `DeviceControlActivity.class`. This Activity connects to your BLE Server and shows you a list off all your characteristics.
 
 # CY8CKIT-042-BLE-A
 
