@@ -402,39 +402,84 @@ In `CapLEDConstants` we save the `UUIDs` of our BLE connection as variables.
 
 ### CapLEDActivity
 
-`CapLEDActivity` has to implement the `BLEServiceListener` interface, this ensures that every case, which considers bluetooth connection, is handled by this activity. In addition `CapLEDActivity` has to extend the Android Activity class. 
+Create the class `CapLEDActivity` and import the following code:
 
 ```
-public class CapLEDActivity extends Activity implements BLEServiceListener {
-    @Override
-    public void onCreate(Bundle savedInstanceState)
-    {
-        super.onCreate(savedInstanceState);
-    }
+public class CapLEDActivity extends extends FragmentActivity implements ActionBar.TabListener{    
 
-    @Override
-    protected void onResume()
-    {
-        super.onResume();
-    }
+        @Override
+	public void onCreate(Bundle savedInstanceState) {
+		super.onCreate(savedInstanceState);
+		setContentView(R.layout.capled_activity);
 
-    @Override
-    public void gattConnected() {
-    }
+		final ActionBar actionBar = getActionBar();
+		actionBar.setNavigationMode(ActionBar.NAVIGATION_MODE_TABS);
+	}
 
-    @Override
-    public void gattDisconnected() {
-    }
+	@Override
+	protected void onResume()
+	{
+ 		super.onResume();
+	}
 
-    @Override
-    public void gattServicesDiscovered() {
-    }
+	@Override
+	protected void onPause() {
+		super.onPause();
+	}
 
-    @Override
-    public void dataAvailable(Intent intent) {
-    }
+	@Override
+	protected void onDestroy()
+	{
+    		super.onDestroy();
+	}
+
+	@Override
+	public void onTabSelected(ActionBar.Tab tab, FragmentTransaction fragmentTransaction) {
+   		 mViewPager.setCurrentItem(tab.getPosition());
+	}
+
+	@Override
+	public void onTabUnselected(ActionBar.Tab tab, FragmentTransaction fragmentTransaction) {
+	}
+
+	@Override
+	public void onTabReselected(ActionBar.Tab tab, FragmentTransaction fragmentTransaction) {
+	}
+
+	public class SectionsPagerAdapter extends FragmentPagerAdapter {
+    		public SectionsPagerAdapter(FragmentManager fm) {
+       		super(fm);
+   	}
+
+	@Override
+	public Fragment getItem(int position) {
+      		switch(position) {
+            		case 0: return CapLEDViewTab.newInstance(mDeviceName, mDeviceAddress);
+            		case 1: return CapLEDSettingsTab.newInstance(mDeviceName, mDeviceAddress);
+        		}
+        		return null;
+    	}
+
+	@Override
+	public int getCount() {
+		return 2;
+    	}
+
+	@Override
+	public CharSequence getPageTitle(int position) {
+		switch (position) {
+			case 0:
+				return "View";
+			case 1:
+				return "Settings";
+		}
+        		return null;
+	}
 }
 ```
+
+
+
 
 Because of the concept which android uses for activities you can look [here](https://developer.android.com/guide/components/activities/activity-lifecycle.html) to see when and why methods like `onCreate(), onPause()...` get called. Taking the `CapLedActivity.class` as reference you can see that in the beginning most of the attributes consider visible elements like buttons, switches or labels. In the method `onCreate()` those visible elements are set or their initial attributes used for example initial values(name, adress) which got passed during the activity call.
 
@@ -445,17 +490,17 @@ This is also for the following methods valid `onPause()` and `onDestroy()`.
 Now you're going to connect the UI elements to the activity. Create the following global variables for the UI elements.
 
 ```
-    private static Switch led_switch;
-    private static boolean mLedSwitchState = false;
-    private static String mCapSenseValue = "-1"; // This is the No Touch value (0xFFFF)
-    private static ProgressBar capSenseProgressBar;
-    private static TextView capSenseDataView;
+private static Switch led_switch;
+private static boolean mLedSwitchState = false;
+private static String mCapSenseValue = "-1"; // This is the No Touch value (0xFFFF)
+private static ProgressBar capSenseProgressBar;
+private static TextView capSenseDataView;
 ```
 
 In the method `onCreateView()` you're going to initializes these variables. First connect the layout file `capled_tab_view.xml` to the `CapLEDViewTab` activity. Copy this code to the beginning of `onCreateView()`.
 
 ```
-    View rootView = inflater.inflate(R.layout.capled_tab_view, container, false);
+View rootView = inflater.inflate(R.layout.capled_tab_view, container, false);
 ```
 
 
