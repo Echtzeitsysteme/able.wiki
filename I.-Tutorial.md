@@ -76,6 +76,14 @@ Use the navigator on the left side of Android Studio and go to the folder `Appli
 To separate the frontend and backend you will use the concept of [fragments](https://developer.android.com/guide/components/fragments) in Android. In combination with [PageViewer](https://developer.android.com/training/animation/screen-slide) you will build a UI, that will have a `VIEW` section and a `SETTINGS` section.
 In `VIEW` you will implement a toggle for the LED and a progress bar to display the status of the capacitive sensor.
 In `SETTINGS` you will implement a toggle that will activate notifications for new capacitive sensor values and button to disconnect the connection.
+
+You can define text attributes of UI elements by `android:text="Your Text here"`. For a better structure you should use the predefined `strings.xml` in `Application/res/values` and define a constant for your string. 
+In this XML-file a string can be defined for example by this code:
+
+```
+<string name="disconnected">Disconnected</string>
+```
+
 The result should look like this:
 <table>
 <tr>
