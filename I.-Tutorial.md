@@ -503,15 +503,6 @@ In the method `onCreateView()` you're going to initializes these variables. Firs
 View rootView = inflater.inflate(R.layout.capled_tab_view, container, false);
 ```
 
-
-
-### Manifest
-Every new Activity should be registered in the `AndroidManifest.xml` of the ABLE app. Therefor add your ActivityClass to the `<application> ... </applciation>` part of the `AndroidManifest.xml`. For the CapLED example we add:
-
-`<activity android:name="de.tudarmstadt.es.capled.CapLEDActivity" />`
-
-Further details about the `AndroidManifest.xml` you can find [here](https://developer.android.com/guide/topics/manifest/manifest-intro).
-
 # Register at Service Registry
 The service registry is the class that holds UUIDs and Class<?> pairs in a HashMap. To register your device in the ABLE framework you have to add your UUID and Class<?> pair to the registry. In our example we have the UUID `00000000-0000-1000-8000-00805f9b34f0` and the Class `CapLEDActivity `. So create a class `CapLEDServiceRegistryUpdatingBroadcastReceiver` that extends `ServiceRegistryUpdatingBroadcastReceiver` and implements the two methods shown below. 
 
@@ -531,6 +522,13 @@ public class CapledServiceRegistryUpdater extends ServiceRegistryUpdatingBroadca
 ```
 
 If you have problems with creating your own Activity you can also use the `DeviceControlActivity.class`. This Activity connects to your BLE Server and shows you a list off all your characteristics.
+
+### Manifest
+Every new Activity should be registered in the `AndroidManifest.xml` of the ABLE app. Therefor add your ActivityClass to the `<application> ... </applciation>` part of the `AndroidManifest.xml`. For the CapLED example we add:
+
+`<activity android:name="de.tudarmstadt.es.capled.CapLEDActivity" />`
+
+Further details about the `AndroidManifest.xml` you can find [here](https://developer.android.com/guide/topics/manifest/manifest-intro).
 
 # Connect to BLE
 
