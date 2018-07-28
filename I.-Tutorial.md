@@ -77,12 +77,6 @@ To separate the frontend and backend you will use the concept of [fragments](htt
 In `VIEW` you will implement a toggle for the LED and a progress bar to display the status of the capacitive sensor.
 In `SETTINGS` you will implement a toggle that will activate notifications for new capacitive sensor values and button to disconnect the connection.
 
-You can define text attributes of UI elements by `android:text="Your Text here"`. For a better structure you should use the predefined `strings.xml` in `Application/res/values` and define a constant for your string. 
-In this XML-file a string can be defined for example by this code:
-
-```
-<string name="disconnected">Disconnected</string>
-```
 
 The result should look like this:
 <table>
@@ -142,6 +136,13 @@ Use the GUI tools of Android Studio and create the UI of the view tab. In the fo
 </td>
 <tr/>
 </table>
+
+You can define text attributes of UI elements by `android:text="Your Text here"`. For a better structure you should use the predefined `strings.xml` in `Application/res/values` and define a constant for your string. 
+In this XML-file a string can be defined for example by this code:
+
+```
+<string name="disconnected">Disconnected</string>
+```
 
 Your final `capled_tab_view.xml` should look like this:
 
