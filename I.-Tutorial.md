@@ -616,7 +616,7 @@ In the method `onCreateView()` you're going to initializes these variables. To c
 View rootView = inflater.inflate(R.layout.capled_tab_view, container, false);
 ```
 
-`setCapSenseView(...)` display the actual data of the CapSenseSensor as a `capSenseProgressBar`.  
+`setCapSenseView(...)` display the actual data of the CapSenseSensor as a `capSenseProgressBar`.  `led_switch.setOnCheckedChangeListener(...)` is a listener that reacts, if the LED toggle is used. 
 
 ### CapLEDSettingsTab
 
