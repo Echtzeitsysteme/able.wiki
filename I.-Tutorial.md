@@ -616,7 +616,109 @@ In the method `onCreateView()` you're going to initializes these variables. To c
 View rootView = inflater.inflate(R.layout.capled_tab_view, container, false);
 ```
 
+`setCapSenseView(...)` display the actual data of the CapSenseSensor as a `capSenseProgressBar`.  
+
 ### CapLEDSettingsTab
+
+Create the class `CapLEDSettingsTab` similar to `CapLEDViewTab` and import the following code.
+
+```
+public class CapLEDSettingsTab extends Fragment {
+	private final static String TAG = CapLEDSettingsTab.class.getSimpleName();
+	private TextView mConnectionState;
+	private TextView mDataField;
+	private String mDeviceName;
+	private String mDeviceAddress;
+	private boolean mConnected = false;
+	private static Switch cap_switch;
+	private static Button connectButton;
+
+	private View.OnClickListener buttonListener = new View.OnClickListener() {
+   		@Override
+    		public void onClick(View v) {
+			switch (v.getId()) {
+				case R.id.capledConnect:
+					setScanButton();
+					break;
+				case android.R.id.home:
+				mAbleBLEService.disconnect();
+				getActivity().onBackPressed();
+				break;
+			}
+		}
+	};
+
+	public static CapLEDSettingsTab newInstance(String mDeviceName, String mDeviceAddress) {
+		Bundle args = new Bundle();
+		args.putString("mDeviceName", mDeviceName);
+    		args.putString("mDeviceAddress", mDeviceAddress);
+    		CapLEDSettingsTab fragment = new CapLEDSettingsTab();
+    		fragment.setArguments(args);
+    		return fragment;
+	}
+
+	@Override
+	public View onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) {
+
+    		View rootView = inflater.inflate(R.layout.capled_tab_settings, container, false);
+    		Activity act = getActivity();
+    		mDeviceName = getArguments().getString("mDeviceName");
+    		mDeviceAddress = getArguments().getString("mDeviceAddress");
+
+    		((TextView) rootView.findViewById(R.id.device_address)).setText(mDeviceAddress);
+
+    		mConnectionState = rootView.findViewById(R.id.connection_state);
+    		mDataField = rootView.findViewById(R.id.data_value);
+    		cap_switch = rootView.findViewById(R.id.capsense_switch);
+    		connectButton = new Button(act);
+    		connectButton = rootView.findViewById(R.id.capledConnect);
+    		connectButton.setOnClickListener(buttonListener);
+
+    		cap_switch.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
+        			public void onCheckedChanged(CompoundButton buttonView, boolean isChecked) {
+        				writeCapSenseNotification(isChecked);
+            			CapSenseNotifyState = isChecked;
+       			}
+    		});
+    		connectButton.setBackgroundColor(Color.rgb(42, 42, 42));
+   		 return rootView;
+	}
+
+	@Override
+	public void onResume() {
+  		super.onResume();
+
+		// BLE …
+
+		setScanButton();
+	}
+
+	@Override
+	public void onPause() {
+    		super.onPause();
+	}
+
+	@Override
+	public void onDestroy() {
+    		super.onDestroy();
+	}
+
+	void setScanButton() {
+    		if (!mConnected) {
+        			if (mAbleBLEService == null) {
+           	 	Toast.makeText(getActivity(), "this should not happen, as this object is static", Toast.LENGTH_SHORT).show();
+       		}
+        		mAbleBLEService.connect(mDeviceAddress);
+        		connectButton.setText(R.string.menu_disconnect);
+        		connectButton.setBackgroundColor(Color.rgb(237, 34, 34));
+    		} else if (mConnected) {
+        			mAbleBLEService.disconnect();
+       		 	connectButton.setText(R.string.menu_connect);
+        			 connectButton.setBackgroundColor(Color.rgb(42, 42, 42));
+    		}
+	}
+}
+```
 
 # Register at Service Registry
 The service registry is the class that holds UUIDs and Class<?> pairs in a HashMap. To register your device in the ABLE framework you have to add your UUID and Class<?> pair to the registry. In our example we have the UUID `00000000-0000-1000-8000-00805f9b34f0` and the Class `CapLEDActivity `. So create a class `CapLEDServiceRegistryUpdatingBroadcastReceiver` that extends `ServiceRegistryUpdatingBroadcastReceiver` and implements the two methods shown below.
