@@ -715,6 +715,13 @@ If you have problems with creating your own Activity you can also use the `Devic
 # Connect to BLE
 
 Now that we can access the given `UUIDs` through the interface we created, we can create an activity class.
+<table>
+<tr>
+<td>
+<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/CapLED-Gatt.png" width="100%" />
+</td>
+<tr/>
+</table>
 
 **Important:** The newly created activity class has to implement the `BLEServiceListener` interface, this ensures that every case, which considers bluetooth connection, is handled by this activity.  
 
