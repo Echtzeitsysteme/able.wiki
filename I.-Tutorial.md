@@ -484,7 +484,7 @@ public class CapLEDActivity extends extends FragmentActivity implements ActionBa
 ```
 
 `setContentView(R.layout.capled_activity);` connects the UI of `CapLedActivity` with the created class and `actionBar.setNavigationMode(ActionBar.NAVIGATION_MODE_TABS);` activates the action bar of the tab menu on top of the activity.
-All methods below `onTabSelected()` belong to the tab view of the `CapLedActivity`.
+All methods below `onTabSelected()` belong to the tab view of the `CapLedActivity`. In `getItem(...)` you register inside the switch case your tabs. If you want to add more tabs you have to add more cases to the switch case. `getCount` returns the amount of tabs that are used in this activity. `getPageTitle(...)` sets the UI name of the tab, which is presented later when you run the app.
 
 Create the following global variables in `CapLedActivity`.
 
@@ -524,6 +524,8 @@ final Intent intent = getIntent();
 mDeviceName = intent.getStringExtra(EXTRAS_DEVICE_NAME);
 mDeviceAddress = intent.getStringExtra(EXTRAS_DEVICE_ADDRESS);
 ```
+
+In this part you configure the `ViewPager` and add the tabs to the `SectionsPagerAdapter`. Further informations about tabs in Android Java you can find [here](https://developer.android.com/training/implementing-navigation/lateral).
 
 Your final `CapLedActivity` should look like [this](https://github.com/Echtzeitsysteme/able/blob/master/android/Application/src/main/java/de/tudarmstadt/es/capled/CapLEDActivity.java).
 
