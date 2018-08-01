@@ -616,7 +616,7 @@ In the method `onCreateView()` you're going to initializes these variables. To c
 View rootView = inflater.inflate(R.layout.capled_tab_view, container, false);
 ```
 
-`setCapSenseView(...)` display the actual data of the CapSenseSensor as a `capSenseProgressBar`.  `led_switch.setOnCheckedChangeListener(...)` is a listener that reacts, if the LED toggle is used. 
+`setCapSenseView(...)` display the actual data of the CapSenseSensor as a `capSenseProgressBar`.  `led_switch.setOnCheckedChangeListener(...)` is a listener that reacts, if the LED toggle is used.
 
 ### CapLEDSettingsTab
 
@@ -632,21 +632,6 @@ public class CapLEDSettingsTab extends Fragment {
 	private boolean mConnected = false;
 	private static Switch cap_switch;
 	private static Button connectButton;
-
-	private View.OnClickListener buttonListener = new View.OnClickListener() {
-   		@Override
-    		public void onClick(View v) {
-			switch (v.getId()) {
-				case R.id.capledConnect:
-					setScanButton();
-					break;
-				case android.R.id.home:
-				mAbleBLEService.disconnect();
-				getActivity().onBackPressed();
-				break;
-			}
-		}
-	};
 
 	public static CapLEDSettingsTab newInstance(String mDeviceName, String mDeviceAddress) {
 		Bundle args = new Bundle();
@@ -703,20 +688,6 @@ public class CapLEDSettingsTab extends Fragment {
     		super.onDestroy();
 	}
 
-	void setScanButton() {
-    		if (!mConnected) {
-        			if (mAbleBLEService == null) {
-           	 	Toast.makeText(getActivity(), "this should not happen, as this object is static", Toast.LENGTH_SHORT).show();
-       		}
-        		mAbleBLEService.connect(mDeviceAddress);
-        		connectButton.setText(R.string.menu_disconnect);
-        		connectButton.setBackgroundColor(Color.rgb(237, 34, 34));
-    		} else if (mConnected) {
-        			mAbleBLEService.disconnect();
-       		 	connectButton.setText(R.string.menu_connect);
-        			 connectButton.setBackgroundColor(Color.rgb(42, 42, 42));
-    		}
-	}
 }
 ```
 
