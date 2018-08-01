@@ -718,7 +718,7 @@ Now that we can access the given `UUIDs` through the interface we created, we ca
 <table>
 <tr>
 <td>
-<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/CapLED-Gatt.png" width="500px" />
+<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/CapLED-Gatt.png" width="250px" />
 </td>
 <tr/>
 </table>
