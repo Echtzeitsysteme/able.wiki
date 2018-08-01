@@ -1,5 +1,6 @@
 1. [Prerequisites](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#prerequisites)
 1. [Create an user-defined activity](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#creating-an-activity)
+  1. [Creating UI elements](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#creating-ui-elements)
 1. [Register at Service Registry](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#register-at-service-registry)
 1. [Connect to BLE](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#connect-to-ble)
 
@@ -479,6 +480,8 @@ public class CapLEDActivity extends extends FragmentActivity implements ActionBa
 ```
 
 `setContentView(R.layout.capled_activity);` connects the UI of `CapLedActivity` with the created class and `actionBar.setNavigationMode(ActionBar.NAVIGATION_MODE_TABS);` activates the action bar of the tab menu on top of the activity.
+All methods below `onTabSelected()` belong to the tab view of the `CapLedActivity`.
+
 Create the following global variables in `CapLedActivity`.
 
 ```
@@ -490,6 +493,8 @@ public static String mDeviceAddress;
 public static final String EXTRAS_DEVICE_NAME = "DEVICE_NAME";
 public static final String EXTRAS_DEVICE_ADDRESS = "DEVICE_ADDRESS";
 ```
+
+`SectionsPagerAdapter` and `ViewPager` are needed for the Tab menu of the UI, so that you can later change between the `VIEW` and `SETTINGS` tab. `mDeviceName` and `mDeviceAddress` will save the BLE informations of your device and will be handled to the `VIEW` and `SETTINGS` tab.
 
 Furthermore extend `onCreate()` with the following code:
 
@@ -516,13 +521,24 @@ mDeviceName = intent.getStringExtra(EXTRAS_DEVICE_NAME);
 mDeviceAddress = intent.getStringExtra(EXTRAS_DEVICE_ADDRESS);
 ```
 
+Your final `CapLedActivity` should look like [this](https://github.com/Echtzeitsysteme/able/blob/master/android/Application/src/main/java/de/tudarmstadt/es/capled/CapLEDActivity.java).
+
 Because of the concept which android uses for activities you can look [here](https://developer.android.com/guide/components/activities/activity-lifecycle.html) to see when and why methods like `onCreate(), onPause()...` get called. Taking the `CapLedActivity.class` as reference you can see that in the beginning most of the attributes consider visible elements like buttons, switches or labels. In the method `onCreate()` those visible elements are set or their initial attributes used for example initial values(name, adress) which got passed during the activity call.
 
 The method `onResume()` is important as it registers a [intent filter](https://developer.android.com/reference/android/content/IntentFilter.html) which was mentioned before. Without (un-)registration the class will not receive any kind of information from the events and their calls.
 For your first activity you can copy paste this method as it is to every new activity without modification.
 This is also for the following methods valid `onPause()` and `onDestroy()`.
 
+### Manifest
+Every new Activity should be registered in the `AndroidManifest.xml` of the ABLE app. Therefor add your ActivityClass to the `<application> ... </applciation>` part of the `AndroidManifest.xml`. For the CapLED example we add:
 
+`<activity android:name="de.tudarmstadt.es.capled.CapLEDActivity" />`
+
+### CapLEDViewTab
+
+### CapLEDSettingsTab
+
+Further details about the `AndroidManifest.xml` you can find [here](https://developer.android.com/guide/topics/manifest/manifest-intro).
 
 
 Now you're going to connect the UI elements to the activity. Create the following global variables for the UI elements.
@@ -561,12 +577,6 @@ public class CapledServiceRegistryUpdater extends ServiceRegistryUpdatingBroadca
 
 If you have problems with creating your own Activity you can also use the `DeviceControlActivity.class`. This Activity connects to your BLE Server and shows you a list off all your characteristics.
 
-### Manifest
-Every new Activity should be registered in the `AndroidManifest.xml` of the ABLE app. Therefor add your ActivityClass to the `<application> ... </applciation>` part of the `AndroidManifest.xml`. For the CapLED example we add:
-
-`<activity android:name="de.tudarmstadt.es.capled.CapLEDActivity" />`
-
-Further details about the `AndroidManifest.xml` you can find [here](https://developer.android.com/guide/topics/manifest/manifest-intro).
 
 # Connect to BLE
 
