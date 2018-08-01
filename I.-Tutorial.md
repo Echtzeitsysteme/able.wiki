@@ -775,32 +775,6 @@ public void dataAvailable(Intent intent) {
 }
 ```
 
-A simple read command can look like this:
-
-```
-public void readLedCharacteristic() {
-    if (BluetoothLeService.existBluetoothAdapter() == false || BluetoothLeService.existBluetoothGatt() == false) {
-        Log.w(TAG, "BluetoothAdapter not initialized");
-        return;
-    }
-    BluetoothLeService.genericReadCharacteristic(mLedCharacteristic);
-}
-```
-
-If we want for example to write a value of a characteristic to turn on a LED we can call this functions:
-
-```
-mLedCharacteristic.setValue(byteVal);
-BluetoothLeService.genericWriteCharacteristic(mLedCharacteristic);
-```
-
-Similar to that descriptions of a characteristic can be changed:
-
-```
-mCapSenseCccd.setValue(byteVal);
-BluetoothLeService.mBluetoothGatt.writeDescriptor(mCapSenseCccd);
-```
-
 <table>
 <tr>
 <td>
@@ -841,6 +815,47 @@ void setScanButton() {
 	}
 }
 ```
+
+In `CapLEDViewTab` and `CapLEDSettingsTab` your `onResume()` method should be changed to this.
+
+```
+@Override
+public void onResume() {
+    super.onResume();
+
+    thisReceiver = new BLEBroadcastReceiver(this);
+    getActivity().registerReceiver(thisReceiver,
+            thisReceiver.makeGattUpdateIntentFilter());
+    mAbleBLEService = DeviceScanActivity.getmBluetoothLeService();
+
+    if (mAbleBLEService != null) {
+        final boolean result = mAbleBLEService.connect(mDeviceAddress);
+    }
+}
+```
+**Important:** Furthermore add at the end of `onResume()` in `CapLEDSettingsTab` the following code.
+```        setScanButton();
+```
+Change `onPause()` and `onDestroy()` in `CapLEDViewTab` and in `CapLEDSettingsTab` like this. So now you will disconnect from the BLE device, if you leave the CapLED activity.
+
+```
+@Override
+public void onPause() {
+    super.onPause();
+    getActivity().unregisterReceiver(thisReceiver);
+}
+
+/**
+ * Called if the application is closed.
+ */
+@Override
+public void onDestroy() {
+    super.onDestroy();
+    mAbleBLEService = null;
+}
+```
+
+
 
 # CY8CKIT-042-BLE-A
 
