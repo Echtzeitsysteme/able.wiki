@@ -393,6 +393,14 @@ android:scrollbars="vertical">
 ### CapLedConstants
 In `CapLEDConstants` we save the `UUIDs` of our BLE connection as variables.
 
+<table>
+<tr>
+<td>
+<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/CapLED-Gatt.png" width="250px" />
+</td>
+<tr/>
+</table>
+
 ```
     UUID CAPLED_SERVICE_UUID = UUID.fromString("00000000-0000-1000-8000-00805f9b34f0");
     UUID CAPLED_LED_CHARACTERISTIC_UUID = UUID.fromString("00000000-0000-1000-8000-00805f9b34f1");
@@ -715,13 +723,6 @@ If you have problems with creating your own Activity you can also use the `Devic
 # Connect to BLE
 
 Now that we can access the given `UUIDs` through the interface we created, we can create an activity class.
-<table>
-<tr>
-<td>
-<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/CapLED-Gatt.png" width="250px" />
-</td>
-<tr/>
-</table>
 
 **Important:** The newly created activity class has to implement the `BLEServiceListener` interface, this ensures that every case, which considers bluetooth connection, is handled by this activity.  
 
@@ -741,6 +742,16 @@ To understand what they are for and when they got called you should take a look 
 
 If you want to add further elements please see this [reference](https://developer.android.com/reference/android/content/IntentFilter.html).    
 Basically you need to look up which event triggers which keyword and add those to the existing list. Additionally one needs to edit the `onReceive(Context context, Intent intent)` method gets called if one of those event happen.
+
+<table>
+<tr>
+<td>
+<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/CapLED-Gatt.png" width="250px" />
+</td>
+<tr/>
+</table>
+
+
 
 But for the beginning you can use these simple implementations of the most important methods.
 
