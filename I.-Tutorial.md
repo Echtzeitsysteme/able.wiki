@@ -1035,6 +1035,7 @@ public void dataAvailable(Intent intent) {
 }
 ```
 
+Your final `CapLedActivity`, `CapLEDSettingsTab` and `CapLEDViewTab` should look like [this](https://github.com/Echtzeitsysteme/able/tree/master/android/Application/src/main/java/de/tudarmstadt/es/capled).
 
 # CY8CKIT-042-BLE-A
 
