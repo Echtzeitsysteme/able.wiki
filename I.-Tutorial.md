@@ -833,7 +833,8 @@ public void onResume() {
     }
 }
 ```
-**Important:** Furthermore add at the end of `onResume()` in `CapLEDSettingsTab` the following code.
+**Important:** Furthermore add at the end of `onResume()` in `CapLEDSettingsTab` the following code. This will update the GUI of the scan button after a connection is established.
+
 ```        
 setScanButton();
 ```
@@ -846,15 +847,13 @@ public void onPause() {
     getActivity().unregisterReceiver(thisReceiver);
 }
 
-/**
- * Called if the application is closed.
- */
 @Override
 public void onDestroy() {
     super.onDestroy();
     mAbleBLEService = null;
 }
 ```
+
 
 
 
