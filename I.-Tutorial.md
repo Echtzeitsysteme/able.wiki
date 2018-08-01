@@ -744,15 +744,6 @@ To understand what they are for and when they got called you should take a look 
 If you want to add further elements please see this [reference](https://developer.android.com/reference/android/content/IntentFilter.html).    
 Basically you need to look up which event triggers which keyword and add those to the existing list. Additionally one needs to edit the `onReceive(Context context, Intent intent)` method gets called if one of those event happen.
 
-<table>
-<tr>
-<td>
-<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/CapLED-Gatt.png" width="250px" />
-</td>
-<tr/>
-</table>
-
-
 
 But for the beginning you can use these simple implementations of the most important methods. Import this code in `CapLEDActivity`, `CapLEDViewTab` and `CapLEDSettingsTab`. Furthermore all three classes should implement BLEServiceListener.
 
@@ -810,9 +801,46 @@ mCapSenseCccd.setValue(byteVal);
 BluetoothLeService.mBluetoothGatt.writeDescriptor(mCapSenseCccd);
 ```
 
+<table>
+<tr>
+<td>
+<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/CapLED-Gatt.png" width="250px" />
+</td>
+<tr/>
+</table>
 
+The Bluetooth® GATT profile of our example uses one CapLED service and two characteristics. You are going to use the UUIDs to implement the functions in the `SETTINGS` and `VIEW` tab. More details about Bluetooth® GATT layer you can find [here](http://dev.ti.com/tirex/content/simplelink_cc2640r2_sdk_1_35_00_33/docs/ble5stack/ble_user_guide/html/ble-stack/gatt.html).
 
-More details about Bluetooth® GATT layer you can find [here](http://dev.ti.com/tirex/content/simplelink_cc2640r2_sdk_1_35_00_33/docs/ble5stack/ble_user_guide/html/ble-stack/gatt.html).
+Add the following function to `CapLEDViewTab`. This will used to update the progress bar regarding to the CapSense sensor value.
+```
+public void setCapSenseView(int capSensePosition) {
+	if (mCapSenseValue.equals("-1")) {
+		capSenseProgressBar.setProgress(0);
+		capSenseDataView.setText(R.string.no_data);
+	} else {
+		capSenseProgressBar.setProgress(capSensePosition);
+		capSenseDataView.setText(mCapSenseValue);
+	}
+}
+```
+In `CapLEDSettingsTab` add the following function, which will be used to update the GUI of the scan button regarding to the BLE connection.
+
+```
+void setScanButton() {
+	if (!mConnected) {
+		if (mAbleBLEService == null) {
+		Toast.makeText(getActivity(), "this should not happen, as this object is static", Toast.LENGTH_SHORT).show();
+	}
+	mAbleBLEService.connect(mDeviceAddress);
+	connectButton.setText(R.string.menu_disconnect);
+	connectButton.setBackgroundColor(Color.rgb(237, 34, 34));
+	} else if (mConnected) {
+		mAbleBLEService.disconnect();
+		connectButton.setText(R.string.menu_connect);
+		connectButton.setBackgroundColor(Color.rgb(42, 42, 42));
+	}
+}
+```
 
 # CY8CKIT-042-BLE-A
 
