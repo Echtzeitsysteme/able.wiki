@@ -1,6 +1,6 @@
 1. [Prerequisites](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#prerequisites)
 1. 1. [Create an user-defined activity](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#creating-an-activity)
-1. 1. [Creating UI elements](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#creating-ui-elements)
+1. 2. [Creating UI elements](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#creating-ui-elements)
 1. [Register at Service Registry](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#register-at-service-registry)
 1. [Connect to BLE](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#connect-to-ble)
 
