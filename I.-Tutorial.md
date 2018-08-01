@@ -885,11 +885,6 @@ BluetoothLeService.mBluetoothGatt.writeDescriptor(mCapSenseCccd);
 According to this add these methods to 'CapLEDViewTab':
 
 ```
-/**
- * Sets the LED characteristic to the boolean value.
- *
- * @param value if 1 then LED is on and if 0 LED is off.
- */
 public void writeLedCharacteristic(boolean value) {
     byte[] byteVal = new byte[1];
     if (value) {
@@ -903,9 +898,6 @@ public void writeLedCharacteristic(boolean value) {
     BluetoothLeService.genericWriteCharacteristic(mLedCharacteristic);
 }
 
-/**
- * Reads if the LED is on or off.
- */
 public void readLedCharacteristic() {
     if (BluetoothLeService.existBluetoothAdapter() == false ||
             BluetoothLeService.existBluetoothGatt() == false) {
@@ -915,11 +907,6 @@ public void readLedCharacteristic() {
     BluetoothLeService.genericReadCharacteristic(mLedCharacteristic);
 }
 
-/**
- * This method enables or disables notifications for the CapSense slider
- *
- * @param value Turns notifications on (1) or off (0)
- */
 public void writeCapSenseNotification(boolean value) {
     BluetoothLeService.mBluetoothGatt.setCharacteristicNotification(mCapsenseCharacteristic, value);
     byte[] byteVal = new byte[1];
@@ -933,18 +920,12 @@ public void writeCapSenseNotification(boolean value) {
     BluetoothLeService.mBluetoothGatt.writeDescriptor(mCapsenseNotification);
 }
 
-/**
- * Called when GATT connection starts.
- */
 @Override
 public void gattConnected() {
     mConnected = true;
     getActivity().invalidateOptionsMenu();
 }
 
-/**
- * Called when GATT connection ends.
- */
 @Override
 public void gattDisconnected() {
     mConnected = false;
@@ -953,9 +934,6 @@ public void gattDisconnected() {
     led_switch.setEnabled(false);
 }
 
-/**
- * Called when a GATT Service is discovered.
- */
 @Override
 public void gattServicesDiscovered() {
     BluetoothGattService mService = BluetoothLeService.mBluetoothGatt.getService(CapLEDConstants.CAPLED_SERVICE_UUID);
@@ -969,12 +947,6 @@ public void gattServicesDiscovered() {
     led_switch.setEnabled(true);
 }
 
-/**
- * This method is called if data is available for the CapLED Service.
- * Then the LED switch button GUI is refreshed and the CapSense GUI View refreshed.
- *
- * @param intent
- */
 @Override
 public void dataAvailable(Intent intent) {
     if (mLedSwitchState) {
