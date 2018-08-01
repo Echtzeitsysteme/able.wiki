@@ -150,6 +150,8 @@ In this XML-file a string can be defined for example by this code:
 <string name="disconnected">Disconnected</string>
 ```
 
+**Important:** For the images you can also download the ones used in this tutorial [here](https://github.com/Echtzeitsysteme/able/tree/puria-dev/wiki). 
+
 Your final `capled_tab_view.xml` should look like this:
 
 ```
