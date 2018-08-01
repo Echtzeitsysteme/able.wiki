@@ -407,7 +407,7 @@ Create the class `CapLEDActivity` and import the following code:
 ```
 public class CapLEDActivity extends extends FragmentActivity implements ActionBar.TabListener{    
 
-        @Override
+  @Override
 	public void onCreate(Bundle savedInstanceState) {
 		super.onCreate(savedInstanceState);
 		setContentView(R.layout.capled_activity);
@@ -478,14 +478,27 @@ public class CapLEDActivity extends extends FragmentActivity implements ActionBa
 }
 ```
 
+`setContentView(R.layout.capled_activity);` connects the UI of `CapLedActivity` with the created class and `actionBar.setNavigationMode(ActionBar.NAVIGATION_MODE_TABS);` activates the action bar of the tab menu on top of the activity.
+Create the following global variables in `CapLedActivity`.
 
+```
+private SectionsPagerAdapter mSectionsPagerAdapter;
+private ViewPager mViewPager;
 
+public static String mDeviceName;
+public static String mDeviceAddress;
+public static final String EXTRAS_DEVICE_NAME = "DEVICE_NAME";
+public static final String EXTRAS_DEVICE_ADDRESS = "DEVICE_ADDRESS";
+```
 
 Because of the concept which android uses for activities you can look [here](https://developer.android.com/guide/components/activities/activity-lifecycle.html) to see when and why methods like `onCreate(), onPause()...` get called. Taking the `CapLedActivity.class` as reference you can see that in the beginning most of the attributes consider visible elements like buttons, switches or labels. In the method `onCreate()` those visible elements are set or their initial attributes used for example initial values(name, adress) which got passed during the activity call.
 
 The method `onResume()` is important as it registers a [intent filter](https://developer.android.com/reference/android/content/IntentFilter.html) which was mentioned before. Without (un-)registration the class will not receive any kind of information from the events and their calls.
 For your first activity you can copy paste this method as it is to every new activity without modification.
 This is also for the following methods valid `onPause()` and `onDestroy()`.
+
+
+
 
 Now you're going to connect the UI elements to the activity. Create the following global variables for the UI elements.
 
