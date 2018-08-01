@@ -36,6 +36,7 @@ Before you start this tutorial make sure, that you have installed the following 
 * Android Studio: [Download](https://developer.android.com/studio/#downloads) | [Installation tutorial](https://developer.android.com/studio/install)
   * Android SDK 26 & Android Build Tools v26
 * ABLE framework: [Download](https://github.com/Echtzeitsysteme/able/archive/master.zip)
+* ABLE framework (without CapLED solution): [Download](#)
 
 # Importing the framework
 As a first step import the framework from the folder `able-master/android` inside the Able archive and start Android Studio. Select in Android Studio `Open an existing Android Studio project` you will be prompted to navigate to the project directory. Choose `able-master/android` if you downloaded the archive. Follow the instructions receiving from the IDE considering setup, the initialization might take time.
