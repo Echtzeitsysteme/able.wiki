@@ -1,3 +1,3 @@
 1. Home
-1. Test
-1. Test 2
+1. Tutorial
+1. Cypress® CY8CKIT 042 BLE A
