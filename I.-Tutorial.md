@@ -1,8 +1,8 @@
 1. [Prerequisites](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#prerequisites)
-1. [Create an user-defined activity](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#creating-an-activity)
-  1. [Creating UI elements](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#creating-ui-elements)
-1. [Register at Service Registry](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#register-at-service-registry)
-1. [Connect to BLE](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#connect-to-ble)
+2. [Create an user-defined activity](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#creating-an-activity)
+2. 1. [Creating UI elements](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#creating-ui-elements)
+3. [Register at Service Registry](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#register-at-service-registry)
+4. [Connect to BLE](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#connect-to-ble)
 
 #  Motivation
 This step-by-step is for users that want to learn quickly the usage of the ABLE framework.
