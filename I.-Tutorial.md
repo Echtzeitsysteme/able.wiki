@@ -754,14 +754,14 @@ Basically you need to look up which event triggers which keyword and add those t
 
 
 
-But for the beginning you can use these simple implementations of the most important methods.
+But for the beginning you can use these simple implementations of the most important methods. Import this code in `CapLEDActivity`, `CapLEDViewTab` and `CapLEDSettingsTab`. Furthermore all three classes should implement BLEServiceListener.
 
 ```
 private boolean mConnected = false;
 
 public static BluetoothGattCharacteristic mLedCharacteristic;
 private static BluetoothGattCharacteristic mCapsenseCharacteristic;
-private static BluetoothGattDescriptor mCapSenseCccd;
+private static BluetoothGattDescriptor mCapsenseNotification;
 
 private static String mCapSenseValue = "-1"; // a string to save the CapSense value
 ```
@@ -769,33 +769,18 @@ private static String mCapSenseValue = "-1"; // a string to save the CapSense va
 ```
 @Override
 public void gattConnected() {
-    mConnected = true;
 }
 
 @Override
 public void gattDisconnected() {
-    mConnected = false;
 }
 
 @Override
 public void gattServicesDiscovered() {
-    BluetoothGattService mService = BluetoothLeService.mBluetoothGatt.getService(CapLEDConstants.CAPLED_SERVICE_UUID);
-
-    mLedCharacteristic = mService.getCharacteristic(CapLEDConstants.CAPLED_LED_CHARACTERISTIC_UUID);
-    mCapsenseCharacteristic = mService.getCharacteristic(CapLEDConstants.CAPLED_CAP_CHARACTERISTIC_UUID);
-    mCapSenseCccd = mCapsenseCharacteristic.getDescriptor(CapLEDConstants.CccdUUID);
-
-    // You can read here informations, we use for example readLedCharacteristic() to check if the LED is on or off
-    readLedCharacteristic();
 }
 
 @Override
 public void dataAvailable(Intent intent) {
-    String uuid = BluetoothLeService.getmCharacteristicToPass().getUuid().toString();
-    if(uuid.equals(CapLEDConstants.CAPLED_CAP_CHARACTERISTIC_UUID.toString()))
-    {
-        mCapSenseValue = BluetoothLeService.getmCharacteristicToPass().getIntValue(BluetoothGattCharacteristic.FORMAT_SINT16,0).toString();
-    }
 }
 ```
 
@@ -824,6 +809,8 @@ Similar to that descriptions of a characteristic can be changed:
 mCapSenseCccd.setValue(byteVal);
 BluetoothLeService.mBluetoothGatt.writeDescriptor(mCapSenseCccd);
 ```
+
+
 
 More details about Bluetooth® GATT layer you can find [here](http://dev.ti.com/tirex/content/simplelink_cc2640r2_sdk_1_35_00_33/docs/ble5stack/ble_user_guide/html/ble-stack/gatt.html).
 
