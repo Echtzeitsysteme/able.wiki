@@ -834,7 +834,8 @@ public void onResume() {
 }
 ```
 **Important:** Furthermore add at the end of `onResume()` in `CapLEDSettingsTab` the following code.
-```        setScanButton();
+```        
+setScanButton();
 ```
 Change `onPause()` and `onDestroy()` in `CapLEDViewTab` and in `CapLEDSettingsTab` like this. So now you will disconnect from the BLE device, if you leave the CapLED activity.
 
