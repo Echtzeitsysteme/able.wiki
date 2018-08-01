@@ -1,7 +1,10 @@
 1. [Prerequisites](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#prerequisites)
 1. [Create an user-defined activity](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#creating-an-activity)
 1. [Creating UI elements](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#creating-ui-elements)
-1. [CapLEDActivity](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#CapLedActivity)
+1. [CapLEDActivity](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#capledactivity)
+1. [Manifest](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#manifest)
+1. [CapLEDViewTab](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#capledviewtab)
+1. [CapLEDSettingsTab](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#capledsettingstab)
 1. [Register at Service Registry](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#register-at-service-registry)
 1. [Connect to BLE](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#connect-to-ble)
 
