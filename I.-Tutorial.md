@@ -6,10 +6,10 @@
 #  Motivation
 This step-by-step is for users that want to learn quickly the usage of the ABLE framework.
 Therefore, an example with an IoT device is used to describe how to add your own device to the framework.
-We will use a platform of the company Cypress® with a capacitive touch sensor and a RGB LED for this tutorial. 
+We will use a platform of the company Cypress® with a capacitive touch sensor and a RGB LED for this tutorial.
 
 The ABLE app starts with a start screen, where you can scan BLE devices in your radius. You can connect to BLE devices and read their services and characteristics by default. For this view you need no additional coding.
-If you want to build up your own custom control page, then you can register your service `UUID` in ABLE. 
+If you want to build up your own custom control page, then you can register your service `UUID` in ABLE.
 By clicking your own device, which you will have registered in ABLE, you will be redirected to your control page.
 In this example you will develop a custom page, where you can toggle a RGB led and read sensor data from a capacitive sensor.
 
@@ -32,7 +32,7 @@ Before you start this tutorial make sure, that you have installed the following 
 * ABLE framework: [Download](https://github.com/Echtzeitsysteme/able/archive/master.zip)
 
 # Importing the framework
-As a first step import the framework from the folder `able-master/android` inside the Able archive and start Android Studio. Select in Android Studio `Open an existing Android Studio project` you will be prompted to navigate to the project directory. Choose `able-master/android` if you downloaded the archive. Follow the instructions receiving from the IDE considering setup, the initialization might take time. 
+As a first step import the framework from the folder `able-master/android` inside the Able archive and start Android Studio. Select in Android Studio `Open an existing Android Studio project` you will be prompted to navigate to the project directory. Choose `able-master/android` if you downloaded the archive. Follow the instructions receiving from the IDE considering setup, the initialization might take time.
 
 ### Android Gradle Plugin Update Recommended
 Android Studio will ask you to update Grade, but don't update your gradle plugin and choose `Don't remind me again for this project`.
@@ -47,7 +47,7 @@ Android Studio will ask you to update Grade, but don't update your gradle plugin
 Activate the developer mode on your phone to install Able on your device.  [Here](https://developer.android.com/studio/debug/dev-options) is shown how you can activate the developer mode in Android.
 
 ### Installation on device
-Connect your device to your computer and ensure that your android device is in developer mode. You can deploy that imported project to your device via `Run -> Debug Application` and choosing your device. On the home screen of the ABLE app activate location permissions and bluetooth. Then you can test the BLE scan and connect to a BLE device to read its services and characteristics. This concludes the initial setup for Android Studio. 
+Connect your device to your computer and ensure that your android device is in developer mode. You can deploy that imported project to your device via `Run -> Debug Application` and choosing your device. On the home screen of the ABLE app activate location permissions and bluetooth. Then you can test the BLE scan and connect to a BLE device to read its services and characteristics. This concludes the initial setup for Android Studio.
 Next step will introduce how you can build your own activity to observe and control your BLE hardware.
 
 # Creating an Activity
@@ -61,9 +61,9 @@ Next step will introduce how you can build your own activity to observe and cont
 </tr>
 </table>
 
-After the scanning process in the ABLE app you can choose between the devices that are found. To have a specific control page for your device, you have to create your own activity. 
+After the scanning process in the ABLE app you can choose between the devices that are found. To have a specific control page for your device, you have to create your own activity.
 ### Package creation
-Use the navigator on the left side of Android Studio and go to the folder `Application/Java/de.tu.darmstadt.es` and Right-click `new package` with actually a name of your choice. In this case we use `capled` for our example. In the package create the classes `CapLEDActivity`,`CapLEDViewTab`, `CapLEDSettingsTab`, `CapLEDServiceRegistryUpdater` and the interface `CapLEDConstants`. 
+Use the navigator on the left side of Android Studio and go to the folder `Application/Java/de.tu.darmstadt.es` and Right-click `new package` with actually a name of your choice. In this case we use `capled` for our example. In the package create the classes `CapLEDActivity`,`CapLEDViewTab`, `CapLEDSettingsTab`, `CapLEDServiceRegistryUpdater` and the interface `CapLEDConstants`.
 
 <table border="0">
 <tr align="center" style="height: 100px;">
@@ -104,17 +104,17 @@ Open `capled_activity.xml` and insert the following code inside `capled_activity
     tools:context="de.tudarmstadt.es.capled.CapLEDActivity" />
 ```
 
-This is a basic android definition of a ViewPage element, which you will need to create applications with tabs. 
-Now you are going to define the elements of the `VIEW` tab and the `SETTINGS` tab. 
+This is a basic android definition of a ViewPage element, which you will need to create applications with tabs.
+Now you are going to define the elements of the `VIEW` tab and the `SETTINGS` tab.
 Android layouts are described as XML files and build up from basic elements. For the CapLED example the following layout elements will be interesting for you:
 * `TextView` is used to print `String` objects on the UI.
 * `ImageView` is used to include images to the UI.
 * `LinearLayout` is used to group UI elements horizontally or vertically.
 * `Switch` is a switch button which you can toggle to set a boolean.
-* `Button` is a clickable button, whose behaviour you can program. 
-* `ProgressBar` is a UI elements, which you can use to display the capacitive sensor touch position. 
+* `Button` is a clickable button, whose behaviour you can program.
+* `ProgressBar` is a UI elements, which you can use to display the capacitive sensor touch position.
 
-XML is a hierarchical language, you can define children elements by adding children elements inside the borders of a element. The beginning of a XML element is defined by `<elementName>` and the end by `</elementName>`. Open `capled_tab_view.xml` and rebuild the following simplified structure: 
+XML is a hierarchical language, you can define children elements by adding children elements inside the borders of a element. The beginning of a XML element is defined by `<elementName>` and the end by `</elementName>`. Open `capled_tab_view.xml` and rebuild the following simplified structure:
 ```
 <LinearLayout> <!-- group element for all vertical elements  -->
     <ImageView> <!-- CapLED welcome image -->
@@ -125,7 +125,7 @@ XML is a hierarchical language, you can define children elements by adding child
     </Switch>
     <TextView>
     </TextVie>
-</LinearLayout> 
+</LinearLayout>
 ```
 Use the GUI tools of Android Studio and create the UI of the view tab. In the following picture the important tools of Android Studio are marked in green and orange. The palette (green) offers you the UI elements, which you insert into the component tree (orange).
 
@@ -137,7 +137,7 @@ Use the GUI tools of Android Studio and create the UI of the view tab. In the fo
 <tr/>
 </table>
 
-You can define text attributes of UI elements by `android:text="Your Text here"`. For a better structure you should use the predefined `strings.xml` in `Application/res/values` and define a constant for your string. 
+You can define text attributes of UI elements by `android:text="Your Text here"`. For a better structure you should use the predefined `strings.xml` in `Application/res/values` and define a constant for your string.
 In this XML-file a string can be defined for example by this code:
 
 ```
@@ -163,7 +163,7 @@ android:scrollbars="vertical">
         android:layout_marginRight="50dp"
         android:layout_marginTop="30dp"
         android:src="@drawable/capled" />
-    
+
     <TextView
         android:id="@+id/textView2"
         android:layout_width="match_parent"
@@ -176,7 +176,7 @@ android:scrollbars="vertical">
         android:paddingTop="15dp"
         android:text="@string/capledWelcome"
         android:textSize="18sp" />
-    
+
     <Switch
         android:id="@+id/led_switch"
         android:layout_width="match_parent"
@@ -192,7 +192,7 @@ android:scrollbars="vertical">
         android:textOn="ON"
         android:textSize="20sp"
         android:textStyle="bold" />
-    
+
     <TextView
         android:id="@+id/capsense_status"
         android:layout_width="match_parent"
@@ -207,7 +207,7 @@ android:scrollbars="vertical">
         android:textColor="#000"
         android:textSize="20sp"
         android:textStyle="bold" />
-    
+
     <ProgressBar
         android:id="@+id/capledProgressBar"
         style="@android:style/Widget.ProgressBar.Horizontal"
@@ -216,7 +216,7 @@ android:scrollbars="vertical">
         android:layout_marginLeft="15dp"
         android:layout_marginRight="15dp"
         android:max="100" />
-    
+
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent"
@@ -224,13 +224,13 @@ android:scrollbars="vertical">
         android:layout_marginRight="15dp"
         android:layout_marginTop="15dp"
         android:orientation="horizontal">
-    
+
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="@string/capSenseValue"
             android:textSize="18sp" />
-    
+
         <TextView
             android:id="@+id/capSenseValue"
             android:layout_width="match_parent"
@@ -244,7 +244,7 @@ android:scrollbars="vertical">
 
 </LinearLayout>
 ```
-Open `capled_tab_settings.xml` and create a component tree like on the next image. 
+Open `capled_tab_settings.xml` and create a component tree like on the next image.
 <table>
 <tr>
 <td>
@@ -386,7 +386,7 @@ android:scrollbars="vertical">
 ```
 
 ### CapLedConstants
-In `CapLEDConstants` we save the `UUIDs` of our BLE connection as variables. 
+In `CapLEDConstants` we save the `UUIDs` of our BLE connection as variables.
 
 ```
     UUID CAPLED_SERVICE_UUID = UUID.fromString("00000000-0000-1000-8000-00805f9b34f0");
@@ -397,7 +397,7 @@ In `CapLEDConstants` we save the `UUIDs` of our BLE connection as variables.
 * `CAPLED_SERVICE_UUID`: We need a unique `UUID` which helps us to separate our CapLED service from other service found in the BLE scan of ABLE. Furthermore you add this `UUID` later in this tutorial to the `ServiceRegistry`.
 * `CAPLED_LED_CHARACTERISTIC_UUID`: `UUID` of the LED characteristic of the CapLED service
 * `CAPLED_CAP_CHARACTERISTIC_UUID`: `UUID` of the CapSense characteristic of the CapLED service
-* `CAPLED_CAP_NOTIFICATION `: `UUID` of the CapSense description to enable/disable notifications 
+* `CAPLED_CAP_NOTIFICATION `: `UUID` of the CapSense description to enable/disable notifications
 
 
 ### CapLEDActivity
@@ -491,6 +491,31 @@ public static final String EXTRAS_DEVICE_NAME = "DEVICE_NAME";
 public static final String EXTRAS_DEVICE_ADDRESS = "DEVICE_ADDRESS";
 ```
 
+Furthermore extend `onCreate()` with the following code:
+
+```
+mSectionsPagerAdapter = new SectionsPagerAdapter(getFragmentManager());
+mViewPager = (ViewPager) findViewById(R.id.CapLEDTab);
+mViewPager.setAdapter(mSectionsPagerAdapter);
+
+mViewPager.setOnPageChangeListener(new ViewPager.SimpleOnPageChangeListener() {
+    @Override
+    public void onPageSelected(int position) {
+        actionBar.setSelectedNavigationItem(position);
+    }
+});
+for (int i = 0; i < mSectionsPagerAdapter.getCount(); i++) {
+    actionBar.addTab(
+            actionBar.newTab()
+                    .setText(mSectionsPagerAdapter.getPageTitle(i))
+                    .setTabListener(this));
+}
+
+final Intent intent = getIntent();
+mDeviceName = intent.getStringExtra(EXTRAS_DEVICE_NAME);
+mDeviceAddress = intent.getStringExtra(EXTRAS_DEVICE_ADDRESS);
+```
+
 Because of the concept which android uses for activities you can look [here](https://developer.android.com/guide/components/activities/activity-lifecycle.html) to see when and why methods like `onCreate(), onPause()...` get called. Taking the `CapLedActivity.class` as reference you can see that in the beginning most of the attributes consider visible elements like buttons, switches or labels. In the method `onCreate()` those visible elements are set or their initial attributes used for example initial values(name, adress) which got passed during the activity call.
 
 The method `onResume()` is important as it registers a [intent filter](https://developer.android.com/reference/android/content/IntentFilter.html) which was mentioned before. Without (un-)registration the class will not receive any kind of information from the events and their calls.
@@ -517,7 +542,7 @@ View rootView = inflater.inflate(R.layout.capled_tab_view, container, false);
 ```
 
 # Register at Service Registry
-The service registry is the class that holds UUIDs and Class<?> pairs in a HashMap. To register your device in the ABLE framework you have to add your UUID and Class<?> pair to the registry. In our example we have the UUID `00000000-0000-1000-8000-00805f9b34f0` and the Class `CapLEDActivity `. So create a class `CapLEDServiceRegistryUpdatingBroadcastReceiver` that extends `ServiceRegistryUpdatingBroadcastReceiver` and implements the two methods shown below. 
+The service registry is the class that holds UUIDs and Class<?> pairs in a HashMap. To register your device in the ABLE framework you have to add your UUID and Class<?> pair to the registry. In our example we have the UUID `00000000-0000-1000-8000-00805f9b34f0` and the Class `CapLEDActivity `. So create a class `CapLEDServiceRegistryUpdatingBroadcastReceiver` that extends `ServiceRegistryUpdatingBroadcastReceiver` and implements the two methods shown below.
 
 ```
 public class CapledServiceRegistryUpdater extends ServiceRegistryUpdatingBroadcastReceiver {
@@ -548,7 +573,7 @@ Further details about the `AndroidManifest.xml` you can find [here](https://deve
 Now that we can access the given `UUIDs` through the interface we created, we can create an activity class.
 
 **Important:** The newly created activity class has to implement the `BLEServiceListener` interface, this ensures that every case, which considers bluetooth connection, is handled by this activity.  
- 
+
 By looking at the `BLEServiceListener` interface one can see that it contains four method stubs.  
 * `gattConnected()`: Set connection variable to true and update UI items.
 * `gattDisconnected()`: Set connection variable to false and update UI items.
@@ -558,13 +583,13 @@ By looking at the `BLEServiceListener` interface one can see that it contains fo
 
 To understand what they are for and when they got called you should take a look at the `BLEBroadcastReceiver.class`. This class is responsible to listen and call if any kind of event happened. At the bottom of the class you can find the current state, it listens for the following events:  
 
-* `ACTION_GATT_CONNECTED` 
-* `ACTION_GATT_DISCONNECTED` 
+* `ACTION_GATT_CONNECTED`
+* `ACTION_GATT_DISCONNECTED`
 * `ACTION_GATT_SERVICE_DISCOVERED`  
 * `ACTION_DATA_AVAILABLE`
 
 If you want to add further elements please see this [reference](https://developer.android.com/reference/android/content/IntentFilter.html).    
-Basically you need to look up which event triggers which keyword and add those to the existing list. Additionally one needs to edit the `onReceive(Context context, Intent intent)` method gets called if one of those event happen. 
+Basically you need to look up which event triggers which keyword and add those to the existing list. Additionally one needs to edit the `onReceive(Context context, Intent intent)` method gets called if one of those event happen.
 
 But for the beginning you can use these simple implementations of the most important methods.
 
@@ -628,7 +653,7 @@ If we want for example to write a value of a characteristic to turn on a LED we 
 ```
 mLedCharacteristic.setValue(byteVal);
 BluetoothLeService.genericWriteCharacteristic(mLedCharacteristic);
-``` 
+```
 
 Similar to that descriptions of a characteristic can be changed:
 
@@ -637,8 +662,8 @@ mCapSenseCccd.setValue(byteVal);
 BluetoothLeService.mBluetoothGatt.writeDescriptor(mCapSenseCccd);
 ```
 
-More details about Bluetooth® GATT layer you can find [here](http://dev.ti.com/tirex/content/simplelink_cc2640r2_sdk_1_35_00_33/docs/ble5stack/ble_user_guide/html/ble-stack/gatt.html). 
+More details about Bluetooth® GATT layer you can find [here](http://dev.ti.com/tirex/content/simplelink_cc2640r2_sdk_1_35_00_33/docs/ble5stack/ble_user_guide/html/ble-stack/gatt.html).
 
 # CY8CKIT-042-BLE-A
 
-If you have the [CY8CKIT-042-BLE-A](http://www.cypress.com/documentation/development-kitsboards/cy8ckit-042-ble-bluetooth-low-energy-42-compliant-pioneer-kit) and want to test the CapLEDActivity control page, then you can continue with [this tutorial](https://github.com/Echtzeitsysteme/able/wiki/II.-Cypress®-CY8CKIT-042-BLE-A) to install [our PSoC code](https://github.com/Echtzeitsysteme/able/tree/master/capsenseled) on your kit. 
+If you have the [CY8CKIT-042-BLE-A](http://www.cypress.com/documentation/development-kitsboards/cy8ckit-042-ble-bluetooth-low-energy-42-compliant-pioneer-kit) and want to test the CapLEDActivity control page, then you can continue with [this tutorial](https://github.com/Echtzeitsysteme/able/wiki/II.-Cypress®-CY8CKIT-042-BLE-A) to install [our PSoC code](https://github.com/Echtzeitsysteme/able/tree/master/capsenseled) on your kit.
