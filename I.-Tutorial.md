@@ -880,8 +880,8 @@ BluetoothLeService.genericWriteCharacteristic(mLedCharacteristic);
 Similar to that descriptions of a characteristic can be changed:
 
 ```
-mCapSenseCccd.setValue(byteVal);
-BluetoothLeService.mBluetoothGatt.writeDescriptor(mCapSenseCccd);
+mCapsenseNotification.setValue(byteVal);
+BluetoothLeService.mBluetoothGatt.writeDescriptor(mCapsenseNotification);
 ```
 
 According to this add these methods to 'CapLEDViewTab':
@@ -942,7 +942,7 @@ public void gattServicesDiscovered() {
 
     mLedCharacteristic = mService.getCharacteristic(CapLEDConstants.CAPLED_LED_CHARACTERISTIC_UUID);
     mCapsenseCharacteristic = mService.getCharacteristic(CapLEDConstants.CAPLED_CAP_CHARACTERISTIC_UUID);
-    mCapsenseNotification = mCapsenseCharacteristic.getDescriptor(CapLEDConstants.CccdUUID);
+    mCapsenseNotification = mCapsenseCharacteristic.getDescriptor(CapLEDConstants.CAPLED_CAP_NOTIFICATION);
 
     readLedCharacteristic();
 
@@ -1025,7 +1025,7 @@ public void gattServicesDiscovered() {
 
     mLedCharacteristic = mService.getCharacteristic(CapLEDConstants.CAPLED_LED_CHARACTERISTIC_UUID);
     mCapsenseCharacteristic = mService.getCharacteristic(CapLEDConstants.CAPLED_CAP_CHARACTERISTIC_UUID);
-    mCapsenseNotification = mCapsenseCharacteristic.getDescriptor(CapLEDConstants.CccdUUID);
+    mCapsenseNotification = mCapsenseCharacteristic.getDescriptor(CapLEDConstants.CAPLED_CAP_NOTIFICATION);
 
     readLedCharacteristic();
     cap_switch.setEnabled(true);
