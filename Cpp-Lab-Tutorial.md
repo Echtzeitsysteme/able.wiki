@@ -3,4 +3,4 @@
 # Prerequisites
 
 1.  Download the ABLE APK [here](#) and install it on your Android smartphone. 
-1.  and
+1.  Open the Cpp Lab template in winIDEA. 
