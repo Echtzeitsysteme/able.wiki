@@ -26,7 +26,7 @@ int main(){
   UART_USB_Init();
 
   return 0;
-
+}
 ```
 
 # UART USB
