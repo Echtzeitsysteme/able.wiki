@@ -29,6 +29,8 @@ int main(){
 }
 ```
 
+Next add the method `UART_USB(void)` to your `main()` method and flash your code on the microcontroller. Now open the `Cypress Serial Port Viewer` and set the baud rate to `115200` and click on the button `disconnected`. If the connection was successful you should be able to write on the terminal and the see your text on your pc screen and on the Cpp Lab board LCD.
+
 # UART USB
 
 Your pc is connected via USB to the microcontroller and the USB port of the microcontroller has the option to be controlled via UART. The Cpp Lab library brings everything you will need to initialize the UART settings of the microcontroller. Import the `lib\uart_usb.h`lib into `main.c` of your project.
