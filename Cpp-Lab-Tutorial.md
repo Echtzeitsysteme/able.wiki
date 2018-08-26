@@ -36,3 +36,6 @@ int main(){
 ```
 
 Now open the `Cypress Serial Port Viewer` and set the baud rate to `115200` and click on the button `disconnected`. If the connection was successful you should be able to write on the terminal and the see your text on your pc screen and on the Cpp Lab board LCD.
+
+# Connect to BLE module via UART3
+
