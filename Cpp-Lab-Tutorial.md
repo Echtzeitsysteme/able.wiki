@@ -40,4 +40,27 @@ Open the `Cypress Serial Port Viewer` and set the baud rate to `115200` and clic
 
 # Write on BLE module via UART3
 
-In this part your are going to set up the UART connection between the microcontroller and the ble module. 
+In this part your are going to set up the UART connection between the microcontroller and the BLE module. The BLE module is connected to the multicon interface of the microcontroller. To write data to the module you need to use `UART3` on the microcontroller. 
+
+Import the library `lib\uart_multicon.h` in your `main.c` and use the method `initUART3()` to initialize the `UART3` functionality. With the method `void uartMulticonWrite(uint8_t data)` you can send 8 bits to the BLE module. Simply create a variable `uint8_t testData = 250;` and send it to the BLE module.
+
+Your final code should look like this.
+
+```
+#include "init.h"
+#include "blink.h"
+#include "blinkrainbow.h"
+#include "uart_usb.h"
+
+
+int main(){
+  initBoard();
+  initUART3();
+  uint8_t testData = 250;
+  while(1u){
+    uartMulticonWrite(testData);
+  }
+  return 0;
+}
+```
+
