@@ -4,6 +4,7 @@
 
 1.  Download the ABLE APK [here](#) and install it on your Android smartphone. 
 1.  Install and run the Cypress Serial Port Viewer from [here](http://www.cypress.com/documentation/software-and-drivers/serial-port-viewer-and-terminal).
+1.  Connect BLE module to your microcontroller. 
 1.  Open the Cpp Lab template in winIDEA. 
 
 
@@ -35,7 +36,8 @@ int main(){
 }
 ```
 
-Now open the `Cypress Serial Port Viewer` and set the baud rate to `115200` and click on the button `disconnected`. If the connection was successful you should be able to write on the terminal and the see your text on your pc screen and on the Cpp Lab board LCD.
+Open the `Cypress Serial Port Viewer` and set the baud rate to `115200` and click on the button `disconnected`. If the connection was successful you should be able to write on the terminal and the see your text on your pc screen and on the Cpp Lab board LCD.
 
 # Write on BLE module via UART3
 
+In this part your are going to set up the UART connection between the microcontroller and the ble module. 
