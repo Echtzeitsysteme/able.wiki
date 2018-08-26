@@ -10,3 +10,6 @@
 
 The Cpp Lab microcontroller uses a BLE module which is connected via a 10 pin connection to the microcontroller. The data is exchange via the serial protocol UART. As a introduction to UART you are going to implement a simple on the Cpp Lab microcontroller. You are going to implement a communication between the micrcontroller and your computer via UART USB. As a result your final program will print everything you write on your pc keyboard on the Cpp Lab board. 
 
+# UART USB
+
+Your pc is connected via USB to the microcontroller and the USB port of the microcontroller has the option to be controlled via UART. The Cpp Lab library brings everything you will need to initialize the UART settings of the microcontroller. Import the `lib\uart_usb.h`lib into `main.c` of your project.
