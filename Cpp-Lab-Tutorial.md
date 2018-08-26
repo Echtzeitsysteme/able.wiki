@@ -64,3 +64,12 @@ int main(){
 }
 ```
 
+Compile your code and flash it on the microcontroller.
+
+# Configure ABLE
+
+Start the ABLE app on your smartphone and activate Bluetooth & location services. Next start the scan and connect to your microcontroller. It should have the name `Cppp Board ##`, where `##` stands for the number of your board. Now you should be able to read the value you have set in `testData` on your smartphone.
+
+# Further task
+
+Use this basic tutorial and try to send continuously sensor data from the microcontroller via bluetooth to your smartphone.
