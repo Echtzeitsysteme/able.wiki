@@ -2,5 +2,5 @@
 
 # Prerequisites
 
-1.  Test
+1.  Download the ABLE APK [here](#) and install it on your Android smartphone. 
 1.  and
