@@ -11,7 +11,12 @@
 
 The Cpp Lab microcontroller uses a BLE module which is connected via a 10 pin connection to the microcontroller. The data is exchange via the serial protocol UART. As a introduction to UART you are going to implement a simple on the Cpp Lab microcontroller. You are going to implement a communication between the micrcontroller and your computer via UART USB. As a result your final program will print everything you write on your pc keyboard on the Cpp Lab board. 
 
-Call the method `UART_USB_Init()` to initialize the `UART0` port of the microcontroller, which is responsible for the connection to your pc. 
+
+# UART USB
+
+Your pc is connected via USB to the microcontroller and the USB port of the microcontroller has the option to be controlled via UART. The Cpp Lab library brings everything you will need to initialize the UART settings of the microcontroller. Import the `lib\uart_usb.h`lib into `main.c` of your project.
+
+Call the method `UART_USB_Init()` to initialize the `UART0` port of the microcontroller, which is responsible for the connection to your pc. Next add the method `UART_USB(void)` to your `main()` method and flash your code on the microcontroller. 
 
 Your code should look like this.
 
@@ -30,8 +35,4 @@ int main(){
 }
 ```
 
-Next add the method `UART_USB(void)` to your `main()` method and flash your code on the microcontroller. Now open the `Cypress Serial Port Viewer` and set the baud rate to `115200` and click on the button `disconnected`. If the connection was successful you should be able to write on the terminal and the see your text on your pc screen and on the Cpp Lab board LCD.
-
-# UART USB
-
-Your pc is connected via USB to the microcontroller and the USB port of the microcontroller has the option to be controlled via UART. The Cpp Lab library brings everything you will need to initialize the UART settings of the microcontroller. Import the `lib\uart_usb.h`lib into `main.c` of your project.
+Now open the `Cypress Serial Port Viewer` and set the baud rate to `115200` and click on the button `disconnected`. If the connection was successful you should be able to write on the terminal and the see your text on your pc screen and on the Cpp Lab board LCD.
