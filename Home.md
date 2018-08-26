@@ -24,7 +24,7 @@ It shows you a list of available Bluetooth LE devices and provides an interface 
 <img src="https://raw.githubusercontent.com/Echtzeitsysteme/able/master/android/screenshots/ABLE1.png" height ="500px" />
 <img src="https://raw.githubusercontent.com/Echtzeitsysteme/able/master/android/screenshots/ABLE2.png" height ="500px" />
 
-# IoT examples using the ABLE framework
+# Examples using the ABLE framework
 ### Cypress CapLED 
 In this example, ABLE is used to read/write sensor data on the platform [CY8CKIT-042-BLE](http://www.cypress.com/documentation/development-kitsboards/cy8ckit-042-ble-bluetooth-low-energy-42-compliant-pioneer-kit) of the company [Cypress®](http://www.cypress.com) with a capacitive sensor and an RGB LED.
 
