@@ -38,7 +38,7 @@ int main(){
 
 Open the `Cypress Serial Port Viewer` and set the baud rate to `115200` and click on the button `disconnected`. If the connection was successful you should be able to write on the terminal and the see your text on your pc screen and on the Cpp Lab board LCD.
 
-# Write on BLE module via UART3
+# Write on BLE module via UART
 
 In this part your are going to set up the UART connection between the microcontroller and the BLE module. The BLE module is connected to the multicon interface of the microcontroller. To write data to the module you need to use `UART3` on the microcontroller. 
 
