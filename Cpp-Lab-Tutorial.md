@@ -56,7 +56,7 @@ Your final code should look like this.
 int main(){
   initBoard();
   initUART3();
-  uint8_t testData = 250;
+  uint8_t testData = 188;
   while(1u){
     uartMulticonWrite(testData);
   }
