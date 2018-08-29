@@ -6,38 +6,42 @@
     * You may need to allow for installing external *apk* files (see [here](https://mobilsicher.de/schritt-fuer-schritt/apps-aus-apk-datei-installieren-android-2) for detailed instructions in German)
 1.  Install and run the Cypress Serial Port Viewer from [here](http://www.cypress.com/documentation/software-and-drivers/serial-port-viewer-and-terminal).
 1.  Connect BLE module to your microcontroller. 
-1.  Open the Cpp Lab template in winIDEA. 
+1.  Open the Cpp Lab template in winIDEA (see `exercises/templates/`). 
 
 
 # Introduction to UART
 
-The Cpp Lab microcontroller uses a BLE module which is connected via a 10 pin connection to the microcontroller. The data is exchange via the serial protocol UART. As a introduction to UART you are going to implement a simple on the Cpp Lab microcontroller. You are going to implement a communication between the micrcontroller and your computer via UART USB. As a result your final program will print everything you write on your pc keyboard on the Cpp Lab board. 
+The Cpp Lab microcontroller uses a BLE module which is connected via a 10 pin connection to the microcontroller.
+The data are exchanged between FM4 microcontroller and BLE module via the serial interface (UART).
+In the following, you will implement a small application that shows all input 
+You are going to implement a communication between the micrcontroller and your computer via UART USB. As a result your final program will print everything you write on your pc keyboard on the Cpp Lab board. 
 
 
 # UART USB
 
-Your pc is connected via USB to the microcontroller and the USB port of the microcontroller has the option to be controlled via UART. The Cpp Lab library brings everything you will need to initialize the UART settings of the microcontroller. Import the `lib\uart_usb.h`lib into `main.c` of your project.
-
-Call the method `UART_USB_Init()` to initialize the `UART0` port of the microcontroller, which is responsible for the connection to your pc. Next add the method `UART_USB(void)` to your `main()` method and flash your code on the microcontroller. 
-
+Your PC is connected via USB to the FM4 microcontroller and the USB port of the FM4 microcontroller has the option to be controlled via UART.
+The C/C++ Lab library provides you with two convenient functions to initialize and start the UART interface.
+1. Include the header `lib\uart_usb.h` into the `main.c` file of your project.
+2. After the usual invocation of `initBoard`, insert an invocation of the function `UART_USB_Init()` to initialize the `UART0` port of the microcontroller, which is responsible for the connection to your PC.
+3. Next, add a call to `UART_USB(void)`, which continuously displays all characters received via UART0.
 Your code should look like this.
-
 ```
 #include "init.h"
-#include "blink.h"
-#include "blinkrainbow.h"
 #include "uart_usb.h"
 
 
 int main(){
   initBoard();
+
   UART_USB_Init();
+
+  UART_USB();
 
   return 0;
 }
 ```
-
-Open the `Cypress Serial Port Viewer` and set the baud rate to `115200` and click on the button `disconnected`. If the connection was successful you should be able to write on the terminal and the see your text on your pc screen and on the Cpp Lab board LCD.
+4. Flash your code to the FM4 microcontroller.
+5. Open the `Cypress Serial Port Viewer`, set the baud rate to `115200`, and click on the button `Disconnected`. If the connection was successful you should be able to write text in the Serial Port Viewer window and the see the same text on your PC screen and on the touchscreen LCD of the C/C++ board.
 
 # Write to the BLE module via UART
 
