@@ -8,7 +8,7 @@ If you are using the [CY8CKIT-042-BLE-A](http://www.cypress.com/documentation/de
 # Importing PSoC code for the Cypress® CY8CKIT-042-BLE-A 
 
 ### Goal  
-Set-up the PSoC software for the pioneer-kit hardware matching the CapLEDActivity, which is shown in [this tutorial]().  
+Set-up the PSoC software for the pioneer-kit hardware matching the `CapLEDActivity`, which is shown in [this tutorial](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial).  
 
 ### Requirements  
 * CY8CKIT-042-BLE-A  
@@ -20,7 +20,8 @@ Hardware and Software got no previous setup and is about to get it by this docum
  
 
 ### PSoC Creator 
-To install any kind of software to the given CY8CKIT-042-BLE-A, from now on referred to as microcontroller, a IDE(Integrated development environment) is needed. Here we are going to use PSoC Creater.
+To install any kind of software to the given CY8CKIT-042-BLE-A, from now on referred to as microcontroller, an IDE (Integrated development environment) is needed.
+Here we are going to use PSoC Creater.
 
 For further information and a better understanding it is recommended visit the [Cypress](https://www.cypress.com) 
 website and especially search for [CY8CKIT-042-BLE](http://www.cypress.com/documentation/development-kitsboards/cy8ckit-042-ble-bluetooth-low-energy-42-compliant-pioneer-kit).
