@@ -53,9 +53,7 @@ To write data to the BLE module, you need to use `UART3` on the FM 4 microcontro
 2. Insert the usual invocation of `initBoard()` (header `init.h`).
 3. Include the library `lib\uart_multicon.h` in your `main.c` and use the function `initUART3()` to initialize UART3.
 4. With the function `void uartMulticonWrite(uint8_t data)`, you can send 8 bits to the BLE module.
-Create a variable `uint8_t testData = 188;` and pass it to `uartMulticonWrite`.
-Your final code should look like this.
-```
+Create a variable `uint8_t testData = 188;` and pass it to `uartMulticonWrite`. Your final code should look like this.```
 #include "init.h"
 #include "uart_multicon.h"
 
@@ -69,8 +67,7 @@ int main(){
   return 0;
 }
 ```
-
-Compile your code and flash it on the microcontroller.
+5. Compile your code and flash it on the microcontroller.
 
 # Configure ABLE
 
