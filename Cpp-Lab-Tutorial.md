@@ -72,7 +72,10 @@ int main(){
 
 # Configure ABLE
 
-Start the ABLE app on your smartphone and activate Bluetooth & location services. Next start the scan and connect to your microcontroller. It should have the name `Cppp Board ##`, where `##` stands for the number of your board. Now you should be able to read the value you have set in `testData` on your smartphone.
+1. Start the ABLE app on your smartphone and activate Bluetooth & location services.
+2. Start the scan and wait for it to complete.
+3. Connect to your microcontroller. It should have the name `Cppp #[ID]` (e.g., `CPPP #4`).
+4. Now you should be able to read the value you have set in `testData` on your smartphone. If the value changes permanently inside the `while` loop, enable notifications in the app.
 
 <table border="0">
 <tr>
