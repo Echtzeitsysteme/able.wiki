@@ -55,7 +55,7 @@ If you want to change the name that the BLE module uses during advertising, proc
 2. Double-click the BLE module shown in the editor.
 3. Navigate to the tab `GAP settings` and adjust the `Device Name` field.
    * For the C/C++ lab, we use the naming convention `CPPP #[ID]`.
-4. Confirm with `OK`.
+4. Confirm with `OK` and save the file with `Ctrl + S`.
 4. Build and flash as described above.
 
 # ServiceRegistry
