@@ -3,7 +3,7 @@
 # Prerequisites
 
 1.  Download the ABLE APK [here](https://github.com/Echtzeitsysteme/able/releases/download/v0.0.1/ABLE.apk) and install it on your Android smartphone. 
-   * You may need to allow for installing external *apk* files (see [here](https://mobilsicher.de/schritt-fuer-schritt/apps-aus-apk-datei-installieren-android-2) for detailed instructions in German)
+    * You may need to allow for installing external *apk* files (see [here](https://mobilsicher.de/schritt-fuer-schritt/apps-aus-apk-datei-installieren-android-2) for detailed instructions in German)
 1.  Install and run the Cypress Serial Port Viewer from [here](http://www.cypress.com/documentation/software-and-drivers/serial-port-viewer-and-terminal).
 1.  Connect BLE module to your microcontroller. 
 1.  Open the Cpp Lab template in winIDEA. 
