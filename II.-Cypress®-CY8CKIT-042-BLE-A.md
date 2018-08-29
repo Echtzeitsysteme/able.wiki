@@ -50,6 +50,11 @@ To use PSoC Creator and the BLE module, the following packages are needed to be 
 <img src="https://github.com/Echtzeitsysteme/able/blob/master/wiki/BLE-Modul-FM4.JPG" height="500px"/>
 </tr>
 </table>
+<table border="0">
+<tr align="center" style="height: 100px;">
+<img src="https://github.com/Echtzeitsysteme/able/blob/master/wiki/BLE-Modul.png" height="450px"/>
+</tr>
+</table>
 10. Flash the built image to the BLE module as follows: `Debug -> Program`. The Output view should show a message similar to the following one: `Device ... was successfully programmed at ...` and the LED of the BLE module should start blinking, which indidcates that the BLE interface is in advertising mode. 
 
 This concludes the setup of the BLE module, further on we will install an environment to install the framework and work through given examples to get used to this.   
