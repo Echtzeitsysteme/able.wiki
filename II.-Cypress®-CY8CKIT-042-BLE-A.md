@@ -45,7 +45,7 @@ To use PSoC Creator and the BLE module, the following packages are needed to be 
 8. Now build the PSoC image as follows: `Build -> Build multic_ble`. In the Output view, the compilation process should terminate with the message *Build succeeded*.
 9. Setup the connection to the BLE module
    * For the Multicon BLE module, proceed as follows: Connect the multicon adapter of the MiniProg device with the 2x5 pin adapter of the Multicon BLE module such that the flat ribbon cable points toward the inside of the Multicon BLE module. Connect the Multicon BLE module with the power supply, e.g., by attaching it to the multicon adapter of the C/C++ lab evaluation board (the Multicon BLE module must point toward the inside of the evaluation board). Finally, connect the CPPP evaluation board and the MiniProg device to USB ports of your PC.
-<table border="1">
+<table border="0">
 <tr align="center" style="height: 100px;">
 <img src="https://github.com/Echtzeitsysteme/able/blob/master/wiki/BLE-Modul-FM4.JPG" height="500px"/>
 </tr>
