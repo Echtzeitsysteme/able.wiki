@@ -45,14 +45,18 @@ To use PSoC Creator and the BLE module, the following packages are needed to be 
 8. Now build the PSoC image as follows: `Build -> Build multic_ble`. In the Output view, the compilation process should terminate with the message *Build succeeded*.
 9. Setup the connection to the BLE module
    * For the Multicon BLE module, proceed as follows: Connect the multicon adapter of the MiniProg device with the 2x5 pin adapter of the Multicon BLE module such that the flat ribbon cable points toward the inside of the Multicon BLE module. Connect the Multicon BLE module with the power supply, e.g., by attaching it to the multicon adapter of the C/C++ lab evaluation board (the Multicon BLE module must point toward the inside of the evaluation board). Finally, connect the CPPP evaluation board and the MiniProg device to USB ports of your PC.
-10. Connect the BLE module to the multicon 
-6. If everything is installed you should click on `program button`, which is available on the top menu as an icon, or as an alternative use the hotkey `Ctrl + F5` . The logs from the IDE will end with:  
+10. Flash the built image to the BLE module as follows: `Debug -> Program`. The Output view should show a message similar to the following one: `Device ... was successfully programmed at ...` and the LED of the BLE module should start blinking, which indidcates that the BLE interface is in advertising mode. 
 
-`Device 'Devicename' was successfully programmed at "date" "time"`
+This concludes the setup of the BLE module, further on we will install an environment to install the framework and work through given examples to get used to this.   
 
-The behavior from the microcontroller should have changed to a blinking blue led, which represents the advertising mode. This concludes the setup of the microcontroller, further on we will install an environment to install the framework and work through given examples to get used to this.   
-
-For further information you should consider [this tutorial](http://www.cypress.com/products/psoc-4-ble-bluetooth-smart) .
+## Changing the device name
+If you want to change the name that the BLE module uses during advertising, proceed as follows.
+1. In the Workspace Explorer view, open the file `TopDesign.cysch`.
+2. Double-click the BLE module shown in the editor.
+3. Navigate to the tab `GAP settings` and adjust the `Device Name` field.
+   * For the C/C++ lab, we use the naming convention `CPPP #[ID]`.
+4. Confirm with `OK`.
+4. Build and flash as described above.
 
 # ServiceRegistry
 To set the ServiceRegistry with your `UUID` please read [this tutorial](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#service-registry). 
