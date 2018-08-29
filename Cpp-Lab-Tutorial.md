@@ -1,4 +1,4 @@
-**Goal:** This tutorial is for the students of the C/C++-Lab at TU Darmstadt. In this tutorial you are going to install the ABLE app on a android smartphone and connect via Bluetooth Low Energy (BLE) to the Cpp Lab microcontroller. 
+**Goal:** This tutorial is for the students of the C/C++ Lab at TU Darmstadt. In this tutorial you will install the ABLE app on an Android smartphone and connect it via Bluetooth Low Energy (BLE) to the evaluatoin board of the C/C++ Lab. 
 
 # Prerequisites
 
@@ -88,6 +88,6 @@ int main(){
 </tr>
 </table>
 
-# Further task
+# Next steps
 
-Use this basic tutorial and try to send continuously sensor data from the microcontroller via bluetooth to your smartphone.
+Based on your knowledge of the C/C++ evaluatin board, you can now extend your current FM4 code, e.g., to send the current X and Y value of the joysticks or the X, Y, and Z value of the current touch point of the touchscreen LCD.
