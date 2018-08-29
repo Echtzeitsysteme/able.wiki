@@ -49,10 +49,10 @@ To use PSoC Creator and the BLE module, the following packages are needed to be 
 <table border="0">
 <tr>
 <td>
-<img src="https://github.com/Echtzeitsysteme/able/blob/master/wiki/BLE-Modul-FM4.JPG" height ="300px" />
+<img src="https://github.com/Echtzeitsysteme/able/blob/master/wiki/BLE-Modul.PNG" height ="500px" />
 </td>
 <td>
-<img src="https://github.com/Echtzeitsysteme/able/blob/master/wiki/BLE-Modul-FM4.JPG" height ="500px" />
+<img src="https://github.com/Echtzeitsysteme/able/blob/master/wiki/BLE-Modul-FM4.JPG" height ="300px" />
 </td>
 </tr>
 </table>
