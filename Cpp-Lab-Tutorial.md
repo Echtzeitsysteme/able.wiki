@@ -22,7 +22,7 @@ You are going to implement a communication between the micrcontroller and your c
 Your PC is connected via USB to the FM4 microcontroller and the USB port of the FM4 microcontroller has the option to be controlled via UART.
 The C/C++ Lab library provides you with two convenient functions to initialize and start the UART interface.
 1. Include the header `lib\uart_usb.h` into the `main.c` file of your project.
-2. After the usual invocation of `initBoard`, insert an invocation of the function `UART_USB_Init()` to initialize the `UART0` port of the microcontroller, which is responsible for the connection to your PC.
+2. After the usual invocation of `initBoard()`, insert an invocation of the function `UART_USB_Init()` to initialize the `UART0` port of the microcontroller, which is responsible for the connection to your PC.
 3. Next, add a call to `UART_USB(void)`, which continuously displays all characters received via UART0.
 Your code should look like this.
 ```
@@ -45,26 +45,25 @@ int main(){
 
 # Write to the BLE module via UART
 
-In this part your are going to set up the UART connection between the microcontroller and the BLE module. The BLE module is connected to the multicon interface of the microcontroller. To write data to the module you need to use `UART3` on the microcontroller. 
+In this part, your will set up the UART connection between the FM4 microcontroller and the BLE module.
+The BLE module is connected to the multicon interface of the FM4 microcontroller.
+To write data to the BLE module, you need to use `UART3` on the FM 4 microcontroller as follows. 
 
-Import the library `lib\uart_multicon.h` in your `main.c` and use the method `initUART3()` to initialize the `UART3` functionality. With the method `void uartMulticonWrite(uint8_t data)` you can send 8 bits to the BLE module. Simply create a variable `uint8_t testData = 250;` and send it to the BLE module.
-
+1. Start with a fresh `main` function.
+2. Insert the usual invocation of `initBoard()` (header `init.h`).
+3. Include the library `lib\uart_multicon.h` in your `main.c` and use the function `initUART3()` to initialize UART3.
+4. With the function `void uartMulticonWrite(uint8_t data)`, you can send 8 bits to the BLE module.
+Create a variable `uint8_t testData = 188;` and pass it to `uartMulticonWrite`.
 Your final code should look like this.
-
 ```
 #include "init.h"
-#include "blink.h"
-#include "blinkrainbow.h"
-#include "uart_usb.h"
-
+#include "uart_multicon.h"
 
 int main(){
   initBoard();
   initUART3();
   uint8_t testData = 188;
-  while(1u){
-    uartMulticonWrite(testData);
-  }
+  uartMulticonWrite(testData);
   return 0;
 }
 ```
