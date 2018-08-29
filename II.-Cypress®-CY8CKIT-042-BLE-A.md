@@ -33,8 +33,6 @@ To use PSoC Creator and the microcontroller, the following packages are needed t
 * [Peripheral driver library (PDL) 2.1.0](http://www.cypress.com/documentation/software-and-drivers/peripheral-driver-library-pdl)
 * [CY8CKIT-042-BLE-Kit Only](http://www.cypress.com/files/cy8ckit-042-ble-kit-only-kit-design-files-documentation-examples)
 
-If not otherwise necessary the latest version is recommended, missing software will be mentioned the latest while trying to install CY8CKIT-042-BLE-Kit. This concludes the installation of the mentioned IDE.
-
 ### Setting up given workspace in PSoC Creator and program it on the microcontroller 
 
 The workspace which we will use to program the microcontroller is part of this repository, as you can find it under the following directory `able/capsenseled` . The complete repository can be cloned, using the following command, while beeing in the directory where you want to store the content,  
