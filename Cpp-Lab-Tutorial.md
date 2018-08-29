@@ -63,7 +63,9 @@ int main(){
   initBoard();
   initUART3();
   uint8_t testData = 188;
-  uartMulticonWrite(testData);
+  while(1) {
+    uartMulticonWrite(testData);
+  }
   return 0;
 }
 ```
