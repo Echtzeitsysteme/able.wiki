@@ -90,4 +90,4 @@ int main(){
 
 # Next steps
 
-Based on your knowledge of the C/C++ evaluatin board, you can now extend your current FM4 code, e.g., to send the current X and Y value of the joysticks or the X, Y, and Z value of the current touch point of the touchscreen LCD.
+Based on your knowledge of the C/C++ evaluation board, you can now extend your current FM4 code, e.g., to send the current X and Y value of the joysticks or the X, Y, and Z value of the current touch point of the touchscreen LCD.
