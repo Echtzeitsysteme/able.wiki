@@ -43,7 +43,7 @@ Before you start this tutorial make sure, that you have installed the following 
 As a first step import the framework from the folder `able-master/android` inside the Able archive and start Android Studio. Select in Android Studio `Open an existing Android Studio project` you will be prompted to navigate to the project directory. Choose `able-master/android` if you downloaded the archive. Follow the instructions receiving from the IDE considering setup, the initialization might take time.
 
 ### Android Gradle Plugin Update Recommended
-Android Studio will ask you to update Grade, but don't update your gradle plugin and choose `Don't remind me again for this project`.
+Android Studio will ask you to update Grade, but don't update your Gradle plugin and choose `Don't remind me again for this project`.
 
 <table border="0">
 <tr align="center" style="height: 100px;">
@@ -55,7 +55,9 @@ Android Studio will ask you to update Grade, but don't update your gradle plugin
 Activate the developer mode on your phone to install Able on your device.  [Here](https://developer.android.com/studio/debug/dev-options) is shown how you can activate the developer mode in Android.
 
 ### Installation on device
-Connect your device to your computer and ensure that your android device is in developer mode. You can deploy that imported project to your device via `Run -> Debug Application` and choosing your device. On the home screen of the ABLE app activate location permissions and bluetooth. Then you can test the BLE scan and connect to a BLE device to read its services and characteristics. This concludes the initial setup for Android Studio.
+Connect your device to your computer and ensure that your android device is in developer mode. You can deploy that imported project to your device via `Run -> Debug Application` and choosing your device.
+On the home screen of the ABLE app activate ```Location``` permissions and ```Bluetooth```. Then you can test the BLE scan and connect to a BLE device to read its services and characteristics.
+This concludes the initial setup for Android Studio.
 Next step will introduce how you can build your own activity to observe and control your BLE hardware.
 
 # Creating an Activity
@@ -69,7 +71,8 @@ Next step will introduce how you can build your own activity to observe and cont
 </tr>
 </table>
 
-After the scanning process in the ABLE app you can choose between the devices that are found. To have a specific control page for your device, you have to create your own activity.
+After the scanning process in the ABLE app you can choose among the devices that are found. To have a specific control page for your device, you have to create your own activity.
+
 ### Package creation
 Use the navigator on the left side of Android Studio and go to the folder `Application/Java/de.tu.darmstadt.es` and Right-click `new package` with actually a name of your choice. In this case we use `capled` for our example. In the package create the classes `CapLEDActivity`,`CapLEDViewTab`, `CapLEDSettingsTab`, `CapLEDServiceRegistryUpdater` and the interface `CapLEDConstants`.
 
