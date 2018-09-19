@@ -368,18 +368,25 @@ android:scrollbars="vertical">
         android:textStyle="bold" />
 </LinearLayout>
 ```
-Your UI is now complete and next you will add your BLE Service UUID to your project, so that you can enter your created activity.
-
-#
 
 # Initializing GUI elements and TabView
+
+Your UI is now complete and next you will add your BLE Service UUID to your project, so that you can enter your created activity.
+Now you will start to implement the Java and XML code for the application.
+
+## Important: For your app there is a project called `MyProject` which is prepared for this tutorial.
+The extension points where you have to write your own code are tagged with `//TODO CUSTOM ABLE PROJECT:`.
+So that you can easily find the places where you have write your code inside the project.
+To speed up the search you can use the `//TODO:` search function inside Android Studio as displayed below.
+
+
+# Initialize BLE services and characteristics
+
+# Read and write BLE data
 
 
 **TODOS:**
 
-* Kommentare mit spezifischen Hinweis //TODO: CUSTOM ABLE project
 * Eigenes Logo hinzufügen
-* MyProject statt myProject
 * Umwandlungen bei BLE
 * Import
-* 
