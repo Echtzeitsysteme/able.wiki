@@ -533,8 +533,78 @@ if (uuid.equals(MyProjectConstants.MYPROJECT_CAP_CHARACTERISTIC_UUID.toString())
 }
 ```
 
-
 # Read and write BLE data
+Using ABLE a simple read characteristic looks like this.
+
+```
+BluetoothLeService.genericReadCharacteristic(mLedCharacteristic);
+```
+
+If you want for example to write a value of a characteristic to turn on a LED you can call this functions:
+
+```
+mLedCharacteristic.setValue(byteVal);
+BluetoothLeService.genericWriteCharacteristic(mLedCharacteristic);
+```
+
+Similar to that descriptions of a characteristic can be changed:
+
+```
+mCapsenseNotification.setValue(byteVal);
+BluetoothLeService.mBluetoothGatt.writeDescriptor(mCapsenseNotification);
+```
+
+So add to `writeLedCharacteristic()`:
+
+```
+byte[] byteVal = new byte[1];
+if (value) {
+    byteVal[0] = (byte) (1);
+} else {
+    byteVal[0] = (byte) (0);
+}
+Log.i(TAG, "LED " + value);
+sRedLedSwitchState = value;
+sRedLedCharacteristic.setValue(byteVal);
+BluetoothLeService.genericWriteCharacteristic(sRedLedCharacteristic);
+```
+
+`readLedCharacteristic()` should look like this:
+```
+if (BluetoothLeService.existBluetoothAdapter() == false ||
+        BluetoothLeService.existBluetoothGatt() == false) {
+    Log.w(TAG, "BluetoothAdapter not initialized");
+    return;
+}
+BluetoothLeService.genericReadCharacteristic(sRedLedCharacteristic);
+```
+
+Finally the progress bar of the CapSense should be updated in `setCapSenseView` regarding to the actual sensor data.
+
+```
+if (sCapSenseValue.equals("-1")) {
+    sCapSenseProgressBar.setProgress(0);
+    sCapSenseDataView.setText(R.string.no_data);
+} else {
+    sCapSenseProgressBar.setProgress(capSensePosition);
+    sCapSenseDataView.setText(sCapSenseValue);
+}
+```
+
+In `MyProjectSettingsTab` write a solution like this, to change the descriptior value.
+
+```
+BluetoothLeService.mBluetoothGatt.setCharacteristicNotification(mCapsenseCharacteristic, value);
+byte[] byteVal = new byte[1];
+if (value) {
+    byteVal[0] = 1;
+} else {
+    byteVal[0] = 0;
+}
+Log.i(TAG, "CapSense Notification " + value);
+mCapsenseNotification.setValue(byteVal);
+BluetoothLeService.mBluetoothGatt.writeDescriptor(mCapsenseNotification);
+```
 
 
-
+You can now build your project and run it on your device.
