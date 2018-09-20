@@ -374,10 +374,34 @@ android:scrollbars="vertical">
 Your UI is now complete and next you will add your BLE Service UUID to your project, so that you can enter your created activity.
 Now you will start to implement the Java and XML code for the application.
 
-**Important:** For your app there is a project called `MyProject` which is prepared for this tutorial.
+** Important: ** For your app there is a project called `MyProject` which is prepared for this tutorial.
 The extension points where you have to write your own code are tagged with `//TODO CUSTOM ABLE PROJECT:`.
 So that you can easily find the places where you have write your code inside the project.
 To speed up the search you can use the `//TODO:` search function inside Android Studio as displayed below.
+
+In `MyProjectActivity` you can initialize as many tabs as you need for your application.
+Add a new case to `getItem` with a call of `newInstance` of your Fragment class.
+`getCount` should return the number of your tabs, by default there are 2 tabs in this example.
+In `getPageTitle` you map the case number of your Fragment class from `getItem` to representative `String` name.
+
+Declare your GUI elements in `MyProjectViewTab` and `MyProjectSettingsTab`.
+
+```
+// MyProjectViewTab
+private static Switch sRedLedSwitch;
+private static Switch sGreenLedSwitch;
+private static boolean sRedLedSwitchState = false;
+private static boolean sGreenLedSwitchState = false;
+
+private static String sCapSenseValue = "-1"; // This is the No Touch value (0xFFFF)
+private static ProgressBar sCapSenseProgressBar;
+private static TextView sCapSenseDataView;
+```
+```
+/// MyProjectSettingsTab
+private static Switch sCapSenseSwitch;
+private static boolean sCapSenseNotifyState = false;
+```
 
 
 # Initialize BLE services and characteristics
