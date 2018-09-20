@@ -389,22 +389,65 @@ Declare your GUI elements in `MyProjectViewTab` and `MyProjectSettingsTab`.
 ```
 // MyProjectViewTab
 private static Switch sRedLedSwitch;
-private static Switch sGreenLedSwitch;
 private static boolean sRedLedSwitchState = false;
-private static boolean sGreenLedSwitchState = false;
 
 private static String sCapSenseValue = "-1"; // This is the No Touch value (0xFFFF)
 private static ProgressBar sCapSenseProgressBar;
 private static TextView sCapSenseDataView;
 ```
 ```
-/// MyProjectSettingsTab
+// MyProjectSettingsTab
 private static Switch sCapSenseSwitch;
 private static boolean sCapSenseNotifyState = false;
 ```
+In the constructor `onCreateView` you should initialize the GUI element variables by mapping them to their XML ids inside your layout file.
+Furthermore  `OnCheckedChangeListener` should be activated for all switches, to have a callback, if a switch is toggled.
 
+```
+// MyProjectViewTab
+sRedLedSwitch = rootView.findViewById(R.id.myProject_led_switch);
+sCapSenseProgressBar = rootView.findViewById(R.id.myProject_capledProgressBar);
+sCapSenseDataView = rootView.findViewById(R.id.myProject_capSenseValue);
+sCapSenseProgressBar.setProgressTintList(ColorStateList.valueOf(Color.rgb(0, 159, 227)));
+sCapSenseProgressBar.setProgressBackgroundTintList(ColorStateList.valueOf(Color.rgb(19, 77, 101)));
+sCapSenseProgressBar.setProgress(0);
+
+sRedLedSwitch.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
+    public void onCheckedChanged(CompoundButton buttonView, boolean isChecked) {
+        writeLedCharacteristic(isChecked);
+    }
+});
+
+sGreenLedSwitch.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
+    public void onCheckedChanged(CompoundButton buttonView, boolean isChecked) {
+        writeGreenLedCharacteristic(isChecked);
+    }
+});
+```
+
+```
+// MyProjectSettingsTab
+sCapSenseSwitch = rootView.findViewById(R.id.myProject_capsense_switch);
+sCapSenseSwitch.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() {
+    public void onCheckedChanged(CompoundButton buttonView, boolean isChecked) {
+        writeCapSenseNotification(isChecked);
+        sCapSenseNotifyState = isChecked;
+    }
+});
+```
 
 # Initialize BLE services and characteristics
+
+`MyProjectConstants` add all UUIDs of your services and characteristics.
+For example you can use these UUIDs and change the UUIDs inside your GATT Server.
+
+```
+UUID MYPROJECT_SERVICE_UUID = UUID.fromString("00000000-0000-1000-8000-00805f9b34f0");
+UUID MYPROJECT_LED_CHARACTERISTIC_UUID = UUID.fromString("00000000-0000-1000-8000-00805f9b34f1");
+UUID MYPROJECT_GREEN_LED_CHARACTERISTIC_UUID = UUID.fromString("00000000-0000-1000-8000-00805f9b34f3");
+UUID MYPROJECT_CAP_CHARACTERISTIC_UUID = UUID.fromString("00000000-0000-1000-8000-00805f9b34f2");
+UUID MYPROJECT_NOTIFICATION = UUID.fromString("00002902-0000-1000-8000-00805f9b34fb");
+```
 
 # Read and write BLE data
 
