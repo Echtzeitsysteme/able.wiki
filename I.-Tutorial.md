@@ -113,7 +113,7 @@ Open `capled_activity.xml` and insert the following code inside `capled_activity
     android:id="@+id/CapLEDTab"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context="de.tudarmstadt.es.capled.CapLEDActivity" />
+    tools:context="org.able.capled.CapLEDActivity" />
 ```
 
 This is a basic android definition of a ViewPage element, which you will need to create applications with tabs.
@@ -427,7 +427,7 @@ In `CapLEDConstants` we save the `UUIDs` of our BLE connection as variables.
 Create the class `CapLEDActivity` and import the following code:
 
 ```
-public class CapLEDActivity extends extends FragmentActivity implements ActionBar.TabListener{    
+public class CapLEDActivity extends extends FragmentActivity implements ActionBar.TabListener{
 
   @Override
 	public void onCreate(Bundle savedInstanceState) {
@@ -436,6 +436,9 @@ public class CapLEDActivity extends extends FragmentActivity implements ActionBa
 
 		final ActionBar actionBar = getActionBar();
 		actionBar.setNavigationMode(ActionBar.NAVIGATION_MODE_TABS);
+    if (mAbleBLEService != null) {
+      final boolean result = mAbleBLEService.connect(sDeviceAddress);
+    }
 	}
 
 	@Override
@@ -454,6 +457,12 @@ public class CapLEDActivity extends extends FragmentActivity implements ActionBa
 	{
     		super.onDestroy();
 	}
+
+  @Override
+  public void onBackPressed(){
+    AbleDeviceScanActivity.getmBluetoothLeService().disconnect();
+    super.onBackPressed();
+  }
 
 	@Override
 	public void onTabSelected(ActionBar.Tab tab, FragmentTransaction fragmentTransaction) {
@@ -549,7 +558,7 @@ Your final `CapLedActivity` should look like [this](https://github.com/Echtzeits
 ### Manifest
 Every new Activity should be registered in the `AndroidManifest.xml` of the ABLE app. Therefor add your ActivityClass to the `<application> ... </applciation>` part of the `AndroidManifest.xml`. For the CapLED example we add:
 
-`<activity android:name="de.tudarmstadt.es.capled.CapLEDActivity" />`
+`<activity android:name="org.able.capled.CapLEDActivity" />`
 
 Further details about the `AndroidManifest.xml` you can find [here](https://developer.android.com/guide/topics/manifest/manifest-intro).
 
@@ -733,23 +742,23 @@ If you have problems with creating your own Activity you can also use the `Devic
 
 Now that we can access the given `UUIDs` through the interface we created, we can create an activity class.
 
-**Important:** The newly created activity class has to implement the `BLEServiceListener` interface, this ensures that every case, which considers bluetooth connection, is handled by this activity.  
+**Important:** The newly created activity class has to implement the `BLEServiceListener` interface, this ensures that every case, which considers bluetooth connection, is handled by this activity.
 
-By looking at the `BLEServiceListener` interface one can see that it contains four method stubs.  
+By looking at the `BLEServiceListener` interface one can see that it contains four method stubs.
 * `gattConnected()`: Set connection variable to true and update UI items.
 * `gattDisconnected()`: Set connection variable to false and update UI items.
 * `gattServiceDiscovered()`: This method is very important as it assign the attributes from the class to the correct corresponding attributes from the device.
 * `dataAvailable(Intent intent)`: As soon as data is available from the BLE Server this method gets called.
 
 
-To understand what they are for and when they got called you should take a look at the `BLEBroadcastReceiver.class`. This class is responsible to listen and call if any kind of event happened. At the bottom of the class you can find the current state, it listens for the following events:  
+To understand what they are for and when they got called you should take a look at the `BLEBroadcastReceiver.class`. This class is responsible to listen and call if any kind of event happened. At the bottom of the class you can find the current state, it listens for the following events:
 
 * `ACTION_GATT_CONNECTED`
 * `ACTION_GATT_DISCONNECTED`
-* `ACTION_GATT_SERVICE_DISCOVERED`  
+* `ACTION_GATT_SERVICE_DISCOVERED`
 * `ACTION_DATA_AVAILABLE`
 
-If you want to add further elements please see this [reference](https://developer.android.com/reference/android/content/IntentFilter.html).    
+If you want to add further elements please see this [reference](https://developer.android.com/reference/android/content/IntentFilter.html).
 Basically you need to look up which event triggers which keyword and add those to the existing list. Additionally one needs to edit the `onReceive(Context context, Intent intent)` method gets called if one of those event happen.
 
 
@@ -834,16 +843,13 @@ public void onResume() {
     thisReceiver = new BLEBroadcastReceiver(this);
     getActivity().registerReceiver(thisReceiver,
             thisReceiver.makeGattUpdateIntentFilter());
-    mAbleBLEService = DeviceScanActivity.getmBluetoothLeService();
+    mAbleBLEService = AbleDeviceScanActivity.getmBluetoothLeService();
 
-    if (mAbleBLEService != null) {
-        final boolean result = mAbleBLEService.connect(mDeviceAddress);
-    }
 }
 ```
 **Important:** Furthermore add at the end of `onResume()` in `CapLEDSettingsTab` the following code. This will update the GUI of the scan button after a connection is established.
 
-```        
+```
 setScanButton();
 ```
 Change `onPause()` and `onDestroy()` in `CapLEDViewTab` and in `CapLEDSettingsTab` like this. So now you will disconnect from the BLE device, if you leave the CapLED activity.
