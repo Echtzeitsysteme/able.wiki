@@ -436,6 +436,26 @@ sCapSenseSwitch.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeLis
 });
 ```
 
+# Add ServiceUUID to ServiceRegistry
+Every new Activity should be registered in the `AndroidManifest.xml` of the ABLE app.
+Therefor add your ActivityClass to the `<application> ... </applciation>` part of the `AndroidManifest.xml`.
+Also register a receiver for the Service Registry intent message to add your BLE Service to the Servie Registry.
+For the CapLED example we add:
+
+```
+<activity android:name="de.tudarmstadt.es.capled.CapLEDActivity" />
+<receiver
+    android:name="org.able.myProject.MyProjectServiceRegistryUpdater"
+    android:enabled="true">
+    <intent-filter>
+        <action android:name="org.able.core.action.RegisterUuidToActivityMapping" />
+    </intent-filter>
+</receiver>
+```
+
+Further details about the `AndroidManifest.xml` you can find [here](https://developer.android.com/guide/topics/manifest/manifest-intro).
+
+
 # Initialize BLE services and characteristics
 
 `MyProjectConstants` add all UUIDs of your services and characteristics.
@@ -449,11 +469,72 @@ UUID MYPROJECT_CAP_CHARACTERISTIC_UUID = UUID.fromString("00000000-0000-1000-800
 UUID MYPROJECT_NOTIFICATION = UUID.fromString("00002902-0000-1000-8000-00805f9b34fb");
 ```
 
+In `MyProjectViewTab` deactivate the LED switch and set it to false for the disconnected GATT state in `gattDisconnected`.
+
+```
+sRedLedSwitch.setChecked(false);
+sRedLedSwitch.setEnabled(false);
+```
+
+Similar to that add this code for `MyProjectSettingsTab` to deactivate the CapSense switch.
+
+```
+sCapSenseSwitch.setChecked(false);
+sCapSenseSwitch.setEnabled(false);
+```
+
+Now you need to initialize the BLE GATT variables in gattServiceDiscovered`.
+
+```
+// MyProjectViewTab
+BluetoothGattService mService = BluetoothLeService.mBluetoothGatt.getService(MyProjectConstants.MYPROJECT_SERVICE_UUID);
+
+sRedLedCharacteristic = mService.getCharacteristic(MyProjectConstants.MYPROJECT_LED_CHARACTERISTIC_UUID);
+sCapsenseCharacteristic = mService.getCharacteristic(MyProjectConstants.MYPROJECT_CAP_CHARACTERISTIC_UUID);
+sCapsenseNotification = sCapsenseCharacteristic.getDescriptor(MyProjectConstants.MYPROJECT_NOTIFICATION);
+
+readLedCharacteristic();
+
+sRedLedSwitch.setEnabled(true);
+```
+
+```
+// MyProjectSettingsTab
+BluetoothGattService mService = BluetoothLeService.mBluetoothGatt.getService(MyProjectConstants.MYPROJECT_SERVICE_UUID);
+
+mCapsenseCharacteristic = mService.getCharacteristic(MyProjectConstants.MYPROJECT_CAP_CHARACTERISTIC_UUID);
+mCapsenseNotification = mCapsenseCharacteristic.getDescriptor(MyProjectConstants.MYPROJECT_NOTIFICATION);
+
+sCapSenseSwitch.setEnabled(true);
+```
+
+As soon as data from the GATT server arrive `dataAvailable` will be called.
+In `MyProjectViewTab` update the switches and read the CapSense value.
+
+```
+// MyProjectViewTab
+
+if (sRedLedSwitchState) {
+    sRedLedSwitch.setChecked(true);
+} else {
+    sRedLedSwitch.setChecked(false);
+}
+if(sGreenLedSwitchState)
+    sGreenLedSwitch.setChecked(true);
+else
+    sGreenLedSwitch.setChecked(false);
+
+String uuid = BluetoothLeService.getmCharacteristicToPass().getUuid().toString();
+
+if (uuid.equals(MyProjectConstants.MYPROJECT_CAP_CHARACTERISTIC_UUID.toString())) {
+    sCapSenseValue = BluetoothLeService.getmCharacteristicToPass().getIntValue(BluetoothGattCharacteristic.FORMAT_SINT16, 0).toString();
+    int capSensePosition = Integer.parseInt(sCapSenseValue);
+    setCapSenseView(capSensePosition);
+}
+```
+
+
 # Read and write BLE data
 
 
-**TODOS:**
 
-* Eigenes Logo hinzufügen
-* Umwandlungen bei BLE
-* Import
