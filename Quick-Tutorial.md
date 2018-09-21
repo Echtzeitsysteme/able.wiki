@@ -4,7 +4,7 @@
 1. [Adding your UUIDs to the Service Registry](https://github.com/Echtzeitsysteme/able/wiki/Quick-Tutorial#initializing-gui-elements-and-tabview)
 1. [Manifest](https://github.com/Echtzeitsysteme/able/wiki/Quick-Tutorial#add-serviceuuid-to-serviceregistry)
 1. [Initializing GUI elements and TabView](https://github.com/Echtzeitsysteme/able/wiki/Quick-Tutorial#initializing-gui-elements-and-tabview)
-1. [Initialize BLE services and characteristics]()
+1. [Initialize BLE services and characteristics](https://github.com/Echtzeitsysteme/able/wiki/Quick-Tutorial#initialize-ble-services-and-characteristics)
 1. [Read and write BLE data](https://github.com/Echtzeitsysteme/able/wiki/Quick-Tutorial#read-and-write-ble-data)
 
 
