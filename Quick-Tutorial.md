@@ -1,6 +1,6 @@
 1. [Motivation](https://github.com/Echtzeitsysteme/able/wiki/Quick-Tutorial#motivation)
 1. [Prerequisites](https://github.com/Echtzeitsysteme/able/wiki/Quick-Tutorial#prerequisites)
-1. [Creating UI elements]()
+1. [Creating UI elements](https://github.com/Echtzeitsysteme/able/wiki/Quick-Tutorial#creating-ui-elements)
 1. [Adding your UUIDs to the Service Registry]()
 1. [Manifest]()
 1. [Initializing GUI elements and TabView]()
@@ -57,7 +57,7 @@ Activate the developer mode on your phone to install Able on your device.  [Here
 Connect your device to your computer and ensure that your android device is in developer mode. You can deploy that imported project to your device via `Run -> Debug Application` and choosing your device. On the home screen of the ABLE app activate location permissions and bluetooth. Then you can test the BLE scan and connect to a BLE device to read its services and characteristics. This concludes the initial setup for Android Studio.
 Next step will introduce how you can build your own activity to observe and control your BLE hardware.
 
-### Creating UI elements
+# Creating UI elements
 
 To separate the frontend and backend you will use the concept of [fragments](https://developer.android.com/guide/components/fragments) in Android. In combination with [PageViewer](https://developer.android.com/training/animation/screen-slide) you will build a UI, that will have a `VIEW` section and a `SETTINGS` section.
 In `VIEW` you will implement a toggle for the LED and a progress bar to display the status of the capacitive sensor.
