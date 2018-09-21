@@ -34,7 +34,7 @@ Before you start this tutorial make sure, that you have installed the following 
 * JDK 8: [Download](http://www.oracle.com/technetwork/java/javase/overview/index.html)
 * Android Studio: [Download](https://developer.android.com/studio/#downloads) | [Installation tutorial](https://developer.android.com/studio/install)
   * Android SDK 26 & Android Build Tools v26
-* ABLE framework: [Download](https://github.com/Echtzeitsysteme/able/archive/master.zip)
+* ABLE framework: [Download](https://github.com/Echtzeitsysteme/able/releases/download/1.1/ABLE_1.1_MyProject.zip)
 
 **Important:** If you want the ABLE framework including the solution for this tutorial, you can download the extended ABLE framework [here](#).
 
