@@ -1,5 +1,5 @@
 1. [Motivation](https://github.com/Echtzeitsysteme/able/wiki/Quick-Tutorial#motivation)
-1. [Prerequisites]()
+1. [Prerequisites](https://github.com/Echtzeitsysteme/able/wiki/Quick-Tutorial#prerequisites)
 1. [Creating UI elements]()
 1. [Adding your UUIDs to the Service Registry]()
 1. [Manifest]()
