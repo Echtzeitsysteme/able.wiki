@@ -457,7 +457,7 @@ Further details about the `AndroidManifest.xml` you can find [here](https://deve
 
 ### Android 8.0 (Oreo)
 
-If you are using Android version 8.0 (Oreo) and above, broadcast receiver definition inside the Android Manifest is not possible anymore. Therefore you should declare your broadcast receiver inside `core/AbleServiceRegistry.java` in the `initializeServices(Context context)` method. 
+If you are using Android version 8.0 (Oreo) and above, broadcast receiver definition inside the Android Manifest isn't supported anymore. Therefore you should declare your broadcast receiver inside `core/AbleServiceRegistry.java` in the `initializeServices(Context context)` method. 
 
 Here is a Code example how your broadcast receiver should look like.
 
