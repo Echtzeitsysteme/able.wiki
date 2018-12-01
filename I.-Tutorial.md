@@ -872,11 +872,11 @@ Using ABLE a simple read method looks like this.
 
 ```
 public void readLedCharacteristic() {
-    if (BluetoothLeService.existBluetoothAdapter() == false || BluetoothLeService.existBluetoothGatt() == false) {
+    if (BLEService.existBluetoothAdapter() == false || BLEService.existBluetoothGatt() == false) {
         Log.w(TAG, "BluetoothAdapter not initialized");
         return;
     }
-    BluetoothLeService.genericReadCharacteristic(mLedCharacteristic);
+    BLEService.genericReadCharacteristic(mLedCharacteristic);
 }
 ```
 
@@ -884,14 +884,14 @@ If you want for example to write a value of a characteristic to turn on a LED yo
 
 ```
 mLedCharacteristic.setValue(byteVal);
-BluetoothLeService.genericWriteCharacteristic(mLedCharacteristic);
+BLEService.genericWriteCharacteristic(mLedCharacteristic);
 ```
 
 Similar to that descriptions of a characteristic can be changed:
 
 ```
 mCapsenseNotification.setValue(byteVal);
-BluetoothLeService.mBluetoothGatt.writeDescriptor(mCapsenseNotification);
+BLEService.mBluetoothGatt.writeDescriptor(mCapsenseNotification);
 ```
 
 According to this add these methods to 'CapLEDViewTab':
@@ -907,20 +907,20 @@ public void writeLedCharacteristic(boolean value) {
     Log.i(TAG, "LED " + value);
     mLedSwitchState = value;
     mLedCharacteristic.setValue(byteVal);
-    BluetoothLeService.genericWriteCharacteristic(mLedCharacteristic);
+    BLEService.genericWriteCharacteristic(mLedCharacteristic);
 }
 
 public void readLedCharacteristic() {
-    if (BluetoothLeService.existBluetoothAdapter() == false ||
-            BluetoothLeService.existBluetoothGatt() == false) {
+    if (BLEService.existBluetoothAdapter() == false ||
+            BLEService.existBluetoothGatt() == false) {
         Log.w(TAG, "BluetoothAdapter not initialized");
         return;
     }
-    BluetoothLeService.genericReadCharacteristic(mLedCharacteristic);
+    BLEService.genericReadCharacteristic(mLedCharacteristic);
 }
 
 public void writeCapSenseNotification(boolean value) {
-    BluetoothLeService.mBluetoothGatt.setCharacteristicNotification(mCapsenseCharacteristic, value);
+    BLEService.mBluetoothGatt.setCharacteristicNotification(mCapsenseCharacteristic, value);
     byte[] byteVal = new byte[1];
     if (value) {
         byteVal[0] = 1;
@@ -929,7 +929,7 @@ public void writeCapSenseNotification(boolean value) {
     }
     Log.i(TAG, "CapSense Notification " + value);
     mCapsenseNotification.setValue(byteVal);
-    BluetoothLeService.mBluetoothGatt.writeDescriptor(mCapsenseNotification);
+    BLEService.mBluetoothGatt.writeDescriptor(mCapsenseNotification);
 }
 
 @Override
@@ -948,7 +948,7 @@ public void gattDisconnected() {
 
 @Override
 public void gattServicesDiscovered() {
-    BluetoothGattService mService = BluetoothLeService.mBluetoothGatt.getService(CapLEDConstants.CAPLED_SERVICE_UUID);
+    BluetoothGattService mService = BLEService.mBluetoothGatt.getService(CapLEDConstants.CAPLED_SERVICE_UUID);
 
     mLedCharacteristic = mService.getCharacteristic(CapLEDConstants.CAPLED_LED_CHARACTERISTIC_UUID);
     mCapsenseCharacteristic = mService.getCharacteristic(CapLEDConstants.CAPLED_CAP_CHARACTERISTIC_UUID);
@@ -967,9 +967,9 @@ public void dataAvailable(Intent intent) {
         led_switch.setChecked(false);
     }
 
-    String uuid = BluetoothLeService.getmCharacteristicToPass().getUuid().toString();
+    String uuid = BLEService.getmCharacteristicToPass().getUuid().toString();
     if (uuid.equals(CapLEDConstants.CAPLED_CAP_CHARACTERISTIC_UUID.toString())) {
-        mCapSenseValue = BluetoothLeService.getmCharacteristicToPass().getIntValue(BluetoothGattCharacteristic.FORMAT_SINT16, 0).toString();
+        mCapSenseValue = BLEService.getmCharacteristicToPass().getIntValue(BluetoothGattCharacteristic.FORMAT_SINT16, 0).toString();
     }
 
     int capSensePosition = Integer.parseInt(mCapSenseValue);
@@ -982,16 +982,16 @@ In `CapLEDSettingsTab` add these methods:
 
 ```
 public void readLedCharacteristic() {
-    if (BluetoothLeService.existBluetoothAdapter() == false ||
-            BluetoothLeService.existBluetoothGatt() == false) {
+    if (BLEService.existBluetoothAdapter() == false ||
+            BLEService.existBluetoothGatt() == false) {
         Log.w(TAG, "BluetoothAdapter not initialized");
         return;
     }
-    BluetoothLeService.genericReadCharacteristic(mLedCharacteristic);
+    BLEService.genericReadCharacteristic(mLedCharacteristic);
 }
 
 public void writeCapSenseNotification(boolean value) {
-    BluetoothLeService.mBluetoothGatt.setCharacteristicNotification(mCapsenseCharacteristic, value);
+    BLEService.mBluetoothGatt.setCharacteristicNotification(mCapsenseCharacteristic, value);
     byte[] byteVal = new byte[1];
     if (value) {
         byteVal[0] = 1;
@@ -1000,7 +1000,7 @@ public void writeCapSenseNotification(boolean value) {
     }
     Log.i(TAG, "CapSense Notification " + value);
     mCapsenseNotification.setValue(byteVal);
-    BluetoothLeService.mBluetoothGatt.writeDescriptor(mCapsenseNotification);
+    BLEService.mBluetoothGatt.writeDescriptor(mCapsenseNotification);
 }
 
 void updateConnectionState(final int resourceId) {
@@ -1031,7 +1031,7 @@ public void gattDisconnected() {
 
 @Override
 public void gattServicesDiscovered() {
-    BluetoothGattService mService = BluetoothLeService.mBluetoothGatt.getService(CapLEDConstants.CAPLED_SERVICE_UUID);
+    BluetoothGattService mService = BLEService.mBluetoothGatt.getService(CapLEDConstants.CAPLED_SERVICE_UUID);
 
     mLedCharacteristic = mService.getCharacteristic(CapLEDConstants.CAPLED_LED_CHARACTERISTIC_UUID);
     mCapsenseCharacteristic = mService.getCharacteristic(CapLEDConstants.CAPLED_CAP_CHARACTERISTIC_UUID);
@@ -1043,7 +1043,7 @@ public void gattServicesDiscovered() {
 
 @Override
 public void dataAvailable(Intent intent) {
-    String uuid = BluetoothLeService.getmCharacteristicToPass().getUuid().toString();
+    String uuid = B.getmCharacteristicToPass().getUuid().toString();
 }
 ```
 
