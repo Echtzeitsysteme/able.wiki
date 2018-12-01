@@ -455,6 +455,18 @@ For the CapLED example we add:
 
 Further details about the `AndroidManifest.xml` you can find [here](https://developer.android.com/guide/topics/manifest/manifest-intro).
 
+### Android 8.0 (Oreo)
+
+If you are using Android version 8.0 (Oreo) and above, broadcast receiver definition inside the Android Manifest is not possible anymore. Therefore you should declare your broadcast receiver inside `core/AbleServiceRegistry.java` in the `initializeServices(Context context)` method. 
+
+Here is a Code example how your broadcast receiver should look like.
+
+```
+        BroadcastReceiver brMyProject = new MyProjectServiceRegistryUpdater();
+        IntentFilter myProjectFilter = new IntentFilter("org.able.myproject.MyProjectServiceRegistryUpdater");
+        myProjectFilter.addAction(AbleServiceRegistryUpdatingBroadcastReceiver.INTENT_ACTION_UPDATE_UUID_MAPPING);
+        context.registerReceiver(brMyProject, capLedFilter);
+```
 
 # Initialize BLE services and characteristics
 
