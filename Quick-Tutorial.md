@@ -468,6 +468,8 @@ myProjectFilter.addAction(AbleServiceRegistryUpdatingBroadcastReceiver.INTENT_AC
 context.registerReceiver(brMyProject, capLedFilter);
 ```
 
+More details about broadcast receiver in Android Java you can find [here](https://developer.android.com/guide/components/broadcasts#java)
+
 # Initialize BLE services and characteristics
 
 `MyProjectConstants` add all UUIDs of your services and characteristics.
