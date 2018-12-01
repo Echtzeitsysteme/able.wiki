@@ -462,10 +462,10 @@ If you are using Android version 8.0 (Oreo) and above, broadcast receiver defini
 Here is a Code example how your broadcast receiver should look like.
 
 ```
-        BroadcastReceiver brMyProject = new MyProjectServiceRegistryUpdater();
-        IntentFilter myProjectFilter = new IntentFilter("org.able.myproject.MyProjectServiceRegistryUpdater");
-        myProjectFilter.addAction(AbleServiceRegistryUpdatingBroadcastReceiver.INTENT_ACTION_UPDATE_UUID_MAPPING);
-        context.registerReceiver(brMyProject, capLedFilter);
+BroadcastReceiver brMyProject = new MyProjectServiceRegistryUpdater();
+IntentFilter myProjectFilter = new IntentFilter("org.able.myproject.MyProjectServiceRegistryUpdater");
+myProjectFilter.addAction(AbleServiceRegistryUpdatingBroadcastReceiver.INTENT_ACTION_UPDATE_UUID_MAPPING);
+context.registerReceiver(brMyProject, capLedFilter);
 ```
 
 # Initialize BLE services and characteristics
