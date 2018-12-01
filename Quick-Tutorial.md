@@ -457,7 +457,7 @@ Further details about the `AndroidManifest.xml` you can find [here](https://deve
 
 ### Android 8.0 (Oreo)
 
-If you are using Android version 8.0 (Oreo) and above, broadcast receiver definition inside the Android Manifest isn't supported anymore. Therefore you should declare your broadcast receiver inside `core/AbleServiceRegistry.java` in the `initializeServices(Context context)` method. 
+If you are using Android version 8.0 (Oreo) and above, broadcast receiver definition inside the Android Manifest isn't supported anymore. Therefore you should declare your broadcast receiver inside `core/AbleServiceRegistry.java` in the `initializeServices(Context context)` method.
 
 Here is a Code example how your broadcast receiver should look like.
 
@@ -501,7 +501,7 @@ Now you need to initialize the BLE GATT variables in gattServiceDiscovered`.
 
 ```
 // MyProjectViewTab
-BluetoothGattService mService = BluetoothLeService.mBluetoothGatt.getService(MyProjectConstants.MYPROJECT_SERVICE_UUID);
+BluetoothGattService mService = BLEService.mBluetoothGatt.getService(MyProjectConstants.MYPROJECT_SERVICE_UUID);
 
 sRedLedCharacteristic = mService.getCharacteristic(MyProjectConstants.MYPROJECT_LED_CHARACTERISTIC_UUID);
 sCapsenseCharacteristic = mService.getCharacteristic(MyProjectConstants.MYPROJECT_CAP_CHARACTERISTIC_UUID);
@@ -514,7 +514,7 @@ sRedLedSwitch.setEnabled(true);
 
 ```
 // MyProjectSettingsTab
-BluetoothGattService mService = BluetoothLeService.mBluetoothGatt.getService(MyProjectConstants.MYPROJECT_SERVICE_UUID);
+BluetoothGattService mService = BLEService.mBluetoothGatt.getService(MyProjectConstants.MYPROJECT_SERVICE_UUID);
 
 mCapsenseCharacteristic = mService.getCharacteristic(MyProjectConstants.MYPROJECT_CAP_CHARACTERISTIC_UUID);
 mCapsenseNotification = mCapsenseCharacteristic.getDescriptor(MyProjectConstants.MYPROJECT_NOTIFICATION);
@@ -538,10 +538,10 @@ if(sGreenLedSwitchState)
 else
     sGreenLedSwitch.setChecked(false);
 
-String uuid = BluetoothLeService.getmCharacteristicToPass().getUuid().toString();
+String uuid = BLEService.getmCharacteristicToPass().getUuid().toString();
 
 if (uuid.equals(MyProjectConstants.MYPROJECT_CAP_CHARACTERISTIC_UUID.toString())) {
-    sCapSenseValue = BluetoothLeService.getmCharacteristicToPass().getIntValue(BluetoothGattCharacteristic.FORMAT_SINT16, 0).toString();
+    sCapSenseValue = BLEService.getmCharacteristicToPass().getIntValue(BluetoothGattCharacteristic.FORMAT_SINT16, 0).toString();
     int capSensePosition = Integer.parseInt(sCapSenseValue);
     setCapSenseView(capSensePosition);
 }
@@ -551,21 +551,21 @@ if (uuid.equals(MyProjectConstants.MYPROJECT_CAP_CHARACTERISTIC_UUID.toString())
 Using ABLE a simple read characteristic looks like this.
 
 ```
-BluetoothLeService.genericReadCharacteristic(mLedCharacteristic);
+BLEService.genericReadCharacteristic(mLedCharacteristic);
 ```
 
 If you want for example to write a value of a characteristic to turn on a LED you can call this functions:
 
 ```
 mLedCharacteristic.setValue(byteVal);
-BluetoothLeService.genericWriteCharacteristic(mLedCharacteristic);
+BLEService.genericWriteCharacteristic(mLedCharacteristic);
 ```
 
 Similar to that descriptions of a characteristic can be changed:
 
 ```
 mCapsenseNotification.setValue(byteVal);
-BluetoothLeService.mBluetoothGatt.writeDescriptor(mCapsenseNotification);
+BLEService.mBluetoothGatt.writeDescriptor(mCapsenseNotification);
 ```
 
 So add to `writeLedCharacteristic()`:
@@ -580,17 +580,17 @@ if (value) {
 Log.i(TAG, "LED " + value);
 sRedLedSwitchState = value;
 sRedLedCharacteristic.setValue(byteVal);
-BluetoothLeService.genericWriteCharacteristic(sRedLedCharacteristic);
+BLEService.genericWriteCharacteristic(sRedLedCharacteristic);
 ```
 
 `readLedCharacteristic()` should look like this:
 ```
-if (BluetoothLeService.existBluetoothAdapter() == false ||
-        BluetoothLeService.existBluetoothGatt() == false) {
+if (BLEService.existBluetoothAdapter() == false ||
+        BLEService.existBluetoothGatt() == false) {
     Log.w(TAG, "BluetoothAdapter not initialized");
     return;
 }
-BluetoothLeService.genericReadCharacteristic(sRedLedCharacteristic);
+BLEService.genericReadCharacteristic(sRedLedCharacteristic);
 ```
 
 Finally the progress bar of the CapSense should be updated in `setCapSenseView` regarding to the actual sensor data.
@@ -608,7 +608,7 @@ if (sCapSenseValue.equals("-1")) {
 In `MyProjectSettingsTab` write a solution like this, to change the descriptior value.
 
 ```
-BluetoothLeService.mBluetoothGatt.setCharacteristicNotification(mCapsenseCharacteristic, value);
+BLEService.mBluetoothGatt.setCharacteristicNotification(mCapsenseCharacteristic, value);
 byte[] byteVal = new byte[1];
 if (value) {
     byteVal[0] = 1;
@@ -617,7 +617,7 @@ if (value) {
 }
 Log.i(TAG, "CapSense Notification " + value);
 mCapsenseNotification.setValue(byteVal);
-BluetoothLeService.mBluetoothGatt.writeDescriptor(mCapsenseNotification);
+BLEService.mBluetoothGatt.writeDescriptor(mCapsenseNotification);
 ```
 
 
