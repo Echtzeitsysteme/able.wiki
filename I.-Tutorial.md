@@ -36,7 +36,7 @@ Before you start this tutorial make sure, that you have installed the following 
 * Android Studio: [Download](https://developer.android.com/studio/#downloads) | [Installation tutorial](https://developer.android.com/studio/install)
   * Android SDK 26 & Android Build Tools v26
   * Using the command-line SDK, you may try the following command: `sdkmanager "platform-tools" "build-tools;26.0.1"` (`sdkmanager` resides below `tools/bin`)
-* ABLE Core framework (no example code): [Download](https://github.com/Echtzeitsysteme/able/releases/download/1.1/ABLE_1.1_Core.zip)
+* ABLE Core framework (no example code): [ABLE releases](https://github.com/Echtzeitsysteme/able/releases). Choose here the latest 'ABLE_##_Core.zip', where '##' stands for the latest release number.
 
 **Important:** If you want the ABLE framework including the solution for this tutorial, you can download the extended ABLE framework [here](https://github.com/Echtzeitsysteme/able/archive/master.zip).
 
