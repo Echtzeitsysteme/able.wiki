@@ -467,7 +467,7 @@ Here is a Code example how your broadcast receiver should look like.
 BroadcastReceiver brMyProject = new MyProjectServiceRegistryUpdater();
 IntentFilter myProjectFilter = new IntentFilter("org.able.myproject.MyProjectServiceRegistryUpdater");
 myProjectFilter.addAction(AbleServiceRegistryUpdatingBroadcastReceiver.INTENT_ACTION_UPDATE_UUID_MAPPING);
-context.registerReceiver(brMyProject, capLedFilter);
+context.registerReceiver(brMyProject, myProjectFilter);
 ```
 
 More details about broadcast receiver in Android Java you can find [here](https://developer.android.com/guide/components/broadcasts#java)
