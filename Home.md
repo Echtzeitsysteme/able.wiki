@@ -17,8 +17,8 @@ It shows you a list of available Bluetooth LE devices and provides an interface 
 
 # Table of Contents
 ### [I. Quick Tutorial](https://github.com/Echtzeitsysteme/able/wiki/Quick-Tutorial)
-### [II. Detailed Tutorial](https://github.com/Echtzeitsysteme/able/wiki/I.-Detailed-Tutorial)
-### [III. Cypress® CY8CKIT 042 BLE A](https://github.com/Echtzeitsysteme/able/wiki/II.-Cypress®-CY8CKIT-042-BLE-A)
+### [II. Detailed Tutorial](https://github.com/Echtzeitsysteme/able/wiki/Detailed-Tutorial)
+### [III. Cypress® CY8CKIT 042 BLE A](https://github.com/Echtzeitsysteme/able/wiki/Cypress®-CY8CKIT-042-BLE-A)
 ### [IV. Cpp Lab Tutorial](https://github.com/Echtzeitsysteme/able/wiki/Cpp-Lab-Tutorial)
 
 # Screenshots of the app
