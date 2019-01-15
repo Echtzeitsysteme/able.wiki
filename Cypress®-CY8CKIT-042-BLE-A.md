@@ -71,7 +71,7 @@ If you want to change the name that the BLE module uses during advertising, proc
 4. Build and flash as described above.
 
 # ServiceRegistry
-To set the ServiceRegistry with your `UUID` please read [this tutorial](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial#service-registry). 
+To set the ServiceRegistry with your `UUID` please read [this tutorial](https://github.com/Echtzeitsysteme/able/wiki/Detailed-Tutorial#service-registry). 
 
 # How do I import the ABLE Android Framework?
-If you started with this tutorial please [read here](https://github.com/Echtzeitsysteme/able/wiki/I.-Tutorial) our detailed instruction about the import of the android code to Android Studio. 
+If you started with this tutorial please [read here](https://github.com/Echtzeitsysteme/able/wiki/Detailed-Tutorial) our detailed instruction about the import of the android code to Android Studio. 
