@@ -459,9 +459,9 @@ Further details about the `AndroidManifest.xml` you can find [here](https://deve
 
 ### Android 8.0 (Oreo)
 
-If you are using Android version 8.0 (Oreo) and above, broadcast receiver definition inside the Android Manifest isn't supported anymore. Therefore you should declare your broadcast receiver inside `core/AbleServiceRegistry.java` in the `initializeServices(Context context)` method.
+If you are using Android version 8.0 (Oreo) and above, broadcast receiver definitions inside the Android Manifest aren't supported anymore. Therefore you should declare your broadcast receiver inside `core/AbleServiceRegistry.java` in the `initializeServices(Context context)` method.
 
-Here is a Code example how your broadcast receiver should look like.
+Here is a code example how your broadcast receiver could look like.
 
 ```
 BroadcastReceiver brMyProject = new MyProjectServiceRegistryUpdater();
@@ -470,7 +470,7 @@ myProjectFilter.addAction(AbleServiceRegistryUpdatingBroadcastReceiver.INTENT_AC
 context.registerReceiver(brMyProject, myProjectFilter);
 ```
 
-More details about broadcast receiver in Android Java you can find [here](https://developer.android.com/guide/components/broadcasts#java)
+More details about broadcast receiver in Android Java you can find [here].(https://developer.android.com/guide/components/broadcasts#java)
 
 # Initialize BLE services and characteristics
 
