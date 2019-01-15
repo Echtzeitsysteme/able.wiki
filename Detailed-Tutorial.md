@@ -735,7 +735,41 @@ public class CapledServiceRegistryUpdater extends ServiceRegistryUpdatingBroadca
 }
 ```
 
+# Activate broadcast receiver
 If you have problems with creating your own Activity you can also use the `DeviceControlActivity.class`. This Activity connects to your BLE Server and shows you a list off all your characteristics.
+
+Every new Activity should be registered in the `AndroidManifest.xml` of the ABLE app.
+Therefor add your ActivityClass to the `<application> ... </applciation>` part of the `AndroidManifest.xml`.
+Also register a receiver for the Service Registry intent message to add your BLE Service to the Servie Registry.
+For the CapLED example we add:
+
+```
+<activity android:name="de.tudarmstadt.es.capled.CapLEDActivity" />
+<receiver
+    android:name="org.able.myProject.MyProjectServiceRegistryUpdater"
+    android:enabled="true">
+    <intent-filter>
+        <action android:name="org.able.core.action.RegisterUuidToActivityMapping" />
+    </intent-filter>
+</receiver>
+```
+
+Further details about the `AndroidManifest.xml` you can find [here](https://developer.android.com/guide/topics/manifest/manifest-intro).
+
+### Android 8.0 (Oreo)
+
+If you are using Android version 8.0 (Oreo) and above, broadcast receiver definitions inside the Android Manifest aren't supported anymore. Therefore you should declare your broadcast receiver inside `core/AbleServiceRegistry.java` in the `initializeServices(Context context)` method.
+
+Here is a code example how your broadcast receiver could look like.
+
+```
+BroadcastReceiver brMyProject = new MyProjectServiceRegistryUpdater();
+IntentFilter myProjectFilter = new IntentFilter("org.able.myproject.MyProjectServiceRegistryUpdater");
+myProjectFilter.addAction(AbleServiceRegistryUpdatingBroadcastReceiver.INTENT_ACTION_UPDATE_UUID_MAPPING);
+context.registerReceiver(brMyProject, myProjectFilter);
+```
+
+More details about broadcast receiver in Android Java you can find [here].(https://developer.android.com/guide/components/broadcasts#java)
 
 
 # Connect to BLE
