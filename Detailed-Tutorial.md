@@ -25,7 +25,7 @@ In this example you will develop a custom page, where you can toggle a RGB led a
 <img src="https://raw.githubusercontent.com/Echtzeitsysteme/able/master/android/screenshots/ABLE1.png" height ="500px" />
 </td>
 <td>
-<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/able_scan.png" height ="500px" />
+<img src="https://github.com/Echtzeitsysteme/able/blob/master/wiki/able_scan.png" height ="500px" />
 </td>
 </tr>
 </table>
@@ -48,7 +48,7 @@ Android Studio will ask you to update Grade, but don't update your Gradle plugin
 
 <table border="0">
 <tr align="center" style="height: 100px;">
-<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/DontRemindMe.png" height="200px"/>
+<img src="https://github.com/Echtzeitsysteme/able/blob/master/wiki/DontRemindMe.png" height="200px"/>
 </tr>
 </table>
 
@@ -67,7 +67,7 @@ Next step will introduce how you can build your own activity to observe and cont
 <table border="0">
 <tr>
 <td>
-<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/big_picture.png" width ="100%" />
+<img src="https://github.com/Echtzeitsysteme/able/blob/master/wiki/big_picture.png" width ="100%" />
 </td>
 </tr>
 </table>
@@ -79,7 +79,7 @@ Use the navigator on the left side of Android Studio and go to the folder `Appli
 
 <table border="0">
 <tr align="center" style="height: 100px;">
-<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/new_package.png" height="200px"/>
+<img src="https://github.com/Echtzeitsysteme/able/blob/master/wiki/new_package.png" height="200px"/>
 </tr>
 </table>
 
@@ -94,10 +94,10 @@ The result should look like this:
 <table>
 <tr>
 <td>
-<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/capled_view.png" height="500px" />
+<img src="https://github.com/Echtzeitsysteme/able/blob/master/wiki/capled_view.png" height="500px" />
 </td>
 <td>
-<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/capled_settings.png" height="500px" />
+<img src="https://github.com/Echtzeitsysteme/able/blob/master/wiki/capled_settings.png" height="500px" />
 </td>
 <tr/>
 </table>
@@ -144,7 +144,7 @@ Use the GUI tools of Android Studio and create the UI of the view tab. In the fo
 <table>
 <tr>
 <td>
-<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/tab_view.png" width="100%" />
+<img src="https://github.com/Echtzeitsysteme/able/blob/master/wiki/tab_view.png" width="100%" />
 </td>
 <tr/>
 </table>
@@ -156,7 +156,7 @@ In this XML-file a string can be defined for example by this code:
 <string name="disconnected">Disconnected</string>
 ```
 
-**Important:** For the images you can also download the ones used in this tutorial [here](https://github.com/Echtzeitsysteme/able/tree/puria-dev/wiki).
+**Important:** For the images you can also download the ones used in this tutorial [here](https://github.com/Echtzeitsysteme/able/tree/master/wiki).
 
 Your final `capled_tab_view.xml` should look like this:
 
@@ -262,7 +262,7 @@ Open `capled_tab_settings.xml` and create a component tree like on the next imag
 <table>
 <tr>
 <td>
-<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/tab_settings.png" width="100%" />
+<img src="https://github.com/Echtzeitsysteme/able/blob/master/wiki/tab_settings.png" width="100%" />
 </td>
 <tr/>
 </table>
@@ -405,7 +405,7 @@ In `CapLEDConstants` we save the `UUIDs` of our BLE connection as variables.
 <table>
 <tr>
 <td>
-<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/CapLED-Gatt.png" width="250px" />
+<img src="https://github.com/Echtzeitsysteme/able/blob/master/wiki/CapLED-Gatt.png" width="250px" />
 </td>
 <tr/>
 </table>
@@ -829,7 +829,7 @@ public void dataAvailable(Intent intent) {
 <table>
 <tr>
 <td>
-<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/CapLED-Gatt.png" width="250px" />
+<img src="https://github.com/Echtzeitsysteme/able/blob/master/wiki/CapLED-Gatt.png" width="250px" />
 </td>
 <tr/>
 </table>
