@@ -24,7 +24,7 @@ In this example you will develop a custom page, where you can toggle a RGB led a
 <img src="https://raw.githubusercontent.com/Echtzeitsysteme/able/master/android/screenshots/ABLE1.png" height ="500px" />
 </td>
 <td>
-<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/able_scan.png" height ="500px" />
+<img src="https://github.com/Echtzeitsysteme/able/blob/master/wiki/able_scan.png" height ="500px" />
 </td>
 </tr>
 </table>
@@ -48,7 +48,7 @@ Android Studio will ask you to update Grade, but don't update your gradle plugin
 
 <table border="0">
 <tr align="center" style="height: 100px;">
-<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/DontRemindMe.png" height="200px"/>
+<img src="https://github.com/Echtzeitsysteme/able/blob/master/wiki/DontRemindMe.png" height="200px"/>
 </tr>
 </table>
 
@@ -69,10 +69,10 @@ The result should look like this:
 <table>
 <tr>
 <td>
-<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/capled_view.png" height="500px" />
+<img src="https://github.com/Echtzeitsysteme/able/blob/master/wiki/capled_view.png" height="500px" />
 </td>
 <td>
-<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/capled_settings.png" height="500px" />
+<img src="https://github.com/Echtzeitsysteme/able/blob/master/wiki/capled_settings.png" height="500px" />
 </td>
 <tr/>
 </table>
@@ -100,7 +100,7 @@ The palette (green) offers you the UI elements, which you insert into the compon
 <table>
 <tr>
 <td>
-<img src="https://github.com/Echtzeitsysteme/able/blob/puria-dev/wiki/tab_view.png" width="100%" />
+<img src="https://github.com/Echtzeitsysteme/able/blob/master/wiki/tab_view.png" width="100%" />
 </td>
 <tr/>
 </table>
